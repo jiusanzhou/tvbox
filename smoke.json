@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:00:46.749Z",
+  "generated_at": "2026-12-09T09:22:26.628Z",
   "results": [
     {
       "key": "aiyifan",
@@ -10,7 +10,7 @@
         "hosts": {
           "https://www.aiyifan.tv/": {
             "code": 0,
-            "ms": 50,
+            "ms": 63,
             "ok": false
           }
         }
@@ -28,12 +28,12 @@
         "hosts": {
           "https://ddys.lat/data/manifest.json": {
             "code": 200,
-            "ms": 195,
+            "ms": 126,
             "ok": true
           },
           "https://ddys.lat/data/list.json": {
             "code": 200,
-            "ms": 157,
+            "ms": 74,
             "ok": true
           }
         }
