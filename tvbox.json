@@ -3,8 +3,8 @@
     "repo": "jiusanzhou/tvbox",
     "branch": "main",
     "base": "pages",
-    "commit": "f737a79",
-    "generated_at": "2026-12-12T14:04:50.063Z",
+    "commit": "70638b2",
+    "generated_at": "2026-12-12T14:09:44.167Z",
     "site_count": 15,
     "sites": [
       {
@@ -162,7 +162,7 @@
       "key": "aiyifan_api",
       "name": "🌏 爱壹帆 (海外)",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797084290028",
+      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797084584133",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -179,7 +179,7 @@
       "key": "ddys",
       "name": "🎞 低端影视",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797084290030",
+      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797084584135",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,

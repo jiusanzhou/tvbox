@@ -1,0 +1,13 @@
+{
+  "key": "uku",
+  "name": "🐧 U酷",
+  "type": 1,
+  "api": "https://api.ukuapi88.com/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://api.ukuapi88.com",
+  "note": "6.2w 部, 响应 0.6s",
+  "probes": ["https://api.ukuapi88.com/api.php/provide/vod?ac=list"]
+}

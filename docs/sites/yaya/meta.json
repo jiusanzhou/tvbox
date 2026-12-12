@@ -1,0 +1,13 @@
+{
+  "key": "yaya",
+  "name": "🐤 丫丫",
+  "type": 1,
+  "api": "https://cj.yayazy.net/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://cj.yayazy.net",
+  "note": "12.5w 部, 响应 1.3s",
+  "probes": ["https://cj.yayazy.net/api.php/provide/vod?ac=list"]
+}

@@ -2,17 +2,12 @@
   "key": "liangzi",
   "name": "🔬 量子",
   "type": 1,
-  "api": "https://cj.lziapi.com/api.php/provide/vod",
+  "api": "https://cj.lzcaiji.com/api.php/provide/vod",
   "searchable": 1,
   "quickSearch": 1,
   "filterable": 1,
-  "tags": [
-    "cn",
-    "maccms"
-  ],
-  "source": "https://cj.lziapi.com",
-  "note": "14w 部, 大量新剧新番, 播放走 cdnlz22",
-  "probes": [
-    "https://cj.lziapi.com/api.php/provide/vod?ac=list"
-  ]
+  "tags": ["cn", "maccms"],
+  "source": "https://cj.lzcaiji.com",
+  "note": "16.8w 部, 原域名 cj.lziapi.com 被 DNS 污染, 2026-12 切换到备用域名 cj.lzcaiji.com (库还更大)",
+  "probes": ["https://cj.lzcaiji.com/api.php/provide/vod?ac=list"]
 }
