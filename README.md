@@ -108,7 +108,7 @@ pnpm smoke:ci
 两个 workflow：
 
 - `build.yml` — push 时跑 build + smoke，重新生成 `tvbox.json`
-- `smoke.yml` — 每 6 小时定时探活，只更新 `smoke.json`
+- `smoke.yml` — 每天定时探活（UTC 07:00），只更新 `smoke.json`
 
 ## 📂 目录结构
 

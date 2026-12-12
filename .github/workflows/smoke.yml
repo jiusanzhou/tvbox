@@ -2,8 +2,8 @@ name: Health Check
 
 on:
   schedule:
-    # 每 6 小时探活一次 (UTC)
-    - cron: '0 */6 * * *'
+    # 每天探活一次 (UTC 07:00, 排在 verify-lives/sync-lives 之后)
+    - cron: '0 7 * * *'
   workflow_dispatch:
   push:
     branches: [main]
