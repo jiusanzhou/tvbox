@@ -1,0 +1,13 @@
+{
+  "key": "guangsu",
+  "name": "💫 光速",
+  "type": 1,
+  "api": "https://api.guangsuapi.com/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://api.guangsuapi.com",
+  "note": "12w 部, 响应 0.7s",
+  "probes": ["https://api.guangsuapi.com/api.php/provide/vod?ac=list"]
+}

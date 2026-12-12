@@ -1,0 +1,13 @@
+{
+  "key": "ikun",
+  "name": "🐔 爱坤",
+  "type": 1,
+  "api": "https://ikunzyapi.com/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://ikunzyapi.com",
+  "note": "6.8w 部, 综艺日更 (当天期数)",
+  "probes": ["https://ikunzyapi.com/api.php/provide/vod?ac=list"]
+}

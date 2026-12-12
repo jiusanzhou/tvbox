@@ -1,0 +1,13 @@
+{
+  "key": "shandian",
+  "name": "🌩 闪电",
+  "type": 1,
+  "api": "https://sdzyapi.com/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://sdzyapi.com",
+  "note": "12.6w 部, https/http 双通, 老牌站",
+  "probes": ["https://sdzyapi.com/api.php/provide/vod?ac=list"]
+}

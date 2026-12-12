@@ -1,0 +1,13 @@
+{
+  "key": "niuniu",
+  "name": "🐮 牛牛",
+  "type": 1,
+  "api": "https://api.niuniuzy.me/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://api.niuniuzy.me",
+  "note": "12.7w 部, 响应最快 (0.8s), 播放直链无防盗链",
+  "probes": ["https://api.niuniuzy.me/api.php/provide/vod?ac=list"]
+}

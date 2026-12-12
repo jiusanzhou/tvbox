@@ -22,8 +22,23 @@ https://zoe.im/tvbox/tvbox.json
 
 | Key | 名字 | 类型 | 说明 |
 |---|---|---|---|
-| `aiyifan_api` | 🎬 爱壹帆 | API 型 spider | 全签名 + CDN warmup + 分页/选集 |
+| `aiyifan_api` | 🎬 爱壹帆 | API 型 spider | 全签名 + CDN warmup + 分页/选集（⚠️ 2026-12 域名 NXDOMAIN，待恢复） |
 | `ddys` | 🎞 低端影视 | 静态镜像 spider | 数据源 `ddys.lat/data/*.json`，无签名/无验证码，m3u8 直播 |
+| `liangzi` | 🔬 量子 | maccms | 16.8w 部；原域名 `cj.lziapi.com` 被 DNS 污染，已切 `cj.lzcaiji.com` |
+| `wujin` | 🌀 无尽 | maccms | 12.7w 部，库容最大，新番更新勤 |
+| `niuniu` | 🐮 牛牛 | maccms | 12.7w 部，响应最快（0.8s） |
+| `shandian` | 🌩 闪电 | maccms | 12.6w 部，老牌站 |
+| `yaya` | 🐤 丫丫 | maccms | 12.5w 部 |
+| `guangsu` | 💫 光速 | maccms | 12w 部 |
+| `jinying` | 🦅 金鹰 | maccms | 12w 部，走 `jyzyapi.com` 快域名 |
+| `haohua` | 🦁 豪华 | maccms | 12w 部，播放走 hhuus |
+| `hongniu` | 🐂 红牛 | maccms | 12w 部 |
+| `yinghua` | 🌸 樱花 | maccms | 10.6w 部 |
+| `modu` | 🌃 魔都 | maccms | 9.3w 部 |
+| `ikun` | 🐔 爱坤 | maccms | 6.8w 部，综艺日更 |
+| `uku` | 🐧 U酷 | maccms | 6.2w 部 |
+
+> 2026-12：`bfzy`（暴风）、`ffzy`（非凡）因域名被 DNS 污染且无可用备用域名，已移除；待其换域名后可从 git 历史恢复。
 
 ## 📡 直播源
 

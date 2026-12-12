@@ -3,9 +3,9 @@
     "repo": "jiusanzhou/tvbox",
     "branch": "main",
     "base": "pages",
-    "commit": "87dddbb",
-    "generated_at": "2026-12-11T21:31:47.649Z",
-    "site_count": 8,
+    "commit": "f737a79",
+    "generated_at": "2026-12-12T14:04:50.063Z",
+    "site_count": 15,
     "sites": [
       {
         "key": "aiyifan_api",
@@ -15,33 +15,23 @@
           "signed",
           "proxied"
         ],
-        "updated_at": "2026-12-11T21:31:42.854Z"
-      },
-      {
-        "key": "bfzy",
-        "hash": "8e529b20",
-        "tags": [
-          "cn",
-          "maccms"
-        ],
-        "type": 1,
-        "updated_at": "2026-12-11T21:31:42.854Z"
+        "updated_at": "2026-08-07T14:16:07.412Z"
       },
       {
         "key": "ddys",
         "hash": "6e848abf",
         "tags": [],
-        "updated_at": "2026-12-11T21:31:42.855Z"
+        "updated_at": "2026-08-07T14:16:07.413Z"
       },
       {
-        "key": "ffzy",
-        "hash": "d48b3a50",
+        "key": "guangsu",
+        "hash": "fc4bc5d9",
         "tags": [
           "cn",
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-11T21:31:42.855Z"
+        "updated_at": "2026-12-12T14:04:32.419Z"
       },
       {
         "key": "haohua",
@@ -51,7 +41,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-11T21:31:42.855Z"
+        "updated_at": "2026-08-07T14:16:07.415Z"
       },
       {
         "key": "hongniu",
@@ -61,17 +51,97 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-11T21:31:42.855Z"
+        "updated_at": "2026-08-07T14:16:07.415Z"
       },
       {
-        "key": "liangzi",
-        "hash": "c9516047",
+        "key": "ikun",
+        "hash": "10ee9009",
         "tags": [
           "cn",
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-11T21:31:42.855Z"
+        "updated_at": "2026-12-12T14:04:32.420Z"
+      },
+      {
+        "key": "jinying",
+        "hash": "8d82ffa7",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.421Z"
+      },
+      {
+        "key": "liangzi",
+        "hash": "6366f2d6",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.422Z"
+      },
+      {
+        "key": "modu",
+        "hash": "b7990671",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.422Z"
+      },
+      {
+        "key": "niuniu",
+        "hash": "a9e4bb24",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.423Z"
+      },
+      {
+        "key": "shandian",
+        "hash": "1332a849",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.423Z"
+      },
+      {
+        "key": "uku",
+        "hash": "e07039e4",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.424Z"
+      },
+      {
+        "key": "wujin",
+        "hash": "61ed1b10",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.425Z"
+      },
+      {
+        "key": "yaya",
+        "hash": "704747d2",
+        "tags": [
+          "cn",
+          "maccms"
+        ],
+        "type": 1,
+        "updated_at": "2026-12-12T14:04:32.425Z"
       },
       {
         "key": "yinghua",
@@ -81,7 +151,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-11T21:31:42.855Z"
+        "updated_at": "2026-08-07T14:16:07.416Z"
       }
     ]
   },
@@ -92,7 +162,7 @@
       "key": "aiyifan_api",
       "name": "🌏 爱壹帆 (海外)",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797024707643",
+      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797084290028",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -106,19 +176,10 @@
       ]
     },
     {
-      "key": "bfzy",
-      "name": "🔥 暴风",
-      "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "ddys",
       "name": "🎞 低端影视",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797024707644",
+      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797084290030",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -131,10 +192,10 @@
       ]
     },
     {
-      "key": "ffzy",
-      "name": "⚡ 非凡资源",
+      "key": "guangsu",
+      "name": "💫 光速",
       "type": 1,
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -158,10 +219,82 @@
       "filterable": 1
     },
     {
+      "key": "ikun",
+      "name": "🐔 爱坤",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jinying",
+      "name": "🦅 金鹰",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "liangzi",
       "name": "🔬 量子",
       "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "modu",
+      "name": "🌃 魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "niuniu",
+      "name": "🐮 牛牛",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "shandian",
+      "name": "🌩 闪电",
+      "type": 1,
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "uku",
+      "name": "🐧 U酷",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wujin",
+      "name": "🌀 无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yaya",
+      "name": "🐤 丫丫",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

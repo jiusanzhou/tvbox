@@ -1,0 +1,13 @@
+{
+  "key": "modu",
+  "name": "🌃 魔都",
+  "type": 1,
+  "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://caiji.moduapi.cc",
+  "note": "9.3w 部, 响应 1.2s",
+  "probes": ["https://caiji.moduapi.cc/api.php/provide/vod?ac=list"]
+}

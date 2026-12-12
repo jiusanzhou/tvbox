@@ -1,0 +1,13 @@
+{
+  "key": "jinying",
+  "name": "🦅 金鹰",
+  "type": 1,
+  "api": "https://jyzyapi.com/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "tags": ["cn", "maccms"],
+  "source": "https://jyzyapi.com",
+  "note": "12w 部, jyzyapi.com 域名比 jinyingzy.com 快一倍 (同库), 列表 0.5s",
+  "probes": ["https://jyzyapi.com/api.php/provide/vod?ac=list"]
+}
