@@ -3,8 +3,8 @@
     "repo": "jiusanzhou/tvbox",
     "branch": "main",
     "base": "pages",
-    "commit": "9d5e4d2",
-    "generated_at": "2026-12-13T01:33:04.667Z",
+    "commit": "d3fff6f",
+    "generated_at": "2026-12-13T19:35:56.647Z",
     "site_count": 15,
     "sites": [
       {
@@ -15,13 +15,13 @@
           "signed",
           "proxied"
         ],
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "ddys",
         "hash": "6e848abf",
         "tags": [],
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "guangsu",
@@ -31,7 +31,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "haohua",
@@ -41,7 +41,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "hongniu",
@@ -51,7 +51,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "ikun",
@@ -61,7 +61,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "jinying",
@@ -71,7 +71,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "liangzi",
@@ -81,7 +81,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "modu",
@@ -91,7 +91,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "niuniu",
@@ -101,7 +101,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "shandian",
@@ -111,7 +111,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "uku",
@@ -121,7 +121,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "wujin",
@@ -131,7 +131,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "yaya",
@@ -141,7 +141,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       },
       {
         "key": "yinghua",
@@ -151,7 +151,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T01:33:00.847Z"
+        "updated_at": "2026-12-13T19:35:52.455Z"
       }
     ]
   },
@@ -163,7 +163,7 @@
       "key": "aiyifan_api",
       "name": "🌏 爱壹帆 (海外)",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797125584660",
+      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797190556641",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -180,7 +180,7 @@
       "key": "ddys",
       "name": "🎞 低端影视",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797125584661",
+      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797190556642",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
