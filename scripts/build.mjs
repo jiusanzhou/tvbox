@@ -166,6 +166,8 @@ if (!fs.existsSync(jsRuntimePath)) {
   process.exit(1);
 }
 
+const HOME_KEY = 'guangsu';
+
 const cfg = {
   // fongmi/tvbox 不认的字段, 但 GH Pages / 前端 dashboard 能读
   _meta: {
@@ -178,6 +180,7 @@ const cfg = {
     sites: siteMeta,
   },
   spider: `${resolveUrl(JS_RUNTIME_JAR)}?v=${fileHash(jsRuntimePath)};md5;${fileMd5(jsRuntimePath)}`,
+  home: HOME_KEY,
   wallpaper: 'https://picsum.photos/1920/1080',
   sites,
   parses,
@@ -189,6 +192,7 @@ const cfg = {
 
 // ---------- Validator ----------
 const warnings = [];
+if (!cfg.sites.some(s => s.key === HOME_KEY)) warnings.push(`P0: home=${HOME_KEY} 不存在`);
 const nonOfficial = cfg.flags.filter(f => !TVBOX_OFFICIAL_FLAGS.includes(f));
 if (nonOfficial.length) {
   warnings.push(`P0: flags 含非官方 ${JSON.stringify(nonOfficial)} → 会触发 error_play_parse`);
