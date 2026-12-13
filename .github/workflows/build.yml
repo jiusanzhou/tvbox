@@ -6,6 +6,7 @@ on:
     paths:
       - 'sites/**'
       - 'shared/**'
+      - 'jar/**'
       - 'scripts/**'
       - '.github/workflows/build.yml'
   pull_request:
@@ -37,6 +38,9 @@ jobs:
           mkdir -p docs
           cp -f tvbox.json docs/tvbox.json
           [ -f smoke.json ] && cp -f smoke.json docs/smoke.json || true
+          # JS 爬虫运行时也从 zoe.im 分发，避免第三方 CDN 漂移
+          mkdir -p docs/jar
+          cp -f jar/* docs/jar/
           # 把 sites/ 也镜像到 docs/, spider.js URL 可以走 zoe.im 域名
           mkdir -p docs/sites
           # 只同步 spider.js + meta.json (README 不需要)

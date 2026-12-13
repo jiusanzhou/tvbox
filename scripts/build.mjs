@@ -28,6 +28,9 @@ function fileHash(p) {
   const buf = fs.readFileSync(p);
   return crypto.createHash('sha256').update(buf).digest('hex').slice(0, 8);
 }
+function fileMd5(p) {
+  return crypto.createHash('md5').update(fs.readFileSync(p)).digest('hex');
+}
 
 // ---------- CLI ----------
 const args = Object.fromEntries(
@@ -155,6 +158,14 @@ for (const d of dirs) {
 const parses = JSON.parse(fs.readFileSync(path.join(ROOT, 'shared/parses.json'), 'utf-8'));
 const lives = JSON.parse(fs.readFileSync(path.join(ROOT, 'shared/lives.json'), 'utf-8'));
 
+// QuickJS 的 drpy 辅助函数由官方 CatVodSpider jar 提供；MD5 让客户端在产物更新后刷新缓存。
+const JS_RUNTIME_JAR = 'jar/js.jar';
+const jsRuntimePath = path.join(ROOT, JS_RUNTIME_JAR);
+if (!fs.existsSync(jsRuntimePath)) {
+  console.error(`❌ ${JS_RUNTIME_JAR} 不存在，type=3 JS spider 无法运行`);
+  process.exit(1);
+}
+
 const cfg = {
   // fongmi/tvbox 不认的字段, 但 GH Pages / 前端 dashboard 能读
   _meta: {
@@ -166,7 +177,7 @@ const cfg = {
     site_count: sites.length,
     sites: siteMeta,
   },
-  spider: '',
+  spider: `${resolveUrl(JS_RUNTIME_JAR)};md5;${fileMd5(jsRuntimePath)}`,
   wallpaper: 'https://picsum.photos/1920/1080',
   sites,
   parses,
