@@ -177,7 +177,7 @@ const cfg = {
     site_count: sites.length,
     sites: siteMeta,
   },
-  spider: `${resolveUrl(JS_RUNTIME_JAR)};md5;${fileMd5(jsRuntimePath)}`,
+  spider: `${resolveUrl(JS_RUNTIME_JAR)}?v=${fileHash(jsRuntimePath)};md5;${fileMd5(jsRuntimePath)}`,
   wallpaper: 'https://picsum.photos/1920/1080',
   sites,
   parses,

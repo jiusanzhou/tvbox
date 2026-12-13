@@ -3,8 +3,8 @@
     "repo": "jiusanzhou/tvbox",
     "branch": "main",
     "base": "pages",
-    "commit": "06990ee",
-    "generated_at": "2026-12-13T00:56:23.664Z",
+    "commit": "5266e0e",
+    "generated_at": "2026-12-13T00:58:47.186Z",
     "site_count": 15,
     "sites": [
       {
@@ -15,13 +15,13 @@
           "signed",
           "proxied"
         ],
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-08-07T14:16:07.412Z"
       },
       {
         "key": "ddys",
         "hash": "6e848abf",
         "tags": [],
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-08-07T14:16:07.413Z"
       },
       {
         "key": "guangsu",
@@ -31,7 +31,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.419Z"
       },
       {
         "key": "haohua",
@@ -41,7 +41,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-08-07T14:16:07.415Z"
       },
       {
         "key": "hongniu",
@@ -51,7 +51,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-08-07T14:16:07.415Z"
       },
       {
         "key": "ikun",
@@ -61,7 +61,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.420Z"
       },
       {
         "key": "jinying",
@@ -71,7 +71,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.421Z"
       },
       {
         "key": "liangzi",
@@ -81,7 +81,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.422Z"
       },
       {
         "key": "modu",
@@ -91,7 +91,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.422Z"
       },
       {
         "key": "niuniu",
@@ -101,7 +101,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.423Z"
       },
       {
         "key": "shandian",
@@ -111,7 +111,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.423Z"
       },
       {
         "key": "uku",
@@ -121,7 +121,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.424Z"
       },
       {
         "key": "wujin",
@@ -131,7 +131,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.425Z"
       },
       {
         "key": "yaya",
@@ -141,7 +141,7 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.730Z"
+        "updated_at": "2026-12-12T14:04:32.425Z"
       },
       {
         "key": "yinghua",
@@ -151,18 +151,18 @@
           "maccms"
         ],
         "type": 1,
-        "updated_at": "2026-12-13T00:56:19.731Z"
+        "updated_at": "2026-08-07T14:16:07.416Z"
       }
     ]
   },
-  "spider": "https://zoe.im/tvbox/jar/js.jar;md5;dbc93cb9a14cff520dc4f26e6eddb68c",
+  "spider": "https://zoe.im/tvbox/jar/js.jar?v=3d530a7d;md5;dbc93cb9a14cff520dc4f26e6eddb68c",
   "wallpaper": "https://picsum.photos/1920/1080",
   "sites": [
     {
       "key": "aiyifan_api",
       "name": "🌏 爱壹帆 (海外)",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797123383656",
+      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797123526710",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -179,7 +179,7 @@
       "key": "ddys",
       "name": "🎞 低端影视",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797123383657",
+      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797123526761",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
