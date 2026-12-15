@@ -198,6 +198,13 @@ async function fetchNetflix(cat) {
 
 const norm = s => (s || '').trim().toLowerCase().replace(/\s+/g, '');
 
+/** 去掉"第三季 / Season 2"等续季后缀 (TMDB 剧名不含季数, 豆瓣条目带) */
+const cleanTitle = t => (t || '')
+  .replace(/\s*第\s*[0-9一二三四五六七八九十百零]+\s*季\s*$/, '')
+  .replace(/\s*(?:Season|S)\s*\d+\s*$/i, '')
+  .replace(/\s*[^\s]{1,8}篇\s*$/, '')
+  .trim() || t;
+
 async function tmdb(pathAndQuery) {
   const sep = pathAndQuery.includes('?') ? '&' : '?';
   return getJSON(`${TMDB_BASE}/3/${pathAndQuery}${sep}api_key=${encodeURIComponent(TMDB_KEY)}`);
@@ -205,6 +212,7 @@ async function tmdb(pathAndQuery) {
 
 function pickCandidate(results, title, year) {
   if (!results?.length) return null;
+  const want = norm(cleanTitle(title));
   let best = null, bestScore = -1;
   for (const r of results.slice(0, 5)) {
     const names = [r.title, r.name, r.original_title, r.original_name].map(norm);
@@ -212,7 +220,7 @@ function pickCandidate(results, title, year) {
     const y = date.slice(0, 4);
     const yearDiff = year && y ? Math.abs(parseInt(y, 10) - parseInt(year, 10)) : null;
     let score = (r.popularity || 0) / 1000;
-    if (names.includes(norm(title))) score += 100;
+    if (names.includes(want)) score += 100;
     if (yearDiff === 0) score += 30;
     else if (yearDiff === 1) score += 15;
     if (score > bestScore) { bestScore = score; best = r; }
@@ -221,22 +229,30 @@ function pickCandidate(results, title, year) {
 }
 
 async function matchTmdb(item, tmdbType, stats) {
-  const q = encodeURIComponent(item.title);
-  const yearParam = item.year
-    ? (tmdbType === 'tv' ? `&first_air_date_year=${item.year}` : `&year=${item.year}`)
-    : '';
-  const lang = '&language=zh-CN&include_adult=false';
+  const raw = item.title;
+  const clean = cleanTitle(raw);
+  // 查询降级: 原名+年份 → 清洗名+年份 → 原名 → 清洗名
+  const queries = [];
+  const push = (q, withYear) => {
+    const yearParam = withYear && item.year
+      ? (tmdbType === 'tv' ? `&first_air_date_year=${item.year}` : `&year=${item.year}`)
+      : '';
+    const key = q + yearParam;
+    if (!queries.some(x => x.key === key)) queries.push({ key, q, yearParam });
+  };
+  push(raw, true);
+  if (clean !== raw) push(clean, true);
+  push(raw, false);
+  if (clean !== raw) push(clean, false);
 
-  let hit = null;
-  for (const withYear of [true, false]) {
-    if (withYear && !item.year) continue;
-    if (!withYear) stats.fallbackQueries++;
-    const res = await tmdb(`search/${tmdbType}?query=${q}${lang}${withYear ? yearParam : ''}`);
-    hit = pickCandidate(res.results, item.title, item.year);
-    if (hit) break;
+  for (const { q, yearParam } of queries) {
+    const res = await tmdb(`search/${tmdbType}?query=${encodeURIComponent(q)}&language=zh-CN&include_adult=false${yearParam}`);
+    const hit = pickCandidate(res.results, q, item.year);
+    if (hit) return hit;
+    stats.fallbackQueries++;
     await sleep(60);
   }
-  return hit;
+  return null;
 }
 
 function pickLogo(images) {

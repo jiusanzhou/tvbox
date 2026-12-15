@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: '只更新指定类目 (series 或 movie), 留空更新全部'
+        description: '只更新指定类目 (如 series, netflix_tv), 留空更新全部'
         required: false
         default: ''
       count:
@@ -49,7 +49,8 @@ jobs:
           if git diff --cached --quiet; then
             echo "无变化, 跳过 commit"
           else
-            S=$(node -e "const d=require('./rank/latest.json');console.log('series='+d.categories.series.items.length+' movie='+d.categories.movie.items.length+' unmatched='+d.missing)")
+            S=$(node -e "const d=require('./rank/latest.json');console.log(Object.entries(d.categories).map(([k,c])=>k+'='+c.items.length).join(' ')+' unmatched='+d.missing)")
             git commit -m "chore(rank): daily rank update [skip ci]" -m "$S"
-            git push
+            # build.yml 等可能已推进 main, push 失败时 rebase 后重试
+            git push || { git pull --rebase origin main && git push; }
           fi
