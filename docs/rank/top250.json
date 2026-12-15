@@ -1,0 +1,1299 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T12:12:09.258Z",
+  "window": {
+    "start": "2026-12-15",
+    "end": "2026-12-15"
+  },
+  "region": {
+    "id": "chinese",
+    "title": "中文",
+    "countries": [
+      "CN"
+    ],
+    "language": "zh-CN"
+  },
+  "category": "top250",
+  "selection": "site_ranking",
+  "sort": "rank.asc",
+  "limit": 20,
+  "sources": [
+    {
+      "key": "douban_movie_top250",
+      "site": "豆瓣",
+      "name": "豆瓣电影 Top250",
+      "count": 20
+    }
+  ],
+  "stats": {
+    "sourceUpdatedAt": "2026-12-15T12:12:09.258Z",
+    "requested": 20,
+    "matched": 20,
+    "unmatched": 0,
+    "fallbackQueries": 0,
+    "sourcesFailed": []
+  },
+  "items": [
+    {
+      "id": "1292052",
+      "type": "douban",
+      "tmdbId": 278,
+      "rank": 1,
+      "title": "肖申克的救赎",
+      "originalTitle": "The Shawshank Redemption",
+      "description": "银行家安迪·杜弗伦被控谋杀妻子及其情人，含冤入狱，被判两个终身监禁。在肖申克监狱中，他与同为囚犯的瑞德逐渐建立起深厚友谊，并在残酷的牢狱生活中始终怀抱对自由的希望。改编自斯蒂芬·金的同名中篇小说。",
+      "releaseDate": "1994",
+      "logoPath": "/oW78Km1bhNE0awyMRo7YNZyTc3Y.png",
+      "backdropPath": "/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/aAdnwqwkKX5PPcr8EdtaiA8AZVl.jpg",
+      "rating": 9.7,
+      "voteCount": 3373366,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 59.5228,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "4027",
+          "name": "弗兰克·德拉邦特"
+        }
+      ],
+      "actors": [
+        {
+          "id": "504",
+          "name": "蒂姆·罗宾斯"
+        },
+        {
+          "id": "192",
+          "name": "摩根·弗里曼"
+        },
+        {
+          "id": "4029",
+          "name": "鲍勃·冈顿"
+        },
+        {
+          "id": "6573",
+          "name": "威廉姆·赛德勒"
+        }
+      ]
+    },
+    {
+      "id": "1291546",
+      "type": "douban",
+      "tmdbId": 10997,
+      "rank": 2,
+      "title": "霸王别姬",
+      "originalTitle": "霸王别姬",
+      "description": "段小楼与程蝶衣是一对自幼一起学戏长大的师兄弟，两人在舞台上配合天衣无缝，尤其一出《霸王别姬》更是誉满京城，并约定要合演一辈子。然而，两人对戏剧与人生的理解截然不同：段小楼深知戏非人生，程蝶衣却早已人戏不分。后来，段小楼迎娶菊仙，三人之间由此产生复杂的情感纠葛。随着时代风云不断变迁，他们的命运也一次次被卷入其中，舞台上的霸王与虞姬，逐渐与现实中的爱恨、选择和人生交织在一起……",
+      "releaseDate": "1993",
+      "logoPath": "/hTqI4wIQbUWbwHIouq3Bz43he4s.png",
+      "backdropPath": "/bBiZN1epQTu3F8iFLBuMhc4TRzr.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/5AFb0onaTd0Pbo5Q2uAVTFL8XTX.jpg",
+      "rating": 9.6,
+      "voteCount": 2472207,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China",
+        "Hong Kong SAR China"
+      ],
+      "popularity": 12.4311,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "20640",
+          "name": "陈凯歌"
+        }
+      ],
+      "actors": [
+        {
+          "id": "69637",
+          "name": "张国荣"
+        },
+        {
+          "id": "65277",
+          "name": "张丰毅"
+        },
+        {
+          "id": "643",
+          "name": "巩俐"
+        },
+        {
+          "id": "67765",
+          "name": "吕齐"
+        }
+      ]
+    },
+    {
+      "id": "1292722",
+      "type": "douban",
+      "tmdbId": 597,
+      "rank": 3,
+      "title": "泰坦尼克号",
+      "originalTitle": "Titanic",
+      "description": "以1912年泰坦尼克号首航沉没事件为背景。少女露丝与年轻画家杰克在泰坦尼克号的首航途中相遇相恋。然而，当巨轮撞上冰山，这段爱情也迎来了生死考验。",
+      "releaseDate": "1997",
+      "logoPath": "/fzizko12LUWVeGeEKyCUMcErGhy.png",
+      "backdropPath": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lFYUkUPcFXDzZzSfkiCDsvHIJxj.jpg",
+      "rating": 9.5,
+      "voteCount": 2549574,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10749",
+          "title": "爱情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 36.7507,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2710",
+          "name": "詹姆斯·卡梅隆"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6193",
+          "name": "莱昂纳多·迪卡普里奥"
+        },
+        {
+          "id": "204",
+          "name": "凯特·温斯莱特"
+        },
+        {
+          "id": "1954",
+          "name": "比利·赞恩"
+        },
+        {
+          "id": "8534",
+          "name": "凯西·贝茨"
+        }
+      ]
+    },
+    {
+      "id": "1292720",
+      "type": "douban",
+      "tmdbId": 13,
+      "rank": 4,
+      "title": "阿甘正传",
+      "originalTitle": "Forrest Gump",
+      "description": "阿甘出生在美国南方阿拉巴马州一个闭塞的小镇，智商只有75，然而他的妈妈是一位性格坚强的女性，她常常鼓励阿甘要自强不息。阿甘像普通孩子一样上学，并认识了一生的朋友和挚爱珍妮。在珍妮和妈妈的爱护下，阿甘凭着自己出众的奔跑能力，开始了一生不停的奔跑。他先后成为橄榄球明星、越战英雄、乒乓球外交使者和亿万富翁，但始终忘不了珍妮。一次次匆匆的相聚与离别，更加深了阿甘对她的思念。有一天，阿甘收到珍妮的来信，他们终于又要见面……",
+      "releaseDate": "1994",
+      "logoPath": "/9GLKlv1x0duKEij6KJeP37a4ozn.png",
+      "backdropPath": "/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/pplybKImR7LKzSVzRylK6Cl4dzm.jpg",
+      "rating": 9.5,
+      "voteCount": 2474382,
+      "mediaType": "movie",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10749",
+          "title": "爱情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 34.9673,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "24",
+          "name": "罗伯特·泽米吉斯"
+        }
+      ],
+      "actors": [
+        {
+          "id": "31",
+          "name": "汤姆·汉克斯"
+        },
+        {
+          "id": "32",
+          "name": "罗宾·怀特"
+        },
+        {
+          "id": "33",
+          "name": "加里·西尼斯"
+        },
+        {
+          "id": "34",
+          "name": "麦凯尔泰·威廉逊"
+        }
+      ]
+    },
+    {
+      "id": "1291561",
+      "type": "douban",
+      "tmdbId": 129,
+      "rank": 5,
+      "title": "千与千寻",
+      "originalTitle": "千と千尋の神隠し",
+      "description": "0岁少女荻野千寻随父母搬家途中，误入神秘的神灵世界。父母因擅自取食而被变成猪，为了救回父母，千寻不得不在魔女汤婆婆经营的澡堂「油屋」工作，并在这个奇异世界中寻找回家的方法。",
+      "releaseDate": "2001",
+      "logoPath": "/bIM7zi90Z8NYxvZkYU6lkmWJGKh.png",
+      "backdropPath": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/dnwMqbndJpOEhoVqjlMU9U7LFle.jpg",
+      "rating": 9.4,
+      "voteCount": 2588222,
+      "mediaType": "movie",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10751",
+          "title": "家庭"
+        },
+        {
+          "id": "14",
+          "title": "奇幻"
+        },
+        {
+          "id": "12",
+          "title": "冒险"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 46.8144,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "608",
+          "name": "宫崎骏"
+        }
+      ],
+      "actors": [
+        {
+          "id": "19587",
+          "name": "柊瑠美"
+        },
+        {
+          "id": "19588",
+          "name": "入野自由"
+        },
+        {
+          "id": "19589",
+          "name": "夏木真理"
+        },
+        {
+          "id": "19590",
+          "name": "内藤刚志"
+        }
+      ]
+    },
+    {
+      "id": "1889243",
+      "type": "douban",
+      "tmdbId": 157336,
+      "rank": 6,
+      "title": "星际穿越",
+      "originalTitle": "Interstellar",
+      "description": "一支先驱者团队肩负人类历史上最重要的使命。前飞行员、如今务农的库珀不得不离开家人和濒临崩溃的地球，率领探险队前往银河系之外，寻找人类在星辰间延续未来的可能。",
+      "releaseDate": "2014",
+      "logoPath": "/zHoDJoAnUIEaHER3xqKxDWLaJAK.png",
+      "backdropPath": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/spQm5r317XPNHK1941ChWmqzkZs.jpg",
+      "rating": 9.4,
+      "voteCount": 2248075,
+      "mediaType": "movie",
+      "genreTitle": "冒险",
+      "genreItems": [
+        {
+          "id": "12",
+          "title": "冒险"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "878",
+          "title": "科幻"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 72.9677,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "525",
+          "name": "克里斯托弗·诺兰"
+        }
+      ],
+      "actors": [
+        {
+          "id": "10297",
+          "name": "马修·麦康纳"
+        },
+        {
+          "id": "1813",
+          "name": "安妮·海瑟薇"
+        },
+        {
+          "id": "3895",
+          "name": "迈克尔·凯恩"
+        },
+        {
+          "id": "83002",
+          "name": "杰西卡·查斯坦"
+        }
+      ]
+    },
+    {
+      "id": "1292063",
+      "type": "douban",
+      "tmdbId": 637,
+      "rank": 7,
+      "title": "美丽人生",
+      "originalTitle": "La vita è bella",
+      "description": "1939年的意大利，乐观幽默的犹太青年圭多邂逅了女教师多拉。经过一连串阴差阳错，两人相爱成家，并有了儿子乔舒亚。然而随着战争的阴影逼近，圭多和儿子因犹太身份被强行送往集中营，没有犹太血统的多拉也毅然选择同行。为了保护年幼的乔舒亚免受残酷现实的伤害，圭多把集中营里的生活编成一场游戏，并告诉他获胜的奖品是一辆真正的坦克。在恐惧与苦难之中，圭多用幽默、想象和父爱守护着儿子的童真，也始终怀抱着一家人再次团聚的希望……",
+      "releaseDate": "1997",
+      "logoPath": "/wqtZPhlvIxwPW3A6xRBUYEXpGRY.png",
+      "backdropPath": "/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/84PPFpTTMO83bPy19v7JgdNklDp.jpg",
+      "rating": 9.5,
+      "voteCount": 1508819,
+      "mediaType": "movie",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "it",
+      "originCountries": [
+        "Italy"
+      ],
+      "popularity": 19.9581,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "4818",
+          "name": "罗伯托·贝尼尼"
+        }
+      ],
+      "actors": [
+        {
+          "id": "4818",
+          "name": "罗伯托·贝尼尼"
+        },
+        {
+          "id": "9235",
+          "name": "尼可莱塔·布拉斯基"
+        },
+        {
+          "id": "9236",
+          "name": "乔治·坎塔里尼"
+        },
+        {
+          "id": "9237",
+          "name": "朱斯蒂诺·杜拉诺"
+        }
+      ]
+    },
+    {
+      "id": "1295644",
+      "type": "douban",
+      "tmdbId": 101,
+      "rank": 8,
+      "title": "这个杀手不太冷",
+      "originalTitle": "Léon",
+      "description": "里昂是名孤独的职业杀手，受人雇佣。一天，邻居家小姑娘马蒂尔达敲开他的房门，要求在他那里暂避杀身之祸。原来邻居家的主人是警方缉毒组的眼线，只因贪污了一小包毒品而遭恶警杀害全家的惩罚。马蒂尔达得到里昂的留救，幸免于难，并留在里昂那里。里昂教小女孩使枪，她教里昂法文，两人关系日趋亲密，相处融洽。女孩想着去报仇，反倒被抓，里昂及时赶到，将女孩救回。混杂着哀怨情仇的正邪之战渐次升级，更大的冲突在所难免……",
+      "releaseDate": "1994",
+      "logoPath": "/2PO4Uo85ohH4X1iR393d31ZYweL.png",
+      "backdropPath": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wT9bYGpoFnJGiRaRF9DErVjZ7qo.jpg",
+      "rating": 9.4,
+      "voteCount": 2592160,
+      "mediaType": "movie",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "28",
+          "title": "动作"
+        }
+      ],
+      "language": "fr",
+      "originCountries": [
+        "France"
+      ],
+      "popularity": 24.2469,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "59",
+          "name": "吕克·贝松"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1003",
+          "name": "让·雷诺"
+        },
+        {
+          "id": "524",
+          "name": "娜塔莉·波特曼"
+        },
+        {
+          "id": "64",
+          "name": "加里·奥德曼"
+        },
+        {
+          "id": "1004",
+          "name": "丹尼·艾洛"
+        }
+      ]
+    },
+    {
+      "id": "3541415",
+      "type": "douban",
+      "tmdbId": 27205,
+      "rank": 9,
+      "title": "盗梦空间",
+      "originalTitle": "Inception",
+      "description": "道姆·柯布与同事阿瑟和纳什在一次针对日本能源大亨齐藤（渡边谦 饰）的盗梦行动中失败，反被齐藤利用。齐藤威逼利诱因遭通缉而流亡海外的柯布帮他拆分他竞争对手的公司，采取极端措施在其唯一继承人罗伯特·费希尔的深层潜意识中种下放弃家族公司、自立门户的想法。为了重返美国，柯布偷偷求助于岳父迈尔斯，吸收了年轻的梦境设计师艾里阿德妮、梦境演员艾姆斯和药剂师约瑟夫加入行动。在一层层递进的梦境中，柯布不仅要对付费希尔潜意识的本能反抗，还必须直面已逝妻子梅尔的处处破坏，实际情况远比预想危险得多……",
+      "releaseDate": "2010",
+      "logoPath": "/r9CBkiQlCDsis2wepfttk4DqxoJ.png",
+      "backdropPath": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/jc45pxTMTuOlBilSItOejMAMH34.jpg",
+      "rating": 9.4,
+      "voteCount": 2374217,
+      "mediaType": "movie",
+      "genreTitle": "动作",
+      "genreItems": [
+        {
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "878",
+          "title": "科幻"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 63.5258,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "525",
+          "name": "克里斯托弗·诺兰"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6193",
+          "name": "莱昂纳多·迪卡普里奥"
+        },
+        {
+          "id": "24045",
+          "name": "约瑟夫·高登-莱维特"
+        },
+        {
+          "id": "3899",
+          "name": "渡边谦"
+        },
+        {
+          "id": "2524",
+          "name": "汤姆·哈迪"
+        }
+      ]
+    },
+    {
+      "id": "1292064",
+      "type": "douban",
+      "tmdbId": 37165,
+      "rank": 10,
+      "title": "楚门的世界",
+      "originalTitle": "The Truman Show",
+      "description": "楚门·伯班克过着看似平凡而安稳的生活，却总觉得身边有些事情不太对劲：曾经突然消失的初恋、早已溺水身亡却似乎再次出现的父亲，以及一次次阻止他离开家乡的意外。随着越来越多无法解释的异常发生，楚门开始怀疑自己熟悉的生活并不像表面那样真实，甚至感觉无论走到哪里都有人在注视着自己。为了找到失踪的初恋，也为了弄清隐藏在日常生活背后的真相，他决定不惜一切代价离开这个生活了三十多年的世界……",
+      "releaseDate": "1998",
+      "logoPath": "/lXn7jquacKEF5SuiYJE9ROJE3FW.png",
+      "backdropPath": "/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nAnzFcqORitpwvRQPceIt4mcm8G.jpg",
+      "rating": 9.4,
+      "voteCount": 2069984,
+      "mediaType": "movie",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 25.8843,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2690",
+          "name": "彼得·威尔"
+        }
+      ],
+      "actors": [
+        {
+          "id": "206",
+          "name": "金·凯瑞"
+        },
+        {
+          "id": "228",
+          "name": "艾德·哈里斯"
+        },
+        {
+          "id": "350",
+          "name": "劳拉·琳妮"
+        },
+        {
+          "id": "11315",
+          "name": "诺亚·艾默里奇"
+        }
+      ]
+    },
+    {
+      "id": "1295124",
+      "type": "douban",
+      "tmdbId": 424,
+      "rank": 11,
+      "title": "辛德勒的名单",
+      "originalTitle": "Schindler's List",
+      "description": "1939年，纳粹德国入侵波兰。德国商人奥斯卡·辛德勒来到被占领的克拉科夫，利用自己的人脉和金钱开办了一家搪瓷厂，并雇用被迫劳动的犹太人生产军需用品，希望借战争获取财富。随着纳粹对犹太人的迫害不断升级，辛德勒亲眼目睹了克拉科夫犹太区遭到清剿，以及无数普通人被驱逐和杀害。曾经只关心生意与利益的他开始发生改变，并利用自己的工厂、财富以及与纳粹官员之间的关系，尽可能保护身边的犹太工人。在愈发疯狂的屠杀与战争阴影下，一场以生命为代价的救援也由此悄然展开……",
+      "releaseDate": "1993",
+      "logoPath": "/m9qt31fjmmK3HBdAiGmtBFxvroR.png",
+      "backdropPath": "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/7VR9AXYa3VYF20jDWfI7w9sSJ2D.jpg",
+      "rating": 9.5,
+      "voteCount": 1268716,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "36",
+          "title": "历史"
+        },
+        {
+          "id": "10752",
+          "title": "战争"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 27.5033,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "488",
+          "name": "史蒂文·斯皮尔伯格"
+        }
+      ],
+      "actors": [
+        {
+          "id": "3896",
+          "name": "连姆·尼森"
+        },
+        {
+          "id": "2282",
+          "name": "本·金斯利"
+        },
+        {
+          "id": "5469",
+          "name": "拉尔夫·费因斯"
+        },
+        {
+          "id": "6692",
+          "name": "卡罗琳·古道尔"
+        }
+      ]
+    },
+    {
+      "id": "3011091",
+      "type": "douban",
+      "tmdbId": 28178,
+      "rank": 12,
+      "title": "忠犬八公的故事",
+      "originalTitle": "Hachi: A Dog's Tale",
+      "description": "八公 是一条谜一样的犬，因为没有人知道它从哪里来。教授帕克 在小镇的火车站拣到一只走失的小狗，冥冥中似乎注定小狗和帕克教授有着某种缘分，帕克一抱起这只小狗就再也放不下来，最终，帕克对小狗八公的疼爱感化了起初极力反对养狗的妻子卡特。八公在帕克的呵护下慢慢长大，帕克上班时八公会一直把他送到车站，下班时八公也会早早便爬在车站等候，八公的忠诚让小镇的人家对它更加疼爱。有一天，八公在帕克要上班时表现异常，居然玩起了以往从来不会的捡球游戏，八公的表现让帕克非常满意，可是就是在那天，帕克因病去世。帕克的妻子、女儿安迪 及女婿迈克尔 怀着无比沉痛的心情埋葬了帕克，可是不明就里的八公却依然每天傍晚五点准时守候在小站的门前，等待着主人归来……",
+      "releaseDate": "2009",
+      "logoPath": "/z1TPg3spdacd3B5yih60uHSHYMf.png",
+      "backdropPath": "/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/fCRj02jAyqzDvPEUceFYEA7WmWM.jpg",
+      "rating": 9.4,
+      "voteCount": 1568144,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10751",
+          "title": "家庭"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 10.7487,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "5306",
+          "name": "莱塞·霍尔斯道姆"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1205",
+          "name": "理查·基尔"
+        },
+        {
+          "id": "11148",
+          "name": "琼·艾伦"
+        },
+        {
+          "id": "20376",
+          "name": "莎拉露瑪"
+        },
+        {
+          "id": "11398",
+          "name": "田川洋行"
+        }
+      ]
+    },
+    {
+      "id": "1292001",
+      "type": "douban",
+      "tmdbId": 10376,
+      "rank": 13,
+      "title": "海上钢琴师",
+      "originalTitle": "La leggenda del pianista sull'oceano",
+      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
+      "releaseDate": "1998",
+      "logoPath": "/yFhCKKqzZGXyxQVEtT5s8mBYVJu.png",
+      "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
+      "rating": 9.3,
+      "voteCount": 1918670,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10402",
+          "title": "音乐"
+        }
+      ],
+      "language": "it",
+      "originCountries": [
+        "Italy"
+      ],
+      "popularity": 6.9489,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "65314",
+          "name": "朱塞佩·托纳多雷"
+        }
+      ],
+      "actors": [
+        {
+          "id": "3129",
+          "name": "蒂姆·罗斯"
+        },
+        {
+          "id": "3201",
+          "name": "普路特·泰勒·文斯"
+        },
+        {
+          "id": "59373",
+          "name": "梅兰尼·蒂埃里"
+        },
+        {
+          "id": "5502",
+          "name": "比尔·努恩"
+        }
+      ]
+    },
+    {
+      "id": "25662329",
+      "type": "douban",
+      "tmdbId": 269149,
+      "rank": 14,
+      "title": "疯狂动物城",
+      "originalTitle": "Zootopia",
+      "description": "在所有哺乳动物共同生活的现代都市“疯狂动物城”，兔子朱迪从小就梦想成为一名警察。凭借自己的努力，她终于从警校毕业，成为疯狂动物城警察局第一只兔子警官。然而初来乍到的朱迪并没有得到重用，而是被安排负责街头停车执法。与此同时，城中接连发生动物失踪事件，一心想证明自己的朱迪主动接下寻找失踪水獭的案件，并必须在48小时内查出线索，否则便要离开警局。调查过程中，她不得不与精明狡猾的狐狸尼克合作。原本互不信任的一兔一狐由此成为临时搭档，而这起看似普通的失踪案，也逐渐牵出隐藏在疯狂动物城背后的秘密……",
+      "releaseDate": "2016",
+      "logoPath": "/p7olORhbQXcbu8EgkoGhrGuue5n.png",
+      "backdropPath": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/6L0nYQqqEYPaSMjmsWH8dr8I4Sk.jpg",
+      "rating": 9.3,
+      "voteCount": 2376659,
+      "mediaType": "movie",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "12",
+          "title": "冒险"
+        },
+        {
+          "id": "10751",
+          "title": "家庭"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 27.9876,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "76595",
+          "name": "拜恩·霍华德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "417",
+          "name": "詹妮弗·古德温"
+        },
+        {
+          "id": "23532",
+          "name": "杰森·贝特曼"
+        },
+        {
+          "id": "17605",
+          "name": "伊德瑞斯·艾尔巴"
+        },
+        {
+          "id": "213001",
+          "name": "珍妮·斯蕾特"
+        }
+      ]
+    },
+    {
+      "id": "3793023",
+      "type": "douban",
+      "tmdbId": 20453,
+      "rank": 15,
+      "title": "三傻大闹宝莱坞",
+      "originalTitle": "3 Idiots",
+      "description": "十年前，法兰、拉杜与兰乔在印度顶尖的皇家工程学院相识并成为好友。面对竞争激烈、崇尚成绩与服从的教育环境，特立独行的兰乔始终坚持真正的学习来自兴趣与理解，并一次次挑战校长“病毒”的教育理念。他的想法也逐渐影响着背负家庭期待的法兰和拉杜，鼓励两人重新思考自己真正想要的人生。与此同时，兰乔与信奉死记硬背的模范生“消音器”针锋相对，两人甚至立下十年后再论成败的约定。十年过去，当法兰和拉杜再次踏上寻找这位昔日好友的旅程，那段关于友情、梦想与选择的大学往事也随之重新浮现……",
+      "releaseDate": "2009",
+      "logoPath": "/3jurZc2Z999421YJ3OrIr4ZggGH.png",
+      "backdropPath": "/u7kuUaySqXBVAtqEl9vkTkAzHV9.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/3Kdkci7FE36fWcsuoeGFYApBBE1.jpg",
+      "rating": 9.2,
+      "voteCount": 2116144,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "hi",
+      "originCountries": [
+        "India"
+      ],
+      "popularity": 10.2537,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "85675",
+          "name": "拉吉库马尔·希拉尼"
+        }
+      ],
+      "actors": [
+        {
+          "id": "52763",
+          "name": "阿米尔·汗"
+        },
+        {
+          "id": "85519",
+          "name": "马达范 R"
+        },
+        {
+          "id": "53674",
+          "name": "沙尔曼·乔什"
+        },
+        {
+          "id": "37233",
+          "name": "卡琳娜·卡普"
+        }
+      ]
+    },
+    {
+      "id": "2131459",
+      "type": "douban",
+      "tmdbId": 10681,
+      "rank": 16,
+      "title": "机器人总动员",
+      "originalTitle": "WALL·E",
+      "description": "公元2805年，地球因严重的环境污染和堆积如山的垃圾早已不再适合人类居住，人类乘坐巨型飞船离开家园，只留下大批垃圾清理机器人继续工作。数百年过去，大多数机器人陆续损坏，只有一台名叫瓦力（WALL·E）的机器人仍然日复一日地清理着这颗荒废的星球。漫长的孤独生活让瓦力逐渐拥有了自己的个性，他喜欢收集人类遗留下来的各种小物件，观看古老的歌舞电影，身边还有一只蟑螂作伴。直到某天，一艘飞船突然降临地球，带来了一台名叫伊芙的先进探测机器人。伊芙肩负着寻找植物生命的任务，而瓦力则被这位陌生的访客深深吸引。两个机器人之间的相遇，也让瓦力平静而重复的生活发生了改变，并将他带向一场意想不到的太空冒险……",
+      "releaseDate": "2008",
+      "logoPath": "/faaWK20H8ojkWtVPL0hhvxlcYBB.png",
+      "backdropPath": "/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/u4g3ZOWaxwObKPEh59qWJJjRdXu.jpg",
+      "rating": 9.3,
+      "voteCount": 1535802,
+      "mediaType": "movie",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10751",
+          "title": "家庭"
+        },
+        {
+          "id": "878",
+          "title": "科幻"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 25.1644,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "7",
+          "name": "安德鲁·斯坦顿"
+        }
+      ],
+      "actors": [
+        {
+          "id": "670",
+          "name": "本·贝尔特"
+        },
+        {
+          "id": "72754",
+          "name": "艾丽莎·奈特"
+        },
+        {
+          "id": "60074",
+          "name": "杰夫·格尔林"
+        },
+        {
+          "id": "20753",
+          "name": "佛莱德·威拉特"
+        }
+      ]
+    },
+    {
+      "id": "1291549",
+      "type": "douban",
+      "tmdbId": 5528,
+      "rank": 17,
+      "title": "放牛班的春天",
+      "originalTitle": "Les Choristes",
+      "description": "1949年的法国乡村，音乐家克莱门特·马修来到一所名为“池塘之底”的男子寄宿学校担任助理教师。这里的学生大多顽皮难管，体罚和高压管教更是司空见惯。性格温和的马修不认同校长的教育方式，决定尝试用音乐改变这些孩子。他重新创作合唱曲，组织起一支合唱团，希望用歌声打开学生们封闭的心灵。在这个过程中，马修发现性格敏感孤僻的皮埃尔拥有非同一般的歌唱天赋，也开始尝试引导这个难以接近的少年找到属于自己的声音。随着歌声在校园中响起，这群曾被视为“问题儿童”的孩子，也逐渐发生着意想不到的变化……",
+      "releaseDate": "2004",
+      "logoPath": "/3xUdU4JFLaHvtQEAyUFu18r6462.png",
+      "backdropPath": "/eWYrrdCKd4bjOKB9DB0HtRUhI1o.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/d623rdQLxw7QhdP7ECsz1UkJrHl.jpg",
+      "rating": 9.3,
+      "voteCount": 1501438,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "10402",
+          "title": "音乐"
+        }
+      ],
+      "language": "fr",
+      "originCountries": [
+        "France",
+        "Switzerland"
+      ],
+      "popularity": 6.3885,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "43993",
+          "name": "克里斯托夫·巴哈蒂"
+        }
+      ],
+      "actors": [
+        {
+          "id": "21171",
+          "name": "热拉尔·朱尼奥"
+        },
+        {
+          "id": "7693",
+          "name": "弗朗索瓦·贝莱昂"
+        },
+        {
+          "id": "22306",
+          "name": "凯德·麦拉德"
+        },
+        {
+          "id": "43998",
+          "name": "让-保罗·博奈雷"
+        }
+      ]
+    },
+    {
+      "id": "1296141",
+      "type": "douban",
+      "tmdbId": 37257,
+      "rank": 18,
+      "title": "控方证人",
+      "originalTitle": "Witness for the Prosecution",
+      "description": "本片改编自阿加莎·克里斯蒂同名小说。  伦敦著名刑案辩护律师韦菲爵士接受了心脏病治疗，但是身体依旧虚弱，第一天回家休养，护士一直严厉监督他服药，并杜绝烟酒。管家为了便于上楼，还专门为他修了电梯。但是，种种关心照顾，对于这位桀骜不驯、牙尖嘴利的大律师根本不起作用，反倒是一纸诉状令他倍感兴奋。律师梅休和当事人沃尔登门拜访，请他出山打官司。原来，沃尔结识了富婆，两人相见甚欢，虽然仆人对他发明的打蛋器充满鄙夷，但是富婆却对他充满爱意，甚至为他修改了遗嘱，把8万英镑留给了他。然而，富婆却惨遭毒手。于是，沃尔成为警方的头号嫌疑犯。他的唯一证人是妻子克里斯汀，然而后者登门时的冷漠与淡定，令韦菲爵士怀疑这其中另有隐情。在扑朔迷离的案件背后，隐藏着一个个环环相扣、不可告人的秘密……",
+      "releaseDate": "1957",
+      "logoPath": "/scunP6rvgJGQrd0GYDWyKBq08Vt.png",
+      "backdropPath": "/evUB9YKE5IPPtQOchcEF6hS90BO.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/eooywjyO0xC2vpSmbaockc83bhI.jpg",
+      "rating": 9.6,
+      "voteCount": 773322,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 8.8666,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3146",
+          "name": "比利·怀尔德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "10922",
+          "name": "泰隆·鲍华"
+        },
+        {
+          "id": "2896",
+          "name": "玛琳·黛德丽"
+        },
+        {
+          "id": "10921",
+          "name": "查尔斯·劳顿"
+        },
+        {
+          "id": "2926",
+          "name": "爱尔莎·兰切斯特"
+        }
+      ]
+    },
+    {
+      "id": "1307914",
+      "type": "douban",
+      "tmdbId": 10775,
+      "rank": 19,
+      "title": "无间道",
+      "originalTitle": "無間道",
+      "description": "多年前，黑帮成员刘建明奉韩琛之命进入警队，逐渐成为一名真正的警察；与此同时，警校学员陈永仁则接受秘密任务，被安排潜入韩琛的犯罪集团。多年过去，两个人都在各自的身份中越陷越深：陈永仁渴望结束漫长的卧底生涯，重新以警察身份生活，而刘建明也开始对自己一直以来的选择产生动摇。一次警方针对韩琛的行动意外泄密，让警察与黑帮同时意识到自己的内部藏有卧底。为了保住身份，也为了找到潜伏在另一边的那个人，刘建明和陈永仁开始在彼此毫不知情的情况下展开一场危险的追查……",
+      "releaseDate": "2002",
+      "logoPath": "/pxHbshldveRIVNBfxsNs8ROA0VF.png",
+      "backdropPath": "/4Mm5l3TcKGynSNto0eyRJgBrkJ7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/Apy624adTXc4prITxtcVbEdUPUm.jpg",
+      "rating": 9.3,
+      "voteCount": 1599696,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "cn",
+      "originCountries": [
+        "Hong Kong SAR China"
+      ],
+      "popularity": 7.7769,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "66718",
+          "name": "麦兆辉"
+        }
+      ],
+      "actors": [
+        {
+          "id": "25246",
+          "name": "刘德华"
+        },
+        {
+          "id": "1337",
+          "name": "梁朝伟"
+        },
+        {
+          "id": "66717",
+          "name": "黄秋生"
+        },
+        {
+          "id": "26724",
+          "name": "曾志伟"
+        }
+      ]
+    },
+    {
+      "id": "20495023",
+      "type": "douban",
+      "tmdbId": 354912,
+      "rank": 20,
+      "title": "寻梦环游记",
+      "originalTitle": "Coco",
+      "description": "热爱音乐的少年米格出生在一个世代禁止族人接触音乐的家庭，却始终梦想成为偶像德拉库斯那样出色的音乐家。亡灵节当天，一连串意外让他闯入了绚丽神秘的亡灵世界。为了在天亮前回到家人身边，米格踏上寻找答案的旅程，并结识了落魄却机灵的乐手埃克托。两人在亡灵世界中一路同行，米格也逐渐接近家族尘封多年的往事，以及那条延续数代的音乐禁令背后的真正原因……",
+      "releaseDate": "2017",
+      "logoPath": "/3bkxE4Ps2NZTAxlrNyJL7VxxMtc.png",
+      "backdropPath": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vtgPOrShQFkDm1PWY3TKrPmlS5i.jpg",
+      "rating": 9.1,
+      "voteCount": 2046348,
+      "mediaType": "movie",
+      "genreTitle": "家庭",
+      "genreItems": [
+        {
+          "id": "10751",
+          "title": "家庭"
+        },
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10402",
+          "title": "音乐"
+        },
+        {
+          "id": "12",
+          "title": "冒险"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 27.2087,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "8",
+          "name": "李·昂克里奇"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1193391",
+          "name": "安东尼·冈萨雷斯"
+        },
+        {
+          "id": "258",
+          "name": "盖尔·加西亚·伯纳尔"
+        },
+        {
+          "id": "4589",
+          "name": "本杰明·布拉特"
+        },
+        {
+          "id": "10402",
+          "name": "阿兰娜·乌巴赫"
+        }
+      ]
+    }
+  ]
+}

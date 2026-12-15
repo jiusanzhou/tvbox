@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T11:44:41.234Z",
+  "generatedAt": "2026-12-15T12:11:19.640Z",
   "window": {
     "start": "2026-12-15",
     "end": "2026-12-15"
@@ -26,11 +26,11 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-15T11:44:41.234Z",
+    "sourceUpdatedAt": "2026-12-15T12:11:19.640Z",
     "requested": 40,
     "matched": 37,
     "unmatched": 3,
-    "fallbackQueries": 3,
+    "fallbackQueries": 6,
     "sourcesFailed": []
   },
   "items": [
@@ -47,7 +47,7 @@
       "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
       "rating": 6.5,
-      "voteCount": 281846,
+      "voteCount": 282002,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -65,6 +65,10 @@
         "China"
       ],
       "popularity": 54.3138,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2087969",
@@ -117,6 +121,10 @@
         "China"
       ],
       "popularity": 88.2928,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2089200",
@@ -171,6 +179,10 @@
       "language": "zh",
       "originCountries": [],
       "popularity": 8.2878,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [],
       "actors": [
         {
@@ -218,6 +230,10 @@
         "China"
       ],
       "popularity": 37.194,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "3641786",
@@ -274,6 +290,10 @@
         "China"
       ],
       "popularity": 25.7418,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1399721",
@@ -312,7 +332,7 @@
       "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
       "rating": 7.9,
-      "voteCount": 126317,
+      "voteCount": 126328,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -326,6 +346,10 @@
         "China"
       ],
       "popularity": 21.4363,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [],
       "actors": [
         {
@@ -351,7 +375,7 @@
       "backdropPath": "/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/1oKugvOeI1T4qtAFs737n7n5uRj.jpg",
       "rating": 6.7,
-      "voteCount": 11395,
+      "voteCount": 11408,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -365,6 +389,10 @@
         "China"
       ],
       "popularity": 12.005,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "589024",
@@ -403,7 +431,7 @@
       "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fONYOXlKcphO290BSGxSCjnMPZg.jpg",
       "rating": 8.1,
-      "voteCount": 337684,
+      "voteCount": 337696,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -417,6 +445,10 @@
         "China"
       ],
       "popularity": 7.955,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2817922",
@@ -455,7 +487,7 @@
       "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oEHYm8uzdqbfD5aIe1YBJLq2ko3.jpg",
       "rating": 5.5,
-      "voteCount": 6936,
+      "voteCount": 6956,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -473,6 +505,10 @@
         "China"
       ],
       "popularity": 9.1947,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1912415",
@@ -511,7 +547,7 @@
       "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/jzGDCMFErqM8Ceus8BNbyK8bzic.jpg",
       "rating": 7.9,
-      "voteCount": 61608,
+      "voteCount": 61613,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -525,6 +561,10 @@
         "China"
       ],
       "popularity": 4.9848,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1672874",
@@ -559,7 +599,7 @@
       "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nKhiK99WZohc3fJsTXJLf4SrSEY.jpg",
       "rating": 6.7,
-      "voteCount": 138894,
+      "voteCount": 138896,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -573,6 +613,10 @@
         "China"
       ],
       "popularity": 22.1911,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2192226",
@@ -603,7 +647,7 @@
       "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
       "rating": 8.8,
-      "voteCount": 34744,
+      "voteCount": 34749,
       "mediaType": "tv",
       "genreTitle": "War & Politics",
       "genreItems": [
@@ -617,6 +661,10 @@
         "China"
       ],
       "popularity": 7.342,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1832713",
@@ -655,7 +703,7 @@
       "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/kfurXRMH1ZkUoyT5HN72zLTQxzZ.jpg",
       "rating": 7.6,
-      "voteCount": 166086,
+      "voteCount": 166091,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -673,6 +721,10 @@
         "China"
       ],
       "popularity": 13.5767,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "4394301",
@@ -703,7 +755,7 @@
       "backdropPath": "/6RKO6EX15uF0locEPHzvm4Za43n.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gQuFRZI5AhEpyuX93SvfY5sgGfP.jpg",
       "rating": 7.8,
-      "voteCount": 79122,
+      "voteCount": 79128,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -717,6 +769,10 @@
         "China"
       ],
       "popularity": 3.8067,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2364052",
@@ -755,7 +811,7 @@
       "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/p1MA5VQyjZhWmelyRC75RuRu1CG.jpg",
       "rating": 6.7,
-      "voteCount": 10435,
+      "voteCount": 10439,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -769,6 +825,10 @@
         "China"
       ],
       "popularity": 6.9623,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [],
       "actors": [
         {
@@ -812,6 +872,10 @@
         "China"
       ],
       "popularity": 10.6374,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2914232",
@@ -868,6 +932,10 @@
         "China"
       ],
       "popularity": 26.7924,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [],
       "actors": [
         {
@@ -893,7 +961,7 @@
       "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/tIPP497RKNKxbBATEziGHjciS35.jpg",
       "rating": 6.3,
-      "voteCount": 36263,
+      "voteCount": 36270,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -907,6 +975,10 @@
         "China"
       ],
       "popularity": 6.1161,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1983460",
@@ -945,7 +1017,7 @@
       "backdropPath": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/m47ye7iQKzI06v7DHlrS8gm4klq.jpg",
       "rating": 7.1,
-      "voteCount": 6675,
+      "voteCount": 6688,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -967,6 +1039,10 @@
         "China"
       ],
       "popularity": 5.7464,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "3401691",
@@ -1001,7 +1077,7 @@
       "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/r5N8g3WEes9x1z76Sil614Do9Bv.jpg",
       "rating": 6.5,
-      "voteCount": 31902,
+      "voteCount": 31906,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1015,6 +1091,10 @@
         "China"
       ],
       "popularity": 10.9881,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1268616",
@@ -1045,7 +1125,7 @@
       "backdropPath": "/sQi1ZDSvFEslAEKn5QHfx5zKbIt.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3GNpPFZM6cuLMJCpuOFY0sgxHwf.jpg",
       "rating": 7.4,
-      "voteCount": 113417,
+      "voteCount": 113422,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -1063,6 +1143,10 @@
         "China"
       ],
       "popularity": 3.4707,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "3151403",
@@ -1115,6 +1199,10 @@
         "China"
       ],
       "popularity": 6.8761,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [],
       "actors": [
         {
@@ -1140,7 +1228,7 @@
       "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
       "rating": 7.5,
-      "voteCount": 1466,
+      "voteCount": 1469,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1154,6 +1242,10 @@
         "Taiwan"
       ],
       "popularity": 4.3713,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1908342",
@@ -1192,7 +1284,7 @@
       "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
       "rating": 6.5,
-      "voteCount": 43040,
+      "voteCount": 43042,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1206,6 +1298,8 @@
         "China"
       ],
       "popularity": 8.0714,
+      "searchable": false,
+      "searchSites": [],
       "directors": [
         {
           "id": "2106858",
@@ -1244,7 +1338,7 @@
       "backdropPath": "/rnv1xmBVexTmObJXWb0NuVsg4y9.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/6CT609w00EyrcUSZ4XFNfZJx19K.jpg",
       "rating": 6.7,
-      "voteCount": 10575,
+      "voteCount": 10578,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1262,6 +1356,10 @@
         "China"
       ],
       "popularity": 4.3077,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "5023661",
@@ -1300,7 +1398,7 @@
       "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eZmV0ziikof0upIm8s6Vz2pC9pp.jpg",
       "rating": 7.3,
-      "voteCount": 62579,
+      "voteCount": 62582,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1318,6 +1416,10 @@
         "China"
       ],
       "popularity": 6.3823,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1855783",
@@ -1370,6 +1472,10 @@
         "China"
       ],
       "popularity": 2.34,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "4830157",
@@ -1404,7 +1510,7 @@
       "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/jXn1BymqkQhc4cAQ79diSJmo0KD.jpg",
       "rating": 7,
-      "voteCount": 8186,
+      "voteCount": 8188,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1419,6 +1525,10 @@
         "Hong Kong SAR China"
       ],
       "popularity": 7.0294,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1026359",
@@ -1457,7 +1567,7 @@
       "backdropPath": "/hU6M4Ao9bEqwSz3qyMu9qgLHm3v.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gw7w4ssut616YOIRRMdy0d7JfkL.jpg",
       "rating": 6.4,
-      "voteCount": 27224,
+      "voteCount": 27222,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1471,6 +1581,10 @@
         "China"
       ],
       "popularity": 5.117,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2287153",
@@ -1509,7 +1623,7 @@
       "backdropPath": "/Agg3jHAbPAnKdTEfBcESa6hefdW.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3RrrTbz5zYmv8nZEj4PDXX47axi.jpg",
       "rating": 4.7,
-      "voteCount": 14093,
+      "voteCount": 14097,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1523,6 +1637,10 @@
         "China"
       ],
       "popularity": 9.5448,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "3154562",
@@ -1561,7 +1679,7 @@
       "backdropPath": "/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg",
       "rating": 7.2,
-      "voteCount": 43280,
+      "voteCount": 43281,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -1575,6 +1693,10 @@
         "China"
       ],
       "popularity": 5.4858,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2313927",
@@ -1613,7 +1735,7 @@
       "backdropPath": "/s9YSQAJtXjimsjBVsqLtJNnIjEs.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/b9ngtGNgaHBbLihRrT0MsPRY0GW.jpg",
       "rating": 7.1,
-      "voteCount": 58980,
+      "voteCount": 58981,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -1635,6 +1757,10 @@
         "China"
       ],
       "popularity": 3.5304,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2898772",
@@ -1687,6 +1813,10 @@
         "China"
       ],
       "popularity": 7.1082,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1608954",
@@ -1731,6 +1861,10 @@
         "China"
       ],
       "popularity": 6.8589,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2795328",
@@ -1769,7 +1903,7 @@
       "backdropPath": "/28u4q3fPzXmbyf3BoiWweUOuuzj.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oCXm0csr9PMkJGOTxDDYduK9AbO.jpg",
       "rating": 6.9,
-      "voteCount": 25655,
+      "voteCount": 25656,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -1783,6 +1917,10 @@
         "China"
       ],
       "popularity": 4.7185,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "1194706",
@@ -1835,6 +1973,10 @@
         "China"
       ],
       "popularity": 1.3262,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [],
       "actors": [
         {
@@ -1874,6 +2016,10 @@
         "Taiwan"
       ],
       "popularity": 2.4686,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "581874",

@@ -1,0 +1,1071 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T12:11:36.996Z",
+  "window": {
+    "start": "2026-12-15",
+    "end": "2026-12-15"
+  },
+  "region": {
+    "id": "chinese",
+    "title": "中文",
+    "countries": [
+      "CN"
+    ],
+    "language": "zh-CN"
+  },
+  "category": "tv_us",
+  "selection": "site_ranking",
+  "sort": "rank.asc",
+  "limit": 20,
+  "sources": [
+    {
+      "key": "douban_tv_american",
+      "site": "豆瓣",
+      "name": "最近热门美剧",
+      "count": 18
+    }
+  ],
+  "stats": {
+    "sourceUpdatedAt": "2026-12-15T12:11:36.996Z",
+    "requested": 20,
+    "matched": 18,
+    "unmatched": 2,
+    "fallbackQueries": 27,
+    "sourcesFailed": []
+  },
+  "items": [
+    {
+      "id": "30145677",
+      "type": "douban",
+      "tmdbId": 291507,
+      "rank": 1,
+      "title": "青春共体 第一季",
+      "originalTitle": "The Body",
+      "description": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
+      "releaseDate": "2026",
+      "logoPath": "/oX9TIZJ764CvMhgEpuQX4wvdYfP.png",
+      "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+      "rating": 7.5,
+      "voteCount": 16043,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 65.2337,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "429728",
+          "name": "奎恩·谢法德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "5183527",
+          "name": "克里斯蒂娜·博吉克"
+        },
+        {
+          "id": "2850588",
+          "name": "吉娜·梅萨罗斯"
+        },
+        {
+          "id": "4705772",
+          "name": "萨拉·布斯坦尼"
+        },
+        {
+          "id": "3489398",
+          "name": "杰克逊·凯利"
+        }
+      ]
+    },
+    {
+      "id": "36137784",
+      "type": "douban",
+      "tmdbId": 213375,
+      "rank": 2,
+      "title": "幻视任务",
+      "originalTitle": "VisionQuest",
+      "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
+      "releaseDate": "2026",
+      "logoPath": "/oDuLlq9dkNfKaIZuUVrI3ZIPX4C.png",
+      "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
+      "rating": 8.5,
+      "voteCount": 24518,
+      "mediaType": "tv",
+      "genreTitle": "Sci-Fi & Fantasy",
+      "genreItems": [
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 47.9729,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1252001",
+          "name": "Terry Matalas"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6162",
+          "name": "保罗·贝坦尼"
+        },
+        {
+          "id": "13548",
+          "name": "詹姆斯·斯派德"
+        },
+        {
+          "id": "2307679",
+          "name": "Ruaridh Mollica"
+        },
+        {
+          "id": "19277",
+          "name": "Todd Stashwick"
+        }
+      ]
+    },
+    {
+      "id": "36806761",
+      "type": "douban",
+      "tmdbId": 270596,
+      "rank": 4,
+      "title": "头条背后：琼贝妮·拉姆齐谋杀案",
+      "originalTitle": "The Murder of JonBenét Ramsey",
+      "description": "女儿遇害后，佩茜和约翰·拉姆齐在悲痛中承受着外界的审视与质疑，而一场漏洞百出的调查也在各方冲突和媒体狂热的裹挟下逐渐失控。",
+      "releaseDate": "2026",
+      "logoPath": "/3utdzfGY2B6peA7ytyR3juxhrn8.png",
+      "backdropPath": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 39.3246,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1779492",
+          "name": "Harrison Query"
+        }
+      ],
+      "actors": [
+        {
+          "id": "55536",
+          "name": "梅丽莎·麦卡西"
+        },
+        {
+          "id": "2296",
+          "name": "克里夫·欧文"
+        },
+        {
+          "id": "3543561",
+          "name": "艾米丽·米切尔"
+        },
+        {
+          "id": "9828",
+          "name": "加内特·赫德兰"
+        }
+      ]
+    },
+    {
+      "id": "37218278",
+      "type": "douban",
+      "tmdbId": 283319,
+      "rank": 5,
+      "title": "翠鸟谋杀案",
+      "originalTitle": "Marble Hall Murders",
+      "description": "改编自安东尼·霍洛维茨的同名小说，也是苏珊·莱兰系列的第三部、最终篇。编辑苏珊·莱兰受邀参与阿提克斯·潘德系列续作的创作，却意外卷入另一宗真实谋杀案，并成为嫌疑人。与此同时，小说中的侦探阿提克斯·潘德前往科孚岛，调查玛格丽特·查尔方特夫人的谋杀案。",
+      "releaseDate": "2026",
+      "logoPath": "/A6Gv3CkvsadGAuIcNdnYJeAwb1f.png",
+      "backdropPath": "/woa9xtYfw1dib4JLnvQdLSZK0D2.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/4uKAIiQ9VXvnq7UkvJkk7pwntGU.jpg",
+      "rating": 8.3,
+      "voteCount": 37269,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "Ireland"
+      ],
+      "popularity": 7.6291,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1795703",
+          "name": "Rebecca Gatward"
+        }
+      ],
+      "actors": [
+        {
+          "id": "72305",
+          "name": "莱丝利·曼维尔"
+        },
+        {
+          "id": "15740",
+          "name": "蒂姆·麦克穆伦"
+        },
+        {
+          "id": "4042246",
+          "name": "Luke Lambert"
+        },
+        {
+          "id": "205258",
+          "name": "哈里·劳埃德"
+        }
+      ]
+    },
+    {
+      "id": "37070173",
+      "type": "douban",
+      "tmdbId": 288672,
+      "rank": 6,
+      "title": "傲慢与偏见",
+      "originalTitle": "Pride and Prejudice",
+      "description": "改编自简·奥斯汀的同名小说。富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。",
+      "releaseDate": "2026",
+      "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
+      "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
+      "rating": 6.7,
+      "voteCount": 2901,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 29.234,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3557876",
+          "name": "Dolly Alderton"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2324569",
+          "name": "艾玛·科林"
+        },
+        {
+          "id": "1334638",
+          "name": "杰克·劳登"
+        },
+        {
+          "id": "17328",
+          "name": "卢夫斯·塞维尔"
+        },
+        {
+          "id": "39187",
+          "name": "奥利维娅·科尔曼"
+        }
+      ]
+    },
+    {
+      "id": "35857367",
+      "type": "douban",
+      "tmdbId": 287296,
+      "rank": 7,
+      "title": "蜜谍",
+      "originalTitle": "Honey",
+      "description": "1982年，东柏林。24岁的Martha是英国军情六处的一名深度卧底特工。身处敌营，时刻面临身份暴露的威胁，她竭力躲避斯塔西柏林办公室反间谍部门新任负责人Friedrich的追查，而此人专门负责打击英国目标。Martha发现自己在Friedrich与鲁莽傲慢又极具魅力的中情局特工Aaron Neeland（伪装成Kurt Fischer）之间进退两难，她被这场冷战三人行中的欲望蒙蔽了双眼。",
+      "releaseDate": "2026",
+      "logoPath": "/kkLUPFqwi1qBZZg8msPgApv1LM9.png",
+      "backdropPath": "/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+      "rating": 7.3,
+      "voteCount": 1094,
+      "mediaType": "tv",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 11.6367,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3831022",
+          "name": "Emma Moran"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1429007",
+          "name": "安·斯凯利"
+        },
+        {
+          "id": "3029979",
+          "name": "內特·曼"
+        },
+        {
+          "id": "54676",
+          "name": "扬尼斯·尼韦纳"
+        },
+        {
+          "id": "139549",
+          "name": "罗里·金尼尔"
+        }
+      ]
+    },
+    {
+      "id": "38351748",
+      "type": "douban",
+      "tmdbId": 261317,
+      "rank": 8,
+      "title": "槲寄生谋杀案 第三季",
+      "originalTitle": "Mistletoe Murders",
+      "description": "《槲寄生谋杀案》是由Hallmark+制作的惊悚犯罪剧集，讲述当圣诞礼品店老板艾米丽·莱恩调查当地一起树木农场的谋杀案时，她的侦探技能受到了考验。尽管山姆·威尔纳警探对艾米丽的感情越来越深，但一块有毒的饼干却将她与犯罪联系起来，而艾米莉神秘的过去也让人怀疑她调查谋杀案的真正动机。",
+      "releaseDate": "2026",
+      "logoPath": "/6pw3u1e9LNN6iLp9YzG6ehyb0B9.png",
+      "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
+      "rating": 7.5,
+      "voteCount": 639,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "Canada",
+        "United States"
+      ],
+      "popularity": 20.3611,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1230705",
+          "name": "Ken Cuperus"
+        }
+      ],
+      "actors": [
+        {
+          "id": "198927",
+          "name": "莎拉·德鲁"
+        },
+        {
+          "id": "212772",
+          "name": "彼得·穆尼"
+        },
+        {
+          "id": "5105027",
+          "name": "Sierra Marilyn Riley"
+        },
+        {
+          "id": "1603702",
+          "name": "Kylee Evans"
+        }
+      ]
+    },
+    {
+      "id": "36689816",
+      "type": "douban",
+      "tmdbId": 313346,
+      "rank": 9,
+      "title": "流人 第六季",
+      "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+      "description": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、被作为杀人机器培养长大的暗杀者——全都是些背负着无法轻易抹去创伤的人。即便如此，雷恩也毫不否定她们的过去和伤痛，坦率而开朗地接纳了她们。故事的舞台，是一个连乌兹冲锋枪、弹珠机甚至黑道都存在的另类奇幻世界。然而在这个世界里，越是依赖便利的科学技术，魔力就会越低，冒险者也会变得越弱。拥有智慧的凶恶怪物横行霸道，在地下社会，法外狂徒们赤裸裸地展现出欲望与野心，各种阴谋与策略交织。在这个理想与正义被轻易践踏的世界中，冒险者们仅以自己的魔力和信念为武器奋战到底。这是一个失去归宿的人们，自己去抓住生存方式的故事。雷恩和同伴们破天荒且随心所欲的第二人生，现在开始了！！",
+      "releaseDate": "2026",
+      "logoPath": "/nLVLRxMkqi7M2cUc9zcGbTLEuiw.png",
+      "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
+      "rating": 7.1,
+      "voteCount": 26445,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 11.4672,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1325962",
+          "name": "山下大辉"
+        },
+        {
+          "id": "1691384",
+          "name": "琳恩"
+        },
+        {
+          "id": "1643476",
+          "name": "青山吉能"
+        },
+        {
+          "id": "1647636",
+          "name": "富田美忧"
+        }
+      ]
+    },
+    {
+      "id": "37515496",
+      "type": "douban",
+      "tmdbId": 244447,
+      "rank": 10,
+      "title": "狩猎之妻 第二季",
+      "originalTitle": "The Hunting Wives",
+      "description": "改编自美国作家梅·科布的同名小说。苏菲和家人从波士顿搬到德克萨斯州，在那里结识了一位魅力十足的富有名媛。两人关系日渐亲密，苏菲逐渐沉迷于欲望、诱惑与谋杀交织的危险世界。",
+      "releaseDate": "2026",
+      "logoPath": "/z83UDjkm78Witbl3IYa5w2qcgD5.png",
+      "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
+      "rating": 7.9,
+      "voteCount": 1470,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 54.3776,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1100726",
+          "name": "Rebecca Perry Cutter"
+        }
+      ],
+      "actors": [
+        {
+          "id": "29221",
+          "name": "布列塔尼·斯诺"
+        },
+        {
+          "id": "50463",
+          "name": "玛琳·阿克曼"
+        },
+        {
+          "id": "109151",
+          "name": "杰米·雷·纽曼"
+        },
+        {
+          "id": "1284084",
+          "name": "伊万·乔尼凯特"
+        }
+      ]
+    },
+    {
+      "id": "37413245",
+      "type": "douban",
+      "tmdbId": 299939,
+      "rank": 11,
+      "title": "怪物：丽兹·波顿的故事",
+      "originalTitle": "Monster: The Lizzie Borden Story",
+      "description": "本季将聚焦丽兹·波顿和一起著名的血腥杀人案，“鹅妈妈童谣”里《丽兹波顿拿起斧头》所渲染的：“丽兹波顿拿起斧头/砍了她爸爸四十下/当她意识到自己做了什么/她砍了她妈妈四十一下。”\n\n波顿居住在19世纪的美国马萨诸塞州，1892年，时年33岁的她被控在家中用斧头谋杀了父亲和继母，场面血腥，而最终她被陪审团认定没有施行此案的体力和头脑，被宣判无罪。这起杀人案件和其判定引发了极大关注，在美国流行文化中也有重要地位，已多次被改编影视。",
+      "releaseDate": "2026",
+      "logoPath": "/mUqh0NgMuxdE0OefkV5cgIVZpUr.png",
+      "backdropPath": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/4Uk0MaEEx0bO418rhM7B8gqeFPy.jpg",
+      "rating": 7.3,
+      "voteCount": 28668,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 21.6773,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "59595",
+          "name": "伊恩·布雷南"
+        }
+      ],
+      "actors": [
+        {
+          "id": "4481381",
+          "name": "艾拉·比蒂"
+        },
+        {
+          "id": "1080195",
+          "name": "薇姬·克里普斯"
+        },
+        {
+          "id": "56365",
+          "name": "查理·汉纳姆"
+        },
+        {
+          "id": "15556",
+          "name": "丽贝卡·豪尔"
+        }
+      ]
+    },
+    {
+      "id": "37017952",
+      "type": "douban",
+      "tmdbId": 303630,
+      "rank": 12,
+      "title": "库比蒂诺 第一季",
+      "originalTitle": "Cupertino",
+      "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
+      "releaseDate": "2026",
+      "logoPath": "/hpwW4R8DImgOam8fRb39BoAoBfn.png",
+      "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
+      "rating": 8.6,
+      "voteCount": 1307,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 18.0833,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1224549",
+          "name": "Robert King"
+        }
+      ],
+      "actors": [
+        {
+          "id": "450",
+          "name": "麦克·柯尔特"
+        },
+        {
+          "id": "1365769",
+          "name": "瑞秋·凯勒"
+        },
+        {
+          "id": "1454400",
+          "name": "Ella Stiller"
+        },
+        {
+          "id": "1466581",
+          "name": "尼克·多达尼"
+        }
+      ]
+    },
+    {
+      "id": "35674172",
+      "type": "douban",
+      "tmdbId": 171802,
+      "rank": 13,
+      "title": "银翼杀手2099",
+      "originalTitle": "Blade Runner 2099",
+      "description": "科拉曾是一名逃亡者，后成为\"银翼杀手\"；她与命不久矣的复制人奥尔文联手，在重获新生的洛杉矶城中追捕一名逃亡者。在此过程中，她们揭开了一个足以摧毁这座脆弱城市的真相。",
+      "releaseDate": "2026",
+      "logoPath": "/42Z9N5UrcqnbhpZuKD9TmDD0Z7C.png",
+      "backdropPath": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/q3n6nEjq433I1OE64ZYkAvCqlKO.jpg",
+      "rating": 6.5,
+      "voteCount": 3129,
+      "mediaType": "tv",
+      "genreTitle": "Sci-Fi & Fantasy",
+      "genreItems": [
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 47.6496,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2720614",
+          "name": "Silka Luisa"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1620",
+          "name": "杨紫琼"
+        },
+        {
+          "id": "2340180",
+          "name": "亨特·莎弗"
+        },
+        {
+          "id": "2478417",
+          "name": "Dimitri Abold"
+        },
+        {
+          "id": "2240655",
+          "name": "刘易斯·格里本"
+        }
+      ]
+    },
+    {
+      "id": "36283032",
+      "type": "douban",
+      "tmdbId": 208929,
+      "rank": 14,
+      "title": "蓝色星球 第三季",
+      "originalTitle": "Blue Planet III",
+      "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
+      "releaseDate": "2026",
+      "logoPath": "/fSbIr0GOzs5dCJPOSm22z0fDq1E.png",
+      "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
+      "rating": 9.5,
+      "voteCount": 2160,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "Germany",
+        "France"
+      ],
+      "popularity": 4.763,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "86543",
+          "name": "大卫·爱登堡"
+        }
+      ]
+    },
+    {
+      "id": "37141950",
+      "type": "douban",
+      "tmdbId": 218347,
+      "rank": 15,
+      "title": "甜豌豆 第二季",
+      "originalTitle": "Sweetpea",
+      "description": "改编自英国作家 C.J.斯库斯的同名小说。瑞安农·刘易斯是一个不起眼的职场女性，长期遭受忽视与欺凌。父亲去世、昔日校园霸凌者重返生活后，她终于突破忍耐的极限，开始以暴力宣泄积压已久的愤怒，人生也逐渐失控。",
+      "releaseDate": "2026",
+      "logoPath": "/ONiZkBmX9EpHVUQEIMDI21Dx5c.png",
+      "backdropPath": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8yH87Z3BVToXldt7hSFnnJVu6Fv.jpg",
+      "rating": 7.4,
+      "voteCount": 1195,
+      "mediaType": "tv",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 21.5307,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "2243955",
+          "name": "Kirstie Swain"
+        }
+      ],
+      "actors": [
+        {
+          "id": "989325",
+          "name": "艾拉·珀内尔"
+        },
+        {
+          "id": "2021396",
+          "name": "Jon Pointing"
+        },
+        {
+          "id": "1826549",
+          "name": "Calam Lynch"
+        },
+        {
+          "id": "3555",
+          "name": "Jeremy Swift"
+        }
+      ]
+    },
+    {
+      "id": "37083974",
+      "type": "douban",
+      "tmdbId": 288673,
+      "rank": 16,
+      "title": "魔女嘉莉 第一季",
+      "originalTitle": "Carrie",
+      "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
+      "releaseDate": "2026",
+      "logoPath": "/usZ7hfwVvWMYKqt2PDWXJecgsU5.png",
+      "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
+      "rating": 7.8,
+      "voteCount": 17918,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Canada"
+      ],
+      "popularity": 21.6014,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "551463",
+          "name": "迈克·弗拉纳根"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1524215",
+          "name": "莎莫·H·豪威尔"
+        },
+        {
+          "id": "1331981",
+          "name": "萨曼莎·斯洛扬"
+        },
+        {
+          "id": "1537084",
+          "name": "斯艾娜·阿古顿"
+        },
+        {
+          "id": "1442054",
+          "name": "Alison Thornton"
+        }
+      ]
+    },
+    {
+      "id": "36801678",
+      "type": "douban",
+      "tmdbId": 84773,
+      "rank": 18,
+      "title": "指环王：力量之戒 第三季",
+      "originalTitle": "The Lord of the Rings: The Rings of Power",
+      "description": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到地图的最边缘，这些领土和角色将联手创造传奇，即使他们不在人世后仍流芳百世。\n\n本剧设定在托尔金的《霍比特人》和《指环王》事件前的数千年，将带领观众回到那个年代。",
+      "releaseDate": "2026",
+      "logoPath": "/oELDFkdAgU0rHmRHprAMBnBTddD.png",
+      "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
+      "rating": 7.4,
+      "voteCount": 2762,
+      "mediaType": "tv",
+      "genreTitle": "动作冒险",
+      "genreItems": [
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 126.5631,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1276960",
+          "name": "帕特里克·麦凯"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2309879",
+          "name": "查理·维克斯"
+        },
+        {
+          "id": "1321628",
+          "name": "莫菲德·克拉克"
+        },
+        {
+          "id": "1648346",
+          "name": "罗伯特·阿拉马约"
+        },
+        {
+          "id": "1274938",
+          "name": "欧文·亚瑟"
+        }
+      ]
+    },
+    {
+      "id": "36227197",
+      "type": "douban",
+      "tmdbId": 219760,
+      "rank": 19,
+      "title": "终极名单 第二季",
+      "originalTitle": "The Terminal List: Dark Wolf",
+      "description": "在《终极名单》故事发生之前，海豹突击队员本·爱德华兹（泰勒·克奇饰）踏入了中情局的黑暗战线。当他一步步走入灰色地带，就越发难以抵挡内心日益觉醒的黑暗冲动。每个人体内都住着两头狼——一光一暗，相互争斗。最终胜出的会是哪一头？",
+      "releaseDate": "2026",
+      "logoPath": "/5jBoHZ67zx0EvDCvLNVCysYl5bx.png",
+      "backdropPath": "/m3m2wPu9Irw397jagBKFJrcobpx.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/uAuQx0LoHGBAZLiIO4xJnP2J0XD.jpg",
+      "rating": 8,
+      "voteCount": 7872,
+      "mediaType": "tv",
+      "genreTitle": "动作冒险",
+      "genreItems": [
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 23.1743,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "3011940",
+          "name": "Jack Carr"
+        }
+      ],
+      "actors": [
+        {
+          "id": "60900",
+          "name": "泰勒·克奇"
+        },
+        {
+          "id": "1017294",
+          "name": "汤姆·霍珀"
+        }
+      ]
+    },
+    {
+      "id": "37433948",
+      "type": "douban",
+      "tmdbId": 108255,
+      "rank": 20,
+      "title": "万物生灵 第七季",
+      "originalTitle": "All Creatures Great & Small",
+      "description": "改编自英国兽医、作家詹姆斯·赫里奥特的系列作品，故事从1937年开始，随着时间推进至二战结束。1930年代的约克郡，年轻兽医詹姆斯·赫里奥特来到乡间，在法农兄弟经营的兽医诊所工作。他与同事、农户及各种动物共同经历生活、爱情、战争与离别。",
+      "releaseDate": "2026",
+      "logoPath": "/pgi9k0i2FUbMdcaG5FhICV0BK9l.png",
+      "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
+      "rating": 9.1,
+      "voteCount": 7271,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 35.7685,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1239412",
+          "name": "Colin Callender"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2693053",
+          "name": "尼古拉斯·拉尔夫"
+        },
+        {
+          "id": "54447",
+          "name": "塞缪尔·韦斯特"
+        },
+        {
+          "id": "72857",
+          "name": "安娜·梅德利"
+        }
+      ]
+    }
+  ]
+}

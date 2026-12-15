@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T12:12:11.641Z",
+  "window": {
+    "start": "2026-12-15",
+    "end": "2026-12-15"
+  },
+  "region": {
+    "id": "chinese",
+    "title": "中文",
+    "countries": [
+      "CN"
+    ],
+    "language": "zh-CN"
+  },
+  "category": "weekly",
+  "selection": "site_ranking",
+  "sort": "rank.asc",
+  "limit": 20,
+  "sources": [
+    {
+      "key": "douban_movie_weekly_best",
+      "site": "豆瓣",
+      "name": "一周口碑电影榜",
+      "count": 10
+    }
+  ],
+  "stats": {
+    "sourceUpdatedAt": "2026-12-15T12:12:11.641Z",
+    "requested": 20,
+    "matched": 10,
+    "unmatched": 0,
+    "fallbackQueries": 0,
+    "sourcesFailed": []
+  },
+  "items": [
+    {
+      "id": "38643086",
+      "type": "douban",
+      "tmdbId": 1765072,
+      "rank": 1,
+      "title": "一切如你所见",
+      "originalTitle": "You Can See Everything",
+      "description": "在被判入狱前的34天，臭名昭著的硅谷创始人伊丽莎白·霍姆斯邀请了一支持怀疑态度的摄制组记录她的一举一动。起初这是一部关于神秘罪犯的私密肖像，却演变成一场持续3年、坠入深渊的迷幻之旅。",
+      "releaseDate": "2026",
+      "logoPath": "/oFZHb7sm0YvZfYK16IbHvI9GEcC.png",
+      "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
+      "rating": 8.4,
+      "voteCount": 48629,
+      "mediaType": "movie",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 77.4629,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1212667",
+          "name": "内森·菲尔德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2269143",
+          "name": "伊莉莎白·霍姆斯"
+        },
+        {
+          "id": "1212667",
+          "name": "内森·菲尔德"
+        },
+        {
+          "id": "6462200",
+          "name": "Billy Evans"
+        },
+        {
+          "id": "71070",
+          "name": "阿曼达·塞弗里德"
+        }
+      ]
+    },
+    {
+      "id": "38617828",
+      "type": "douban",
+      "tmdbId": 1755291,
+      "rank": 2,
+      "title": "附带伤亡",
+      "originalTitle": "NAZA",
+      "description": "影片在夜晚的特拉维夫屋顶拍摄，揭示以色列在加沙对巴勒斯坦平民实施大规模杀戮背后的系统。",
+      "releaseDate": "2026",
+      "logoPath": "/kKkNqIKBfSBjSgLE6f20CmpzJhb.png",
+      "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
+      "rating": 8.4,
+      "voteCount": 4138,
+      "mediaType": "movie",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "United Kingdom"
+      ],
+      "popularity": 18.8131,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "4487239",
+          "name": "יובל אברהם"
+        }
+      ],
+      "actors": [
+        {
+          "id": "4487239",
+          "name": "יובל אברהם"
+        },
+        {
+          "id": "125825",
+          "name": "本雅明·内塔尼亚胡"
+        },
+        {
+          "id": "4330909",
+          "name": "Isaac Herzog"
+        },
+        {
+          "id": "1355087",
+          "name": "约亚夫·加兰特"
+        }
+      ]
+    },
+    {
+      "id": "37168181",
+      "type": "douban",
+      "tmdbId": 1401459,
+      "rank": 3,
+      "title": "峡湾",
+      "originalTitle": "Fjord",
+      "description": "一对虔诚的罗马尼亚裔挪威夫妇带着五个孩子搬到挪威一座小镇，与邻居逐渐熟络。然而，当女儿带着不明伤痕出现在学校，夫妇二人因涉嫌虐待孩子而受到调查。",
+      "releaseDate": "2026",
+      "logoPath": "/iWUGzrXAfZi8msTpcMfL9rtV8D3.png",
+      "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
+      "rating": 8,
+      "voteCount": 24519,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ro",
+      "originCountries": [
+        "Romania",
+        "Norway",
+        "France",
+        "Finland",
+        "Denmark",
+        "Sweden",
+        "United States"
+      ],
+      "popularity": 24.9176,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "20657",
+          "name": "克里斯蒂安·蒙吉"
+        }
+      ],
+      "actors": [
+        {
+          "id": "60898",
+          "name": "塞巴斯蒂安·斯坦"
+        },
+        {
+          "id": "1576786",
+          "name": "雷娜特·赖因斯夫"
+        },
+        {
+          "id": "1111176",
+          "name": "Lisa Carlehed"
+        },
+        {
+          "id": "79331",
+          "name": "Ellen Dorrit Petersen"
+        }
+      ]
+    },
+    {
+      "id": "37199698",
+      "type": "douban",
+      "tmdbId": 1643567,
+      "rank": 4,
+      "title": "古宅老友记：巴顿庄园鬼上身",
+      "originalTitle": "Ghosts: The Possession of Button House",
+      "description": "艾莉森和迈克离开巴顿庄园数月后，一群青少年闯入庄园举行降灵仪式，意外引发灵魂交换。朱利安借机附身少年杰克，杰克则被迫体验鬼魂的世界。众鬼必须争分夺秒，阻止这场意外造成永久后果。英国BBC情景喜剧《古宅老友记》衍生电影。",
+      "releaseDate": "2026",
+      "logoPath": "/29vKBAhtyxxwFw1yWSGb1hU3DaZ.png",
+      "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
+      "rating": 8.6,
+      "voteCount": 1703,
+      "mediaType": "movie",
+      "genreTitle": "奇幻",
+      "genreItems": [
+        {
+          "id": "14",
+          "title": "奇幻"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 9.4209,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "221692",
+          "name": "Simon Hynd"
+        }
+      ],
+      "actors": [
+        {
+          "id": "114253",
+          "name": "西蒙·法纳比"
+        },
+        {
+          "id": "211681",
+          "name": "吉姆·霍威克"
+        },
+        {
+          "id": "1238457",
+          "name": "Martha Howe-Douglas"
+        },
+        {
+          "id": "1627501",
+          "name": "洛利·阿德福普"
+        }
+      ]
+    },
+    {
+      "id": "37154591",
+      "type": "douban",
+      "tmdbId": 1400940,
+      "rank": 5,
+      "title": "泥面人",
+      "originalTitle": "Clayface",
+      "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
+      "releaseDate": "2026",
+      "logoPath": "/zptBJbdbBeGkW6tRcRo8DXarrq3.png",
+      "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+      "rating": 7.6,
+      "voteCount": 111022,
+      "mediaType": "movie",
+      "genreTitle": "恐怖",
+      "genreItems": [
+        {
+          "id": "27",
+          "title": "恐怖"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        },
+        {
+          "id": "878",
+          "title": "科幻"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 209.6415,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "63306",
+          "name": "詹姆斯·沃特金斯"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1327945",
+          "name": "汤姆·里斯·哈里斯"
+        },
+        {
+          "id": "1537686",
+          "name": "娜奥米·阿基"
+        },
+        {
+          "id": "1665",
+          "name": "埃迪·马森"
+        },
+        {
+          "id": "2978",
+          "name": "麦克思·明格拉"
+        }
+      ]
+    },
+    {
+      "id": "37487816",
+      "type": "douban",
+      "tmdbId": 1437696,
+      "rank": 6,
+      "title": "故土",
+      "originalTitle": "Fatherland",
+      "description": "改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。",
+      "releaseDate": "2026",
+      "logoPath": "/2aKW3o4GYRjn2W6hXDxHYSpNFzA.png",
+      "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
+      "rating": 7.6,
+      "voteCount": 10434,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "36",
+          "title": "历史"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "Poland",
+        "Germany",
+        "France",
+        "Italy",
+        "United Kingdom"
+      ],
+      "popularity": 16.6626,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "64194",
+          "name": "帕维乌·帕夫利科夫斯基"
+        }
+      ],
+      "actors": [
+        {
+          "id": "7152",
+          "name": "桑德拉·惠勒"
+        },
+        {
+          "id": "169",
+          "name": "汉斯·齐施勒"
+        },
+        {
+          "id": "6091",
+          "name": "奥古斯特·迪尔"
+        },
+        {
+          "id": "72857",
+          "name": "安娜·梅德利"
+        }
+      ]
+    },
+    {
+      "id": "36618556",
+      "type": "douban",
+      "tmdbId": 1195803,
+      "rank": 7,
+      "title": "编个丈夫",
+      "originalTitle": "Wicker",
+      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+      "releaseDate": "2026",
+      "logoPath": "/l12rqADTtunvGiK6GK9UFIH3tmv.png",
+      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
+      "rating": 7.4,
+      "voteCount": 11095,
+      "mediaType": "movie",
+      "genreTitle": "爱情",
+      "genreItems": [
+        {
+          "id": "10749",
+          "title": "爱情"
+        },
+        {
+          "id": "14",
+          "title": "奇幻"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 31.5549,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1786006",
+          "name": "Alex Huston Fischer"
+        }
+      ],
+      "actors": [
+        {
+          "id": "39187",
+          "name": "奥利维娅·科尔曼"
+        },
+        {
+          "id": "28846",
+          "name": "亚历山大·斯卡斯加德"
+        },
+        {
+          "id": "22970",
+          "name": "彼特·丁拉基"
+        },
+        {
+          "id": "1133349",
+          "name": "伊丽莎白·德比齐"
+        }
+      ]
+    },
+    {
+      "id": "37305697",
+      "type": "douban",
+      "tmdbId": 1458300,
+      "rank": 8,
+      "title": "蚊子杯：最后一役",
+      "originalTitle": "The Mosquito Bowl",
+      "description": "根据巴兹·贝辛格的同名非虚构作品改编。珍珠港事件后，四位大学生橄榄球明星加入了海军陆战队，体会到了兄弟情谊的力量和战争的代价。",
+      "releaseDate": "2026",
+      "logoPath": "/sVEyCUMMePHXg5LZWEmMpwb7hAF.png",
+      "backdropPath": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
+      "rating": 7.3,
+      "voteCount": 6714,
+      "mediaType": "movie",
+      "genreTitle": "战争",
+      "genreItems": [
+        {
+          "id": "10752",
+          "title": "战争"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 20.7811,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "36602",
+          "name": "彼得·伯格"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1425934",
+          "name": "尼古拉斯·加利齐纳"
+        },
+        {
+          "id": "137905",
+          "name": "比尔·斯卡斯加德"
+        },
+        {
+          "id": "60960",
+          "name": "雷蒙德·尼科尔森"
+        },
+        {
+          "id": "2882960",
+          "name": "汤姆·弗朗西斯"
+        }
+      ]
+    },
+    {
+      "id": "37039108",
+      "type": "douban",
+      "tmdbId": 1367555,
+      "rank": 9,
+      "title": "地母",
+      "originalTitle": "Mother Bhumi",
+      "description": "90年代末，政局动荡，马泰边界的稻乡村落还残留殖民遗伤，巫裔手中的田地契约悬而未决。女农凤音白日为遭征地的邻居四处奔走，夜间化身巫师助人解降头，却放不下亡夫诅咒。女儿叛逆、儿子懵懂，一头消失的耕牛，牵起百年众魂魅影重重。",
+      "releaseDate": "2025",
+      "logoPath": "/nblEKbbaYruTwMRXoPmghrOPy7Q.png",
+      "backdropPath": "/wxe2eKqyRaGgXXqSDMAdFX8Pael.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/l6b9WvDoHgoTYeELOdXP33IUlMU.jpg",
+      "rating": 7.1,
+      "voteCount": 3909,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "36",
+          "title": "历史"
+        }
+      ],
+      "language": "ms",
+      "originCountries": [
+        "Hong Kong SAR China",
+        "Malaysia",
+        "Saudi Arabia",
+        "Taiwan",
+        "Italy"
+      ],
+      "popularity": 3.4681,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "2838953",
+          "name": "Keat Aun Chong"
+        }
+      ],
+      "actors": [
+        {
+          "id": "64439",
+          "name": "范冰冰"
+        },
+        {
+          "id": "3839622",
+          "name": "许恩怡"
+        },
+        {
+          "id": "71396",
+          "name": "蔡宝珠"
+        },
+        {
+          "id": "1748260",
+          "name": "白润音"
+        }
+      ]
+    },
+    {
+      "id": "37824195",
+      "type": "douban",
+      "tmdbId": 1591961,
+      "rank": 10,
+      "title": "疯了！我女友是女性主义者",
+      "originalTitle": "僕の狂ったフェミ彼女",
+      "description": "一名男子所爱的前任成为一个无所畏惧的女权主义者，在爱与权益方面与其产生正面交锋。改编自韩国畅销小说。",
+      "releaseDate": "2026",
+      "logoPath": "/9gyg6WRf0uGglypFYXKqGadfFM.png",
+      "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
+      "rating": 6.8,
+      "voteCount": 7010,
+      "mediaType": "movie",
+      "genreTitle": "爱情",
+      "genreItems": [
+        {
+          "id": "10749",
+          "title": "爱情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 10.661,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1195583",
+          "name": "小林启一"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1115068",
+          "name": "永野芽郁"
+        },
+        {
+          "id": "3811388",
+          "name": "木户大圣"
+        },
+        {
+          "id": "1186981",
+          "name": "户冢纯贵"
+        },
+        {
+          "id": "132153",
+          "name": "野波麻帆"
+        }
+      ]
+    }
+  ]
+}
