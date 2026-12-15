@@ -12,6 +12,7 @@
     "smoke": "node --experimental-loader ./scripts/loader.mjs scripts/smoke.mjs",
     "smoke:ci": "node --experimental-loader ./scripts/loader.mjs scripts/smoke.mjs --json=smoke.json",
     "sync": "node scripts/sync-from-ext.mjs",
+    "rank": "node scripts/rank.mjs",
     "sync:lives": "node scripts/sync-lives.mjs",
     "sync:lives:dry": "node scripts/sync-lives.mjs --dry",
     "verify:lives": "node scripts/verify-lives.mjs",

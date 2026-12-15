@@ -40,6 +40,24 @@ https://zoe.im/tvbox/tvbox.json
 
 > 2026-12：`bfzy`（暴风）、`ffzy`（非凡）因域名被 DNS 污染且无可用备用域名，已移除；待其换域名后可从 git 历史恢复。
 
+## 🔥 每日热榜 (rank)
+
+豆瓣热门榜单 + TMDB 匹配富化，每天 UTC 01:00（北京 09:00）由 `.github/workflows/rank.yml` 自动生成：
+
+```
+https://zoe.im/tvbox/rank/latest.json   # 剧集 40 条 + 电影 40 条
+https://zoe.im/tvbox/rank/series.json   # 仅剧集
+https://zoe.im/tvbox/rank/movie.json    # 仅电影
+```
+
+- **榜单**：豆瓣「最近热门剧集·国产剧」/「热门电影·全部」，评分与海报来自豆瓣
+- **富化**：TMDB 搜索匹配（年份容错）补横版剧照 `backdropPath`、中文片名 Logo `logoPath`、简介、导演/主演
+- **图片**：`https://image.tmdb.org/t/p/w1280{backdropPath}`；Logo 用 `/t/p/original{logoPath}`
+- **schema** 与 NewTV2 的 `rank/latest` 一致，解析代码可直接复用
+- 某类目抓取失败自动沿用上一份旧数据，不会空窗
+
+维护：需要 repo secret `TMDB_API_KEY`（[TMDB 免费 v3 key](https://www.themoviedb.org/settings/api)）。本地调试不富化：`RANK_SKIP_TMDB=1 node scripts/rank.mjs --out=/tmp/rank-test`。
+
 ## 📡 直播源
 
 `shared/lives.json` 内置多组直播源，客户端里可切换：

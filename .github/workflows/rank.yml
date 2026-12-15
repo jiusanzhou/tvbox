@@ -1,0 +1,55 @@
+name: Rank Daily
+
+# 每天 01:00 (UTC) = 09:00 Asia/Shanghai, 拉豆瓣热门榜单 + TMDB 富化, 生成静态 rank JSON
+# 需要 repo secret: TMDB_API_KEY (https://www.themoviedb.org/settings/api 免费申请 v3 key)
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: '只更新指定类目 (series 或 movie), 留空更新全部'
+        required: false
+        default: ''
+      count:
+        description: '每类目条数 (默认 40)'
+        required: false
+        default: '40'
+
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build rank JSON (豆瓣 + TMDB)
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          ARGS="--count=${{ inputs.count || '40' }}"
+          if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only=${{ inputs.only }}"; fi
+          node scripts/rank.mjs $ARGS
+
+      - name: Mirror to docs/ (GH Pages → zoe.im/tvbox/rank/*)
+        run: |
+          mkdir -p docs/rank
+          cp -f rank/*.json docs/rank/
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rank docs/rank
+          if git diff --cached --quiet; then
+            echo "无变化, 跳过 commit"
+          else
+            S=$(node -e "const d=require('./rank/latest.json');console.log('series='+d.categories.series.items.length+' movie='+d.categories.movie.items.length+' unmatched='+d.missing)")
+            git commit -m "chore(rank): daily rank update [skip ci]" -m "$S"
+            git push
+          fi
