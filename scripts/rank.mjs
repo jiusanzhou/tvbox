@@ -287,7 +287,8 @@ async function enrich(item, cat, stats) {
     releaseDate: item.year || (d.first_air_date || d.release_date || '').slice(0, 4),
     logoPath: pickLogo(d.images),
     backdropPath: d.backdrop_path || '',
-    posterPath: item.posterPath || (d.poster_path ? `https://image.tmdb.org/t/p/w500${d.poster_path}` : ''),
+    // TMDB images are hotlink-friendly; Douban often returns HTTP 418 without its own Referer.
+    posterPath: d.poster_path ? `https://image.tmdb.org/t/p/w500${d.poster_path}` : (item.posterPath || ''),
     rating: item.rating ?? d.vote_average ?? 0,
     voteCount: item.voteCount ?? d.vote_count ?? 0,
     mediaType: item.mediaType,

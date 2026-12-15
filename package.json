@@ -17,6 +17,11 @@
     "sync:lives:dry": "node scripts/sync-lives.mjs --dry",
     "verify:lives": "node scripts/verify-lives.mjs",
     "verify:lives:fix": "node scripts/verify-lives.mjs --fix",
-    "serve": "python3 -m http.server 8899"
+    "test": "node --test tests/dashboard.test.mjs",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "serve": "python3 -m http.server 8899 --directory docs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
   }
 }
