@@ -42,21 +42,31 @@ https://zoe.im/tvbox/tvbox.json
 
 ## 🔥 每日热榜 (rank)
 
-豆瓣热门榜单 + TMDB 匹配富化，每天 UTC 01:00（北京 09:00）由 `.github/workflows/rank.yml` 自动生成：
+多平台榜单聚合 + TMDB 匹配富化 + 播放源预检，每天 UTC 01:00（北京 09:00）由 `.github/workflows/rank.yml` 自动生成：
 
 ```
-https://zoe.im/tvbox/rank/latest.json   # 剧集 40 条 + 电影 40 条
-https://zoe.im/tvbox/rank/series.json   # 仅剧集
-https://zoe.im/tvbox/rank/movie.json    # 仅电影
+https://zoe.im/tvbox/rank/latest.json      # 全部类目 (~250 条)
+https://zoe.im/tvbox/rank/<category>.json  # 单类目
 ```
 
-- **榜单**：豆瓣「最近热门剧集·国产剧」/「热门电影·全部」，评分与海报来自豆瓣
+**类目**（`categoryList` 字段列出全部）：
+
+| key | 来源 | 条数 |
+|---|---|---|
+| `series` / `movie` | 豆瓣 国产剧热门 / 热门电影 | 40 |
+| `tv_us` / `tv_kr` / `tv_jp` | 豆瓣 美剧 / 韩剧 / 日剧热门 | 20 |
+| `anime` / `documentary` | 豆瓣 动漫 / 纪录片热门 | 20 |
+| `top250` / `weekly` | 豆瓣 Top250 / 一周口碑榜 | 20 / 10 |
+| `netflix_movie` / `netflix_tv` | Netflix 官方全球周榜（英语+非英语各 Top10） | 20 |
+
 - **富化**：TMDB 搜索匹配（年份容错）补横版剧照 `backdropPath`、中文片名 Logo `logoPath`、简介、导演/主演
 - **图片**：`https://image.tmdb.org/t/p/w1280{backdropPath}`；Logo 用 `/t/p/original{logoPath}`
-- **schema** 与 NewTV2 的 `rank/latest` 一致，解析代码可直接复用
-- 某类目抓取失败自动沿用上一份旧数据，不会空窗
+- **播放源预检**：每条带 `searchable`（true=光速/豪华至少一站在库 / false=两站都无 / null=未检出）和 `searchSites`（命中站 key），客户端可过滤掉"点了播不了"的条目
+- **Netflix 条目**额外带 `netflix: {week, weeklyRank, weeklyViews, weeksInTop10, category}`；`rating` 为 TMDB 分（豆瓣类条目为豆瓣分）
+- `series`/`movie` schema 与 NewTV2 的 `rank/latest` 一致，解析代码可直接复用；其余类目结构相同
+- 主类目抓取失败自动沿用旧数据，新类目失败跳过，不会空窗
 
-维护：需要 repo secret `TMDB_API_KEY`（[TMDB 免费 v3 key](https://www.themoviedb.org/settings/api)）。本地调试不富化：`RANK_SKIP_TMDB=1 node scripts/rank.mjs --out=/tmp/rank-test`。
+维护：需要 repo secret `TMDB_API_KEY`（[TMDB 免费 v3 key](https://www.themoviedb.org/settings/api)）。本地调试：`RANK_SKIP_TMDB=1 node scripts/rank.mjs --out=/tmp/rank-test`（不富化）；`RANK_SKIP_PRECHECK=1` 跳过预检。
 
 ## 📡 直播源
 
