@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:26:33.939Z",
+  "generated_at": "2026-12-16T02:43:16.002Z",
   "results": [
     {
       "key": "aiyifan",
@@ -10,7 +10,7 @@
         "hosts": {
           "https://www.aiyifan.tv/": {
             "code": 0,
-            "ms": 51,
+            "ms": 80,
             "ok": false
           }
         }
@@ -28,12 +28,12 @@
         "hosts": {
           "https://ddys.lat/data/manifest.json": {
             "code": 200,
-            "ms": 222,
+            "ms": 525,
             "ok": true
           },
           "https://ddys.lat/data/list.json": {
             "code": 200,
-            "ms": 66,
+            "ms": 153,
             "ok": true
           }
         }
@@ -48,7 +48,7 @@
         "hosts": {
           "https://api.guangsuapi.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 161,
+            "ms": 207,
             "ok": true
           }
         }
@@ -63,7 +63,7 @@
         "hosts": {
           "https://www.haohuazy.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 576,
+            "ms": 797,
             "ok": true
           }
         }
@@ -78,7 +78,7 @@
         "hosts": {
           "https://www.hongniuzy3.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 232,
+            "ms": 320,
             "ok": true
           }
         }
@@ -93,7 +93,7 @@
         "hosts": {
           "https://ikunzyapi.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 231,
+            "ms": 267,
             "ok": true
           }
         }
@@ -108,7 +108,7 @@
         "hosts": {
           "https://jyzyapi.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 170,
+            "ms": 252,
             "ok": true
           }
         }
@@ -123,7 +123,7 @@
         "hosts": {
           "https://cj.lzcaiji.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 1539,
+            "ms": 1305,
             "ok": true
           }
         }
@@ -138,7 +138,7 @@
         "hosts": {
           "https://caiji.moduapi.cc/api.php/provide/vod": {
             "code": 200,
-            "ms": 506,
+            "ms": 719,
             "ok": true
           }
         }
@@ -153,7 +153,7 @@
         "hosts": {
           "https://api.niuniuzy.me/api.php/provide/vod": {
             "code": 200,
-            "ms": 451,
+            "ms": 503,
             "ok": true
           }
         }
@@ -168,7 +168,7 @@
         "hosts": {
           "https://sdzyapi.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 422,
+            "ms": 420,
             "ok": true
           }
         }
@@ -183,7 +183,7 @@
         "hosts": {
           "https://api.ukuapi88.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 448,
+            "ms": 421,
             "ok": true
           }
         }
@@ -198,7 +198,7 @@
         "hosts": {
           "https://api.wujinapi.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 457,
+            "ms": 540,
             "ok": true
           }
         }
@@ -213,7 +213,7 @@
         "hosts": {
           "https://cj.yayazy.net/api.php/provide/vod": {
             "code": 200,
-            "ms": 555,
+            "ms": 654,
             "ok": true
           }
         }
@@ -228,7 +228,7 @@
         "hosts": {
           "https://api.apiyhzy.com/api.php/provide/vod": {
             "code": 200,
-            "ms": 800,
+            "ms": 751,
             "ok": true
           }
         }
