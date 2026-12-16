@@ -176,10 +176,11 @@ function toast(message) {
   toastTimer = setTimeout(() => element.classList.remove('is-visible'), 3200);
 }
 
-async function copyText(text) {
+async function copyText(text, label = '') {
+  const done = () => toast(label ? `已复制 ${label} 地址` : '已复制到剪贴板');
   try {
     await navigator.clipboard.writeText(text);
-    toast('已复制到剪贴板');
+    done();
   } catch {
     const input = document.createElement('textarea');
     input.value = text;
@@ -188,7 +189,7 @@ async function copyText(text) {
     input.select();
     const success = document.execCommand('copy');
     input.remove();
-    toast(success ? '已复制到剪贴板' : '复制失败，请手动复制 URL');
+    success ? done() : toast('复制失败，请手动复制 URL');
   }
 }
 
@@ -448,7 +449,7 @@ async function importLibrary(file) {
 const actions = {
   'open-add': button => openAdd(button.dataset.kind || 'auto'),
   'copy-default': () => copyText(DEFAULT_URL),
-  'copy-url': button => copyText(button.dataset.url),
+  'copy-url': button => copyText(button.dataset.url, button.dataset.label),
   'qr-url': button => showQR(button.dataset.url),
   'rank-detail': button => openRankDetail(button.dataset.category, button.dataset.id),
   'rank-category': button => {

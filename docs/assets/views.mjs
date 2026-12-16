@@ -95,6 +95,14 @@ export function renderLive(state) {
     <div class="live-grid">${lives.map(live => liveCard(live, state)).join('')}</div></div>`;
 }
 
+const CDN_MIRRORS = [
+  { label: 'zoe.im', url: 'https://zoe.im/tvbox/tvbox.json', note: '推荐' },
+  { label: 'jsdelivr', url: 'https://cdn.jsdelivr.net/gh/jiusanzhou/tvbox@main/tvbox.json' },
+  { label: 'fastly', url: 'https://fastly.jsdelivr.net/gh/jiusanzhou/tvbox@main/tvbox.json' },
+  { label: 'gcore', url: 'https://gcore.jsdelivr.net/gh/jiusanzhou/tvbox@main/tvbox.json' },
+  { label: 'raw.github', url: 'https://raw.githubusercontent.com/jiusanzhou/tvbox/main/tvbox.json' },
+];
+
 function customSubscription(record) {
   const isLive = record.kind === 'live';
   const summary = isLive ? `${record.channelCount || 0} 个已解析频道` : `${record.siteCount || 0} 个站源 · ${record.liveCount || 0} 个直播`;
@@ -107,7 +115,9 @@ export function renderLibrary(state) {
   const url = state.defaultUrl;
   const config = state.config;
   return `<div class="view page-view"><div class="page-heading"><div><span class="eyebrow">YOUR SUBSCRIPTIONS</span><h1>我的订阅</h1><p>一个默认入口，加上你自己的 TVBox 配置与直播 URL。所有自定义数据只存储在当前浏览器。</p></div><button class="button button-primary" data-action="open-add">${icon('plus')}添加源</button></div>
-    <div class="library-layout"><div class="library-main"><article class="subscription-card is-default"><div class="subscription-top"><div><h2>默认订阅</h2><p>仓库每日自动构建 · ${config?.sites?.length || 0} 个站源 · ${config?.lives?.length || 0} 个直播</p></div><span class="badge info">推荐使用</span></div><div class="url-box"><code>${esc(url)}</code></div><div class="subscription-actions"><button class="button button-small button-primary" data-action="copy-default">${icon('copy')}复制订阅 URL</button><button class="button button-small button-secondary" data-action="qr-url" data-url="${esc(url)}">${icon('qr')}二维码</button></div></article>
+    <div class="library-layout"><div class="library-main"><article class="subscription-card is-default"><div class="subscription-top"><div><h2>默认订阅</h2><p>仓库每日自动构建 · ${config?.sites?.length || 0} 个站源 · ${config?.lives?.length || 0} 个直播</p></div><span class="badge info">推荐使用</span></div><div class="url-box"><code>${esc(url)}</code></div>
+      <div class="cdn-row"><span class="cdn-row-label">镜像加速 · 按需复制</span><div class="cdn-chips">${CDN_MIRRORS.map(mirror => `<button class="cdn-chip" data-action="copy-url" data-url="${esc(mirror.url)}" data-label="${esc(mirror.label)} 镜像">${esc(mirror.label)}${mirror.note ? `<em>${esc(mirror.note)}</em>` : ''}</button>`).join('')}</div><p class="cdn-note">不同网络环境连通性不同；客户端拉取失败时，可换用镜像地址重试。</p></div>
+      <div class="subscription-actions"><button class="button button-small button-primary" data-action="copy-default">${icon('copy')}复制订阅 URL</button><button class="button button-small button-secondary" data-action="qr-url" data-url="${esc(url)}">${icon('qr')}二维码</button></div></article>
       ${state.library.length ? state.library.map(customSubscription).join('') : emptyState('还没有自定义源', '添加自己的 TVBox JSON 或直播列表，保存后可随时复制、扫码和即时检测。', `<button class="button button-primary" data-action="open-add">${icon('plus')}添加第一个源</button>`)}
     </div><aside class="library-side"><section class="side-panel"><h2>备份与迁移</h2><p>导出内容包含你保存的源 URL 和检测快照。请勿把含私有令牌的备份发布到公开仓库。</p><button class="button button-secondary" data-action="export-library" ${state.library.length ? '' : 'disabled'}>${icon('download')}导出备份</button><button class="button button-secondary" data-action="import-library">${icon('upload')}导入备份</button></section><section class="side-panel"><h2>本地优先</h2><div class="privacy-note">${icon('info')}<span>源 URL、频道快照和检测状态仅写入 localStorage，不会提交到 GitHub，也不会由本页面上传到其他服务。清除浏览器数据会删除它们。</span></div></section></aside></div></div>`;
 }

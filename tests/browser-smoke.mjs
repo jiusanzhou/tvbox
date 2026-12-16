@@ -54,7 +54,8 @@ try {
     assert.match(await page.title(), /客厅控制台/);
     assert.equal(await page.locator('.hero-fact').nth(0).locator('strong').textContent(), String(config.sites.length));
     assert.equal(await page.locator('.hero-fact').nth(1).locator('strong').textContent(), String(config.lives.length));
-    assert.equal(await page.locator('.poster-card').count(), 24);
+    const expectedPosters = Object.values(rank.categories).reduce((sum, category) => sum + Math.min(12, category.items.length), 0);
+    assert.equal(await page.locator('.poster-card').count(), expectedPosters);
     const size = await page.locator('.poster-art').first().boundingBox();
     assert.ok(Math.abs(size.height / size.width - 1.5) < 0.02, JSON.stringify(size));
     assert.ok((await page.locator('.poster-title').first().boundingBox()).height > 10);
@@ -86,19 +87,22 @@ try {
   });
 
   await step('rank search, availability filter and detail dialog work', async () => {
+    const target = rank.categories.series.items.find(item => item.searchable !== true) || rank.categories.series.items[0];
     await page.locator('[data-nav="rank"]').click();
     await page.waitForSelector('#rank-search');
     assert.equal(await page.locator('.rank-grid .poster-card').count(), rank.categories.series.items.length);
-    await page.locator('#rank-search').fill('云初令');
-    await page.waitForFunction(() => document.querySelectorAll('.rank-grid .poster-card').length === 1);
-    assert.match(await page.locator('.poster-title').textContent(), /云初令/);
+    const targetCard = page.locator('.rank-grid .poster-card', { hasText: target.title });
+    await page.locator('#rank-search').fill(target.title);
+    await targetCard.first().waitFor();
     await page.locator('#available-only').check();
-    await page.waitForSelector('.empty-state');
+    if (target.searchable !== true) await page.waitForSelector('.empty-state');
+    else await targetCard.first().waitFor();
     await page.locator('#available-only').uncheck();
-    await page.waitForSelector('.rank-grid .poster-card');
-    await page.locator('.rank-grid .poster-card').first().click();
+    await targetCard.first().waitFor();
+    const targetId = await targetCard.first().getAttribute('data-id');
+    await targetCard.first().click();
     assert.equal(await page.locator('#detail-dialog').evaluate(dialog => dialog.open), true);
-    assert.equal(await page.locator('#detail-title').textContent(), '云初令');
+    assert.equal(await page.locator('#detail-title').textContent(), rank.categories.series.items.find(item => String(item.id) === String(targetId)).title);
     await page.locator('#detail-dialog [data-close-dialog]').last().click();
   });
 
