@@ -148,6 +148,41 @@ for (const d of dirs) {
   results.push(r);
 }
 
+// 3) CMS API 站源可达性: tvbox.json 里直连 http api 的站源 (无 spider.js 专属探活的那种)
+//    判定与上面一致: 2xx-4xx 算域名可达 (很多 API 根路径不给内容但服务活着), 0/5xx 算不通
+try {
+  const cfgPath = path.join(ROOT, 'tvbox.json');
+  if (fs.existsSync(cfgPath)) {
+    const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf-8'));
+    const spiderKeys = new Set(dirs);
+    const apiSites = (cfg.sites || []).filter(s =>
+      s && typeof s.api === 'string' && /^https?:\/\//.test(s.api)
+      && !spiderKeys.has(String(s.key)) && !spiderKeys.has(String(s.key).replace(/_api$/, '')),
+    );
+    console.log(`\n━━━ CMS API 源探活 (${apiSites.length}) ━━━`);
+    const apiResults = await Promise.all(apiSites.map(async site => {
+      const r = { key: site.key, name: site.name || site.key, ok: true, checks: { hosts: {} }, errors: [] };
+      const t0 = Date.now();
+      const p = await head(site.api);
+      const ms = Date.now() - t0;
+      const reachable = p.code >= 200 && p.code < 500;
+      r.checks.hosts[site.api] = { code: p.code, ms, ok: reachable };
+      if (!reachable) {
+        r.ok = false;
+        r.errors.push(`API 不可达: HTTP ${p.code}${p.error ? ` (${p.error})` : ''}`);
+      }
+      return r;
+    }));
+    for (const r of apiResults) {
+      const h = Object.values(r.checks.hosts)[0];
+      console.log(`  ${r.ok ? '✅' : '❌'} ${r.key} → ${h.code} (${h.ms}ms)`);
+      results.push(r);
+    }
+  }
+} catch (e) {
+  console.log(`  ⚠️ CMS API 探活跳过: ${e.message}`);
+}
+
 // 汇总
 console.log('\n━━━ 汇总 ━━━');
 const okN = results.filter(r => r.ok).length;

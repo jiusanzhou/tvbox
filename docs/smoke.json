@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:15:57.098Z",
+  "generated_at": "2026-12-16T00:25:43.866Z",
   "results": [
     {
       "key": "aiyifan",
@@ -10,7 +10,7 @@
         "hosts": {
           "https://www.aiyifan.tv/": {
             "code": 0,
-            "ms": 69,
+            "ms": 104,
             "ok": false
           }
         }
@@ -28,12 +28,207 @@
         "hosts": {
           "https://ddys.lat/data/manifest.json": {
             "code": 200,
-            "ms": 177,
+            "ms": 1014,
             "ok": true
           },
           "https://ddys.lat/data/list.json": {
             "code": 200,
-            "ms": 150,
+            "ms": 463,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "guangsu",
+      "name": "💫 光速",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://api.guangsuapi.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 777,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "haohua",
+      "name": "🦁 豪华",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://www.haohuazy.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 963,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "hongniu",
+      "name": "🐂 红牛",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://www.hongniuzy3.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 1622,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "ikun",
+      "name": "🐔 爱坤",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://ikunzyapi.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 1364,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "jinying",
+      "name": "🦅 金鹰",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://jyzyapi.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 1444,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "liangzi",
+      "name": "🔬 量子",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://cj.lzcaiji.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 2079,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "modu",
+      "name": "🌃 魔都",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://caiji.moduapi.cc/api.php/provide/vod": {
+            "code": 200,
+            "ms": 1768,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "niuniu",
+      "name": "🐮 牛牛",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://api.niuniuzy.me/api.php/provide/vod": {
+            "code": 200,
+            "ms": 2087,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "shandian",
+      "name": "🌩 闪电",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://sdzyapi.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 2257,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "uku",
+      "name": "🐧 U酷",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://api.ukuapi88.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 2266,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "wujin",
+      "name": "🌀 无尽",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://api.wujinapi.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 2686,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "yaya",
+      "name": "🐤 丫丫",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://cj.yayazy.net/api.php/provide/vod": {
+            "code": 200,
+            "ms": 2921,
+            "ok": true
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "key": "yinghua",
+      "name": "🌸 樱花",
+      "ok": true,
+      "checks": {
+        "hosts": {
+          "https://api.apiyhzy.com/api.php/provide/vod": {
+            "code": 200,
+            "ms": 2878,
             "ok": true
           }
         }
