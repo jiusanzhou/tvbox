@@ -18,7 +18,7 @@
 }
 
 * { box-sizing: border-box; }
-html { background: var(--bg); scroll-behavior: smooth; }
+html { background: var(--bg); scroll-behavior: smooth; overscroll-behavior-y: none; }
 body {
   margin: 0;
   min-width: 320px;
@@ -28,6 +28,7 @@ body {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: -.015em;
+  overscroll-behavior-y: none;
   -webkit-font-smoothing: antialiased;
 }
 button, input, select { font: inherit; }

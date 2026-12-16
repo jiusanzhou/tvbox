@@ -488,6 +488,21 @@ const actions = {
 };
 
 document.addEventListener('click', event => {
+  // In-app hash links replace history instead of pushing: browser back
+  // gesture then leaves the site instead of paging through old views
+  // (which feels like the page "keeps reloading" on mobile).
+  const internalLink = event.target.closest('a[href^="#"]');
+  if (internalLink) {
+    const hash = internalLink.getAttribute('href');
+    if (hash.length > 1) {
+      event.preventDefault();
+      if (location.hash !== hash) history.replaceState(null, '', hash);
+      routeFromHash();
+      render();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
+  }
   const close = event.target.closest('[data-close-dialog]');
   if (close) { close.closest('dialog')?.close(); return; }
   const button = event.target.closest('[data-action]');
