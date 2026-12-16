@@ -1,92 +1,20 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#050507">
-  <meta name="color-scheme" content="dark">
-  <meta name="description" content="TVBox 热榜、站源状态、直播与个人订阅控制台">
-  <title>tvbox — 你的客厅控制台</title>
-  <link rel="stylesheet" href="./assets/app.css?v=3d7dbe4c">
-  <script defer src="./assets/vendor/qrcode.min.js?v=bb2365e4"></script>
-  <script type="module" src="./assets/app.mjs?v=d7720e61"></script>
-</head>
-<body>
-  <a class="skip-link" href="#app">跳到主要内容</a>
-  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1v-9Z"/></symbol>
-    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4.4 0 8-3.2 8-7.5 0-3.1-1.8-5.7-4.7-8.5.1 2-1 3.4-2.1 3.9.3-3.8-2-6.8-5.1-8.9.3 3.5-4.1 6.5-4.1 12.9C4 18.4 7.6 22 12 22Z"/></symbol>
-    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></symbol>
-    <symbol id="i-radio" viewBox="0 0 24 24"><path d="M4.9 19.1a10 10 0 0 1 0-14.2M8.5 15.5a5 5 0 0 1 0-7M19.1 4.9a10 10 0 0 1 0 14.2M15.5 8.5a5 5 0 0 1 0 7"/><circle cx="12" cy="12" r="2"/></symbol>
-    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-4M8 7h8"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
-    <symbol id="i-qr" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 21h3"/></symbol>
-    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 8a7 7 0 0 1 11.7-1L20 12M4 12l2.2 5a7 7 0 0 0 11.7-1"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5M12 18h.01"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></symbol>
-    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 21h16"/></symbol>
-    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
-    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
-    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
-  </svg>
-
-  <header class="topbar" id="topbar">
-    <a class="brand" href="#home" aria-label="tvbox 首页"><span class="brand-mark"><svg><use href="#i-play"/></svg></span><span class="brand-word"><strong>tv</strong><span>box</span></span></a>
-    <nav class="main-nav" aria-label="主要导航">
-      <a href="#home" data-nav="home"><svg><use href="#i-home"/></svg><span>首页</span></a>
-      <a href="#rank" data-nav="rank"><svg><use href="#i-flame"/></svg><span>热榜</span></a>
-      <a href="#sources" data-nav="sources"><svg><use href="#i-server"/></svg><span>站源</span></a>
-      <a href="#live" data-nav="live"><svg><use href="#i-radio"/></svg><span>直播</span></a>
-      <a href="#library" data-nav="library"><svg><use href="#i-library"/></svg><span>我的订阅</span><span class="nav-count" id="library-count" hidden>0</span></a>
-    </nav>
-    <div class="top-actions">
-      <span class="data-state" id="data-state"><span class="status-dot is-loading"></span><span>载入中</span></span>
-      <button class="button button-primary add-source-button" data-action="open-add"><svg><use href="#i-plus"/></svg><span>添加源</span></button>
-    </div>
-  </header>
-
-  <main id="app" tabindex="-1" aria-live="polite">
-    <section class="initial-loading"><span class="loader"></span><p>正在准备你的客厅控制台…</p></section>
-  </main>
-
-  <footer class="footer">
-    <span>数据来自仓库每日更新 · 自定义源仅保存在当前浏览器</span>
-    <a href="https://github.com/jiusanzhou/tvbox" target="_blank" rel="noreferrer">GitHub<svg><use href="#i-external"/></svg></a>
-  </footer>
-
-  <dialog class="dialog detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
-    <button class="icon-button dialog-close" data-close-dialog aria-label="关闭"><svg><use href="#i-close"/></svg></button>
-    <div id="detail-content"></div>
-  </dialog>
-
-  <dialog class="dialog add-dialog" id="add-dialog" aria-labelledby="add-title">
-    <button class="icon-button dialog-close" data-close-dialog aria-label="关闭"><svg><use href="#i-close"/></svg></button>
-    <div class="dialog-heading"><span class="eyebrow">PERSONAL LIBRARY</span><h2 id="add-title">添加你的源</h2><p>支持 TVBox JSON、M3U / M3U8 与常见 TXT 直播列表。</p></div>
-    <form id="source-form" novalidate>
-      <label>名称 <span class="optional">选填</span><input id="source-name" name="name" autocomplete="off" placeholder="例如：客厅备用订阅" maxlength="60"></label>
-      <label>源 URL<input id="source-url" name="url" type="url" inputmode="url" autocomplete="off" placeholder="https://example.com/tvbox.json" required></label>
-      <label>类型<select id="source-kind" name="kind"><option value="auto">自动识别</option><option value="tvbox">TVBox 配置</option><option value="live">直播列表</option></select></label>
-      <div class="form-message" id="source-message" role="status">检测需要目标站点允许浏览器跨域读取；不允许时仍可保存并复制到客户端使用。</div>
-      <div class="dialog-actions"><button type="button" class="button button-secondary" data-action="save-direct">直接保存</button><button type="submit" class="button button-primary" id="check-add-button"><svg><use href="#i-search"/></svg>检测并添加</button></div>
-    </form>
-  </dialog>
-
-  <dialog class="dialog qr-dialog" id="qr-dialog" aria-labelledby="qr-title">
-    <button class="icon-button dialog-close" data-close-dialog aria-label="关闭"><svg><use href="#i-close"/></svg></button>
-    <div class="dialog-heading"><span class="eyebrow">SCAN TO CONNECT</span><h2 id="qr-title">扫码导入</h2></div>
-    <div class="qr-canvas" id="qr-canvas"></div>
-    <p class="qr-url" id="qr-url"></p>
-    <button class="button button-primary" id="qr-copy"><svg><use href="#i-copy"/></svg>复制 URL</button>
-  </dialog>
-
-  <input type="file" id="library-import" accept="application/json,.json" hidden>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <noscript><div class="noscript">此控制台需要 JavaScript 才能读取热榜与订阅数据。</div></noscript>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#050507" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="TVBox 热榜、站源状态、直播与个人订阅控制台" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>tvbox — 你的客厅控制台</title>
+    <script type="module" crossorigin src="./assets/react/index-DGCn4BEv.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/react/index-I5I3LYtB.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>

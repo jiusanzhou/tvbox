@@ -58,6 +58,35 @@ export function mergeSiteStatus(sites = [], reports = []) {
   });
 }
 
+export function buildSiteList(config, smoke, library) {
+  const reports = (smoke?.results || []).map(report => ({ ...report, generated_at: smoke.generated_at }));
+  const builtIn = mergeSiteStatus(config?.sites || [], reports);
+  const custom = library.filter(record => record.kind === 'tvbox').flatMap(record => (record.sites || []).map((site, index) => ({
+    ...site,
+    key: `${record.id}:${site.key || index}`,
+    custom: true,
+    status: record.check?.state || 'unknown',
+    latency: record.check?.ms ?? null,
+    hostCount: 0,
+    report: record.lastChecked ? {
+      ok: record.check?.state === 'ok',
+      message: record.check?.message,
+      checkedAt: record.lastChecked,
+      errors: [],
+    } : null,
+  })));
+  return [...builtIn, ...custom];
+}
+
+export function filterSources(sites, { filter = 'all', query = '' } = {}) {
+  const needle = query.trim().toLocaleLowerCase('zh-CN');
+  return sites.filter(site => {
+    if (filter === 'custom' && !site.custom) return false;
+    if (!['all', 'custom'].includes(filter) && site.status !== filter) return false;
+    return !needle || `${site.name} ${site.key}`.toLocaleLowerCase('zh-CN').includes(needle);
+  });
+}
+
 export function validateHttpUrl(raw) {
   const url = new URL(String(raw || '').trim());
   if (url.protocol !== 'https:' && url.protocol !== 'http:') {
@@ -88,7 +117,7 @@ export function detectSourceKind(url, text = '', preference = 'auto') {
 }
 
 export function parsePlaylist(text) {
-  const lines = String(text || '').replace(/^\uFEFF/, '').split(/\r?\n/).map(line => line.trim());
+  const lines = String(text || '').replace(/^﻿/, '').split(/\r?\n/).map(line => line.trim());
   const channels = [];
   let pendingName = '';
   for (const line of lines) {
@@ -121,6 +150,32 @@ export function parsePlaylist(text) {
   return channels;
 }
 
+function snapshotSite(site, index) {
+  return {
+    key: String(site.key || `custom_${index + 1}`),
+    name: displayName(site.name || site.key || `站源 ${index + 1}`),
+    type: Number(site.type ?? 0),
+    api: String(site.api || ''),
+    searchable: site.searchable ? 1 : 0,
+    custom: true,
+  };
+}
+
+function snapshotLive(live, index) {
+  return {
+    name: displayName(live.name || `直播 ${index + 1}`),
+    url: validateHttpUrl(live.url).href,
+    custom: true,
+  };
+}
+
+function snapshotChannel(channel, index) {
+  return {
+    name: displayName(channel.name || `频道 ${index + 1}`),
+    url: validateHttpUrl(channel.url).href,
+  };
+}
+
 export function parseTVBoxConfig(data) {
   if (!data || typeof data !== 'object' || Array.isArray(data)) {
     throw new Error('不是有效的 TVBox 配置');
@@ -128,21 +183,10 @@ export function parseTVBoxConfig(data) {
   const inputSites = Array.isArray(data.sites) ? data.sites : [];
   const inputLives = Array.isArray(data.lives) ? data.lives : [];
   if (!inputSites.length && !inputLives.length) throw new Error('配置中没有 sites 或 lives');
-  const sites = inputSites.slice(0, 200).filter(site => site && typeof site === 'object').map((site, index) => ({
-    key: String(site.key || `custom_${index + 1}`),
-    name: displayName(site.name || site.key || `站源 ${index + 1}`),
-    type: Number(site.type ?? 0),
-    api: String(site.api || ''),
-    searchable: site.searchable ? 1 : 0,
-    custom: true,
-  }));
+  const sites = inputSites.slice(0, 200).filter(site => site && typeof site === 'object').map(snapshotSite);
   const lives = inputLives.slice(0, 100).filter(live => live && typeof live === 'object').flatMap((live, index) => {
     try {
-      return [{
-        name: displayName(live.name || `直播 ${index + 1}`),
-        url: validateHttpUrl(live.url).href,
-        custom: true,
-      }];
+      return [snapshotLive(live, index)];
     } catch {
       return [];
     }
@@ -172,12 +216,43 @@ export function normaliseLibrary(value) {
         siteCount: Number(record.siteCount || 0),
         liveCount: Number(record.liveCount || 0),
         channelCount: Number(record.channelCount || 0),
-        sites: Array.isArray(record.sites) ? record.sites.slice(0, 200) : [],
-        lives: Array.isArray(record.lives) ? record.lives.slice(0, 100) : [],
-        channels: Array.isArray(record.channels) ? record.channels.slice(0, 50) : [],
+        sites: Array.isArray(record.sites) ? record.sites.slice(0, 200).filter(site => site && typeof site === 'object').map(snapshotSite) : [],
+        lives: Array.isArray(record.lives) ? record.lives.slice(0, 100).filter(live => live && typeof live === 'object').flatMap((live, liveIndex) => {
+          try { return [snapshotLive(live, liveIndex)]; } catch { return []; }
+        }) : [],
+        channels: Array.isArray(record.channels) ? record.channels.slice(0, 50).filter(channel => channel && typeof channel === 'object').flatMap((channel, channelIndex) => {
+          try { return [snapshotChannel(channel, channelIndex)]; } catch { return []; }
+        }) : [],
       }];
     } catch {
       return [];
     }
   });
+}
+
+export function upsertLibrary(library, record) {
+  const next = [...library];
+  const index = next.findIndex(item => item.url === record.url);
+  if (index >= 0) {
+    record.id = next[index].id;
+    record.addedAt = next[index].addedAt;
+    next[index] = record;
+  } else next.unshift(record);
+  return normaliseLibrary(next);
+}
+
+export function importLibrarySnapshot(data) {
+  const imported = normaliseLibrary(Array.isArray(data) ? data : data?.sources);
+  if (!imported.length) throw new Error('备份中没有有效源');
+  return imported;
+}
+
+export function mergeImportedLibrary(library, imported) {
+  const byUrl = new Map(library.map(record => [record.url, record]));
+  for (const record of imported) byUrl.set(record.url, record);
+  return normaliseLibrary([...byUrl.values()]);
+}
+
+export function createLibrarySnapshot(library, exportedAt = new Date().toISOString()) {
+  return { schemaVersion: 1, exportedAt, sources: normaliseLibrary(library) };
 }

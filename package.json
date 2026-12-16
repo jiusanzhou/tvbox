@@ -18,11 +18,21 @@
     "verify:lives": "node scripts/verify-lives.mjs",
     "verify:lives:fix": "node scripts/verify-lives.mjs --fix",
     "test": "node --test tests/dashboard.test.mjs",
-    "test:browser": "node tests/browser-smoke.mjs",
+    "test:browser": "npm run build:web && node tests/browser-smoke.mjs",
+    "build:web": "node web/scripts/clean-build.mjs && node web/scripts/generate-icons.mjs && vite build --config web/vite.config.js && node web/scripts/local-compat.mjs",
+    "dev:web": "vite --config web/vite.config.js",
     "bump": "node scripts/bump-cache.mjs",
     "serve": "python3 -m http.server 8899 --directory docs"
   },
+  "dependencies": {
+    "qrcode-generator": "^1.5.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
   "devDependencies": {
-    "playwright-core": "^1.66.0"
+    "@vitejs/plugin-react": "^5.1.0",
+    "playwright-core": "^1.66.0",
+    "vite": "^7.2.0",
+    "vite-plugin-pwa": "^1.1.0"
   }
 }

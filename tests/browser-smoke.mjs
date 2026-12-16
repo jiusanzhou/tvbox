@@ -5,16 +5,22 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
+import { mergeSiteStatus } from '../web/src/lib/core.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DEFAULT_URL = 'https://zoe.im/tvbox/tvbox.json';
 const DOCS = path.join(ROOT, 'docs');
 const config = JSON.parse(fs.readFileSync(path.join(DOCS, 'tvbox.json'), 'utf8'));
 const rank = JSON.parse(fs.readFileSync(path.join(DOCS, 'rank/latest.json'), 'utf8'));
-const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml' };
+const smoke = JSON.parse(fs.readFileSync(path.join(DOCS, 'smoke.json'), 'utf8'));
+const rankEntries = Object.entries(rank.categories).filter(([, category]) => Array.isArray(category.items) && category.items.length);
+const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png' };
 
 function serve(root) {
   const server = http.createServer((req, res) => {
-    const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+    let pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+    if (pathname === '/tvbox') pathname = '/';
+    if (pathname.startsWith('/tvbox/')) pathname = pathname.slice(6);
     const file = path.resolve(root, `.${pathname === '/' ? '/index.html' : pathname}`);
     if (!file.startsWith(`${root}${path.sep}`) && file !== path.join(root, 'index.html')) { res.writeHead(403).end(); return; }
     fs.stat(file, (error, stat) => {
@@ -39,7 +45,10 @@ async function step(name, run) {
 
 const local = await serve(DOCS);
 const crossOrigin = await serve(DOCS); // No Access-Control-Allow-Origin: intentional CORS fixture.
-const base = `http://127.0.0.1:${local.port}`;
+const origin = `http://127.0.0.1:${local.port}`;
+const base = `${origin}/tvbox`;
+const crossOriginBase = `http://127.0.0.1:${crossOrigin.port}/tvbox`;
+const addedUrls = new Set();
 let browser;
 const pageErrors = [];
 try {
@@ -54,7 +63,7 @@ try {
     assert.match(await page.title(), /客厅控制台/);
     assert.equal(await page.locator('.hero-fact').nth(0).locator('strong').textContent(), String(config.sites.length));
     assert.equal(await page.locator('.hero-fact').nth(1).locator('strong').textContent(), String(config.lives.length));
-    const expectedPosters = Object.values(rank.categories).reduce((sum, category) => sum + Math.min(12, category.items.length), 0);
+    const expectedPosters = rankEntries.reduce((sum, [, category]) => sum + Math.min(12, category.items.length), 0);
     assert.equal(await page.locator('.poster-card').count(), expectedPosters);
     const size = await page.locator('.poster-art').first().boundingBox();
     assert.ok(Math.abs(size.height / size.width - 1.5) < 0.02, JSON.stringify(size));
@@ -64,14 +73,16 @@ try {
   });
 
   await step('movie posters fall back to real TMDB imagery when Douban blocks hotlinking', async () => {
-    const movieSection = page.locator('.home-section').nth(1);
-    await movieSection.scrollIntoViewIfNeeded();
-    await page.waitForFunction(() => {
-      const section = document.querySelectorAll('.home-section')[1];
-      const image = section?.querySelector('.poster-art img');
+    const fixture = rankEntries.flatMap(([category, data]) => data.items.slice(0, 12).map(item => ({ category, item }))).find(({ item }) => item.backdropPath && item.posterPath && !String(item.posterPath).startsWith('/'));
+    assert.ok(fixture, 'rank data contains a poster/backdrop fallback fixture');
+    const section = page.locator(`.home-section[data-category="${fixture.category}"]`);
+    const card = section.locator(`[data-id="${fixture.item.id}"]`);
+    await card.scrollIntoViewIfNeeded();
+    await page.waitForFunction(({ category, id }) => {
+      const image = document.querySelector(`.home-section[data-category="${category}"] [data-id="${id}"] .poster-art img`);
       return image?.complete && image.naturalWidth > 0 && image.src.includes('image.tmdb.org');
-    }, undefined, { timeout: 10000 });
-    const fallbackCoversImage = await movieSection.locator('.poster-art img').first().evaluate(image => {
+    }, { category: fixture.category, id: fixture.item.id }, { timeout: 15000 });
+    const fallbackCoversImage = await card.locator('.poster-art img').evaluate(image => {
       const rect = image.getBoundingClientRect();
       return document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2)?.classList.contains('poster-fallback');
     });
@@ -87,22 +98,23 @@ try {
   });
 
   await step('rank search, availability filter and detail dialog work', async () => {
-    const target = rank.categories.series.items.find(item => item.searchable !== true) || rank.categories.series.items[0];
+    const [category, data] = rankEntries.find(([, entry]) => entry.items.some(item => item.searchable !== true)) || rankEntries[0];
+    const target = data.items.find(item => item.searchable !== true) || data.items[0];
     await page.locator('[data-nav="rank"]').click();
     await page.waitForSelector('#rank-search');
-    assert.equal(await page.locator('.rank-grid .poster-card').count(), rank.categories.series.items.length);
-    const targetCard = page.locator('.rank-grid .poster-card', { hasText: target.title });
+    await page.locator(`[data-action="rank-category"][data-category="${category}"]`).click();
+    assert.equal(await page.locator('.rank-grid .poster-card').count(), data.items.length);
+    const targetCard = page.locator(`.rank-grid .poster-card[data-id="${target.id}"]`);
     await page.locator('#rank-search').fill(target.title);
-    await targetCard.first().waitFor();
+    await targetCard.waitFor();
     await page.locator('#available-only').check();
-    if (target.searchable !== true) await page.waitForSelector('.empty-state');
-    else await targetCard.first().waitFor();
+    if (target.searchable !== true) await page.waitForSelector('.rank-grid .empty-state');
+    else await targetCard.waitFor();
     await page.locator('#available-only').uncheck();
-    await targetCard.first().waitFor();
-    const targetId = await targetCard.first().getAttribute('data-id');
-    await targetCard.first().click();
+    await targetCard.waitFor();
+    await targetCard.click();
     assert.equal(await page.locator('#detail-dialog').evaluate(dialog => dialog.open), true);
-    assert.equal(await page.locator('#detail-title').textContent(), rank.categories.series.items.find(item => String(item.id) === String(targetId)).title);
+    assert.equal(await page.locator('#detail-title').textContent(), target.title);
     await page.locator('#detail-dialog [data-close-dialog]').last().click();
   });
 
@@ -111,7 +123,7 @@ try {
     await page.waitForSelector('.source-card');
     assert.equal(await page.locator('.source-card').count(), config.sites.length);
     await page.locator('[data-action="source-filter"][data-filter="error"]').click();
-    const expectedErrors = (await (await fetch(`${base}/smoke.json`)).json()).results.filter(result => !result.ok).length;
+    const expectedErrors = mergeSiteStatus(config.sites, smoke.results).filter(site => site.status === 'error').length;
     assert.equal(await page.locator('.source-card').count(), expectedErrors);
     const toggle = page.locator('[data-action="toggle-hosts"]').first();
     await toggle.click();
@@ -124,14 +136,14 @@ try {
     await page.waitForSelector('.live-card');
     assert.equal(await page.locator('.live-card').count(), config.lives.length);
     await page.locator('.live-card').first().locator('[data-action="check-live"]').click();
-    await page.waitForFunction(() => document.querySelector('.live-card .badge')?.textContent.includes('浏览器可读'), { timeout: 15000 });
+    await page.waitForFunction(() => document.querySelector('.live-card .badge')?.textContent.includes('浏览器可读'), undefined, { timeout: 15000 });
     assert.ok(Number(await page.locator('.channel-count strong').first().textContent()) > 0);
   });
 
   await step('default subscription copy and local QR rendering work', async () => {
     await page.locator('[data-nav="library"]').click();
     await page.locator('[data-action="copy-default"]').click();
-    assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'https://zoe.im/tvbox/tvbox.json');
+    assert.equal(await page.evaluate(() => navigator.clipboard.readText()), DEFAULT_URL);
     await page.locator('.subscription-card.is-default [data-action="qr-url"]').click();
     await page.waitForSelector('#qr-dialog[open] svg path');
     assert.ok(await page.locator('#qr-canvas path').count() > 0);
@@ -140,37 +152,43 @@ try {
   });
 
   await step('custom TVBox URL saves, survives reload and passes same-origin inspection', async () => {
+    const url = `${base}/tvbox.json`;
     await page.locator('.add-source-button').click();
     await page.locator('#source-name').fill('自动化测试订阅');
-    await page.locator('#source-url').fill(`${base}/tvbox.json`);
+    await page.locator('#source-url').fill(url);
     await page.locator('[data-action="save-direct"]').click();
+    addedUrls.add(new URL(url).href);
     await page.waitForFunction(() => !document.querySelector('#add-dialog').open);
     assert.match(await page.locator('.library-main').textContent(), /自动化测试订阅/);
     await page.reload();
     await page.waitForSelector('.subscription-card:not(.is-default)');
     assert.match(await page.locator('.library-main').textContent(), /自动化测试订阅/);
     await page.locator('.subscription-card:not(.is-default) [data-action="check-library"]').click();
-    await page.waitForFunction(() => [...document.querySelectorAll('.subscription-card:not(.is-default) .check-message')].some(e => e.textContent.includes('读取成功')));
+    await page.waitForFunction(() => [...document.querySelectorAll('.subscription-card:not(.is-default) .check-message')].some(element => element.textContent.includes('读取成功')));
     assert.match(await page.locator('.library-main').textContent(), new RegExp(`${config.sites.length} 个站源`));
   });
 
   await step('custom live URL is detected, parsed and added', async () => {
+    const url = `${base}/shared/lives/Hunan.txt`;
     await page.locator('.add-source-button').click();
     await page.locator('#source-name').fill('自动化直播');
-    await page.locator('#source-url').fill(`${base}/shared/lives/Hunan.txt`);
+    await page.locator('#source-url').fill(url);
     await page.locator('#source-kind').selectOption('live');
     await page.locator('#check-add-button').click();
-    await page.waitForFunction(() => !document.querySelector('#add-dialog').open, { timeout: 15000 });
+    addedUrls.add(new URL(url).href);
+    await page.waitForFunction(() => !document.querySelector('#add-dialog').open, undefined, { timeout: 15000 });
     assert.match(await page.locator('.library-main').textContent(), /自动化直播/);
     assert.match(await page.locator('.subscription-card:not(.is-default)').filter({ hasText: '自动化直播' }).textContent(), /个已解析频道/);
   });
 
   await step('CORS failure is saved as read-limited, never mislabeled as a dead source', async () => {
+    const url = `${crossOriginBase}/tvbox.json`;
     await page.locator('.add-source-button').click();
     await page.locator('#source-name').fill('跨域受限源');
-    await page.locator('#source-url').fill(`http://127.0.0.1:${crossOrigin.port}/tvbox.json`);
+    await page.locator('#source-url').fill(url);
     await page.locator('#check-add-button').click();
-    await page.waitForFunction(() => !document.querySelector('#add-dialog').open, { timeout: 15000 });
+    addedUrls.add(new URL(url).href);
+    await page.waitForFunction(() => !document.querySelector('#add-dialog').open, undefined, { timeout: 15000 });
     const card = page.locator('.subscription-card:not(.is-default)').filter({ hasText: '跨域受限源' });
     assert.match(await card.textContent(), /读取受限/);
     assert.match(await card.textContent(), /不代表源已失效/);
@@ -184,13 +202,29 @@ try {
     ]);
     const downloadPath = await download.path();
     const backup = JSON.parse(fs.readFileSync(downloadPath, 'utf8'));
-    assert.equal(backup.sources.length, 3);
+    assert.equal(backup.sources.length, addedUrls.size);
+    assert.equal(JSON.stringify(backup).includes('secret'), false);
     await page.evaluate(() => localStorage.clear());
     await page.reload();
     await page.waitForSelector('.empty-state');
     await page.locator('#library-import').setInputFiles(downloadPath);
-    await page.waitForFunction(() => document.querySelectorAll('.subscription-card:not(.is-default)').length === 3);
+    await page.waitForFunction(expected => document.querySelectorAll('.subscription-card:not(.is-default)').length === expected, addedUrls.size);
     assert.match(await page.locator('.library-main').textContent(), /跨域受限源/);
+  });
+
+  await step('PWA serves the application shell and cached repository data offline', async () => {
+    await page.goto(`${base}/index.html#home`);
+    await page.waitForSelector('.poster-card');
+    const registrationScope = await page.evaluate(async () => (await navigator.serviceWorker.ready).scope);
+    assert.equal(new URL(registrationScope).pathname, '/tvbox/');
+    await context.setOffline(true);
+    try {
+      await page.reload({ waitUntil: 'domcontentloaded' });
+      await page.waitForSelector('.poster-card', { timeout: 15000 });
+      assert.equal(await page.locator('.hero-fact').nth(0).locator('strong').textContent(), String(config.sites.length));
+    } finally {
+      await context.setOffline(false);
+    }
   });
 
   await step('mobile layout stays within viewport and keeps navigation usable', async () => {

@@ -10,7 +10,11 @@ import {
   parsePlaylist,
   parseTVBoxConfig,
   normaliseLibrary,
-} from '../docs/assets/core.mjs';
+  createLibrarySnapshot,
+  importLibrarySnapshot,
+  mergeImportedLibrary,
+  upsertLibrary,
+} from '../web/src/lib/core.js';
 
 const rank = {
   categories: {
@@ -96,4 +100,35 @@ test('normaliseLibrary drops malformed records and preserves valid snapshots', (
   assert.equal(result.length, 1);
   assert.equal(result[0].name, '我的源');
   assert.equal(result[0].sites.length, 1);
+});
+
+test('library snapshots never export secret fields at any nesting level', () => {
+  const snapshot = createLibrarySnapshot([{
+    id: '1', name: '私有源', url: 'https://a.test/tvbox.json', secret: 'top-level',
+    sites: [{ key: 'demo', name: '演示', api: 'https://a.test/api', secret: 'nested', token: 'also-drop' }],
+    lives: [{ name: '直播', url: 'https://a.test/live.m3u', secret: 'nested-live' }],
+    channels: [{ name: '频道', url: 'https://a.test/1.m3u8', secret: 'nested-channel' }],
+  }], '2026-01-01T00:00:00.000Z');
+  assert.equal(snapshot.exportedAt, '2026-01-01T00:00:00.000Z');
+  assert.equal(JSON.stringify(snapshot).includes('secret'), false);
+  assert.equal(JSON.stringify(snapshot).includes('token'), false);
+  assert.equal(JSON.stringify(snapshot).includes('top-level'), false);
+});
+
+test('snapshot import validates records and merges URL conflicts with the imported version', () => {
+  const existing = normaliseLibrary([{ id: 'old', name: '旧名称', url: 'https://a.test/tvbox.json' }]);
+  const imported = importLibrarySnapshot({ sources: [{ id: 'new', name: '新名称', url: 'https://a.test/tvbox.json' }] });
+  const merged = mergeImportedLibrary(existing, imported);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].name, '新名称');
+  assert.throws(() => importLibrarySnapshot({ sources: [] }), /没有有效源/);
+});
+
+test('upsertLibrary preserves identity and added time when a URL already exists', () => {
+  const existing = normaliseLibrary([{ id: 'stable', name: '旧名称', url: 'https://a.test/tvbox.json', addedAt: '2025-01-01' }]);
+  const result = upsertLibrary(existing, { ...existing[0], id: 'replacement', name: '新名称', addedAt: '2026-01-01' });
+  assert.equal(result.length, 1);
+  assert.equal(result[0].id, 'stable');
+  assert.equal(result[0].addedAt, '2025-01-01');
+  assert.equal(result[0].name, '新名称');
 });
