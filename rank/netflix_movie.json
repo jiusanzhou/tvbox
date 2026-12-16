@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:12:16.239Z",
+  "generatedAt": "2026-12-16T12:07:40.492Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-15"
+    "start": "2026-12-16",
+    "end": "2026-12-16"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-15T12:12:16.239Z",
+    "sourceUpdatedAt": "2026-12-16T12:07:40.492Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -33,71 +33,63 @@
   },
   "items": [
     {
-      "id": "1588626",
+      "id": "1515392",
       "type": "tmdb",
-      "tmdbId": 1588626,
+      "tmdbId": 1515392,
       "rank": 1,
-      "title": "In a Holidaze",
-      "originalTitle": "In a Holidaze",
-      "description": "梅被困在圣诞节时间循环中，不断重复与家人的假期。为了找到自己真正想要的未来，她必须鼓起勇气向暗恋多年的对象表白。",
+      "title": "Bad Day",
+      "originalTitle": "Bad Day",
+      "description": "在人生中最糟糕最混乱的一天，单亲妈妈乔伊努力兑现对女儿的一个小小承诺。",
       "releaseDate": "2026",
-      "logoPath": "/diUllfoka8pXNEHVwDGN5bxw9h5.png",
-      "backdropPath": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tUlyr4AKewH4TCW9afjeYgJXpZl.jpg",
-      "rating": 6.24,
-      "voteCount": 123,
+      "logoPath": "/bUPjnsMS64FKVRT0YBJUw0bY4Hm.png",
+      "backdropPath": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
+      "rating": 6.1,
+      "voteCount": 144,
       "mediaType": "movie",
-      "genreTitle": "爱情",
+      "genreTitle": "喜剧",
       "genreItems": [
-        {
-          "id": "10749",
-          "title": "爱情"
-        },
         {
           "id": "35",
           "title": "喜剧"
-        },
-        {
-          "id": "14",
-          "title": "奇幻"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 25.1571,
+      "popularity": 191.029,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 1,
-        "weeklyViews": 15100000,
+        "weeklyViews": 23500000,
         "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "64731",
-          "name": "蒂芙尼·保尔森"
+          "id": "1061773",
+          "name": "Jake Szymanski"
         }
       ],
       "actors": [
         {
-          "id": "1483976",
-          "name": "梅狄·齊格勒"
+          "id": "6941",
+          "name": "卡梅隆·迪亚兹"
         },
         {
-          "id": "27103",
-          "name": "格拉汉姆·菲利浦斯"
+          "id": "1761634",
+          "name": "蘭斯·菲利斯"
         },
         {
-          "id": "2879",
-          "name": "罗伯·劳"
+          "id": "1075037",
+          "name": "达尼埃尔·布鲁克斯"
         },
         {
-          "id": "3411159",
-          "name": "Elias Kacavas"
+          "id": "1496341",
+          "name": "杰西卡·贝尔金"
         }
       ]
     },
@@ -113,8 +105,8 @@
       "logoPath": "/Y36drl0o207kPHvIkSuswxXmRG.png",
       "backdropPath": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/grYU7HnQYeeVo4XLKqwvrNOAE4S.jpg",
-      "rating": 6.8,
-      "voteCount": 8684,
+      "rating": 6.785,
+      "voteCount": 8689,
       "mediaType": "movie",
       "genreTitle": "家庭",
       "genreItems": [
@@ -136,13 +128,13 @@
         "United States",
         "Germany"
       ],
-      "popularity": 37.8381,
+      "popularity": 37.5101,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 2,
-        "weeklyViews": 9900000,
-        "weeksInTop10": 18
+        "weeklyViews": 17200000,
+        "weeksInTop10": 19
       },
       "searchable": false,
       "searchSites": [],
@@ -172,80 +164,71 @@
       ]
     },
     {
-      "id": "1226863",
+      "id": "1588626",
       "type": "tmdb",
-      "tmdbId": 1226863,
+      "tmdbId": 1588626,
       "rank": 3,
-      "title": "The Super Mario Galaxy Movie",
-      "originalTitle": "The Super Mario Galaxy Movie",
-      "description": "击败酷霸后，马力欧和路易吉在蘑菇王国开始了新的生活，并结识了新伙伴耀西。与此同时，酷霸Jr.为了救出父亲、重振酷霸家族，将目标指向生活在彗星天文台、守护奇可们的罗莎塔公主。随着碧姬公主的生日庆典被突如其来的危机打破，马力欧、路易吉、碧姬公主、奇诺比奥和耀西踏上跨越银河的全新冒险，在一个个陌生世界中追寻罗莎塔的下落，并阻止酷霸Jr.的计划……",
+      "title": "In a Holidaze",
+      "originalTitle": "In a Holidaze",
+      "description": "梅被困在圣诞节时间循环中，不断重复与家人的假期。为了找到自己真正想要的未来，她必须鼓起勇气向暗恋多年的对象表白。",
       "releaseDate": "2026",
-      "logoPath": "/f6tMuJzUfKY2sDrXXGi9NQ8vzAV.png",
-      "backdropPath": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/7tLVCMnGg0Q3rWlkoBjdKA0S57R.jpg",
-      "rating": 8.148,
-      "voteCount": 4071,
+      "logoPath": "/diUllfoka8pXNEHVwDGN5bxw9h5.png",
+      "backdropPath": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tUlyr4AKewH4TCW9afjeYgJXpZl.jpg",
+      "rating": 6.231,
+      "voteCount": 130,
       "mediaType": "movie",
-      "genreTitle": "家庭",
+      "genreTitle": "爱情",
       "genreItems": [
         {
-          "id": "10751",
-          "title": "家庭"
+          "id": "10749",
+          "title": "爱情"
         },
         {
           "id": "35",
           "title": "喜剧"
         },
         {
-          "id": "12",
-          "title": "冒险"
-        },
-        {
           "id": "14",
           "title": "奇幻"
-        },
-        {
-          "id": "16",
-          "title": "动画"
         }
       ],
       "language": "en",
       "originCountries": [
-        "Japan",
         "United States"
       ],
-      "popularity": 24.7514,
+      "popularity": 22.3303,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 3,
-        "weeklyViews": 8700000,
-        "weeksInTop10": 1
+        "weeklyViews": 11500000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1719706",
-          "name": "亚伦·霍瓦特"
+          "id": "64731",
+          "name": "蒂芙尼·保尔森"
         }
       ],
       "actors": [
         {
-          "id": "73457",
-          "name": "克里斯·帕拉特"
+          "id": "1483976",
+          "name": "梅狄·齊格勒"
         },
         {
-          "id": "95101",
-          "name": "查理·戴"
+          "id": "27103",
+          "name": "格拉汉姆·菲利浦斯"
         },
         {
-          "id": "1397778",
-          "name": "安雅·泰勒-乔伊"
+          "id": "2879",
+          "name": "罗伯·劳"
         },
         {
-          "id": "70851",
-          "name": "杰克·布莱克"
+          "id": "3411159",
+          "name": "Elias Kacavas"
         }
       ]
     },
@@ -261,8 +244,8 @@
       "logoPath": "/ve52FL6sxnHBktOydOZ2UiBL9YV.png",
       "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-      "rating": 7.429,
-      "voteCount": 241,
+      "rating": 7.4,
+      "voteCount": 244,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -291,13 +274,13 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 41.2741,
+      "popularity": 38.3912,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 4,
-        "weeklyViews": 8000000,
-        "weeksInTop10": 3
+        "weeklyViews": 5700000,
+        "weeksInTop10": 4
       },
       "searchable": false,
       "searchSites": [],
@@ -327,136 +310,133 @@
       ]
     },
     {
-      "id": "1458300",
+      "id": "615457",
       "type": "tmdb",
-      "tmdbId": 1458300,
+      "tmdbId": 615457,
       "rank": 5,
-      "title": "The Mosquito Bowl",
-      "originalTitle": "The Mosquito Bowl",
-      "description": "根据巴兹·贝辛格的同名非虚构作品改编。珍珠港事件后，四位大学生橄榄球明星加入了海军陆战队，体会到了兄弟情谊的力量和战争的代价。",
-      "releaseDate": "2026",
-      "logoPath": "/sVEyCUMMePHXg5LZWEmMpwb7hAF.png",
-      "backdropPath": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-      "rating": 7.354,
-      "voteCount": 229,
+      "title": "Nobody",
+      "originalTitle": "Nobody",
+      "description": "作为一家之主的哈奇是个无名之辈。这位郊区的一家之主被大多数人无视，从不引人注目。当两个罪犯深夜闯入他家时，他发现自己无力保护自己和家人，因为他想不惜一切代价避免暴力。因此，他的儿子布雷迪失望地疏远了他，妻子贝卡也与他更加疏离。然而，这次入室盗窃触动了哈奇。他突然怒火中烧，揭示出深藏的黑暗面，驱使他走上了一条充满暴力的道路……",
+      "releaseDate": "2021",
+      "logoPath": "/hJhsNenJredk8LtU8BtYpDYiW26.png",
+      "backdropPath": "/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/iy79rkno03OqpguM7TWUkTupUSA.jpg",
+      "rating": 7.843,
+      "voteCount": 9044,
       "mediaType": "movie",
-      "genreTitle": "战争",
+      "genreTitle": "动作",
       "genreItems": [
-        {
-          "id": "10752",
-          "title": "战争"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 20.7811,
-      "netflix": {
-        "category": "Films (English)",
-        "week": "2026-12-06",
-        "weeklyRank": 5,
-        "weeklyViews": 7400000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "36602",
-          "name": "彼得·伯格"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1425934",
-          "name": "尼古拉斯·加利齐纳"
-        },
-        {
-          "id": "137905",
-          "name": "比尔·斯卡斯加德"
-        },
-        {
-          "id": "60960",
-          "name": "雷蒙德·尼科尔森"
-        },
-        {
-          "id": "2882960",
-          "name": "汤姆·弗朗西斯"
-        }
-      ]
-    },
-    {
-      "id": "969681",
-      "type": "tmdb",
-      "tmdbId": 969681,
-      "rank": 6,
-      "title": "Spider-Man: Brand New Day",
-      "originalTitle": "Spider-Man: Brand New Day",
-      "description": "彼得·帕克以蜘蛛侠的身份全职打击犯罪，但在一个无人记得他的世界里，看着昔日好友各自开启新生活的压力，正引发他无法掌控的变化。而这场蜕变，或许也是阻止威胁城市及他所爱之人的强大隐形反派的唯一希望。改编自漫威漫画旗下角色蜘蛛侠及相关漫画。",
-      "releaseDate": "2026",
-      "logoPath": "/xkWMtZ65VNhYFSflQ6qQkM775CJ.png",
-      "backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9zFVOpQ0QSg0pOHQdFtNj7NDamp.jpg",
-      "rating": 8.42,
-      "voteCount": 7600,
-      "mediaType": "movie",
-      "genreTitle": "科幻",
-      "genreItems": [
-        {
-          "id": "878",
-          "title": "科幻"
-        },
         {
           "id": "28",
           "title": "动作"
         },
         {
-          "id": "12",
-          "title": "冒险"
+          "id": "53",
+          "title": "惊悚"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 201.6736,
+      "popularity": 15.0307,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
-        "weeklyRank": 6,
-        "weeklyViews": 6600000,
+        "week": "2026-12-13",
+        "weeklyRank": 5,
+        "weeklyViews": 5500000,
         "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1144604",
-          "name": "德斯汀·丹尼尔·克雷顿"
+          "id": "1169024",
+          "name": "伊利亚·奈舒勒"
         }
       ],
       "actors": [
         {
-          "id": "1136406",
-          "name": "汤姆·霍兰德"
+          "id": "59410",
+          "name": "鲍勃·奥登科克"
         },
         {
-          "id": "1590797",
-          "name": "萨迪·辛克"
+          "id": "113332",
+          "name": "阿列克谢·谢列布里亚科夫"
         },
         {
-          "id": "2028037",
-          "name": "特拉梅尔·提尔曼"
+          "id": "935",
+          "name": "康妮·尼尔森"
         },
         {
-          "id": "505710",
-          "name": "赞达亚·科尔曼"
+          "id": "1062",
+          "name": "克里斯托弗·劳埃德"
+        }
+      ]
+    },
+    {
+      "id": "400928",
+      "type": "tmdb",
+      "tmdbId": 400928,
+      "rank": 6,
+      "title": "Gifted",
+      "originalTitle": "Gifted",
+      "description": "《天才少女》是由马克·伟布导演及Tom Flynn编剧的一部2017年美国剧情片，由克里斯·埃文斯、麦肯娜·格瑞丝 、琳赛·邓肯、珍妮·斯蕾特和奥塔薇亚·史班森主演。剧情围绕着7岁的天才女孩陷于她的舅舅与外婆的监护权之争。",
+      "releaseDate": "2017",
+      "logoPath": "/uwvQAkEEer7eEApXaDe1m9Z2GdY.png",
+      "backdropPath": "/aH63TQfTFgAT8tYZs0CjDsqfMo2.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ncwNRnd4OmOBMn3ura1olw0bDEI.jpg",
+      "rating": 7.978,
+      "voteCount": 6192,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 13.9993,
+      "netflix": {
+        "category": "Films (English)",
+        "week": "2026-12-13",
+        "weeklyRank": 6,
+        "weeklyViews": 5000000,
+        "weeksInTop10": 3
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "87742",
+          "name": "马克·韦伯"
+        }
+      ],
+      "actors": [
+        {
+          "id": "16828",
+          "name": "克里斯·埃文斯"
+        },
+        {
+          "id": "1172108",
+          "name": "麦肯娜·格瑞丝"
+        },
+        {
+          "id": "30083",
+          "name": "琳赛·邓肯"
+        },
+        {
+          "id": "213001",
+          "name": "珍妮·斯蕾特"
         }
       ]
     },
@@ -472,8 +452,8 @@
       "logoPath": "/cGi48apOp8WolnidaqBhjdpN5pE.png",
       "backdropPath": "/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/kyjjzPqMVlGo2BggtyetZgGBRkw.jpg",
-      "rating": 6.723,
-      "voteCount": 291,
+      "rating": 6.711,
+      "voteCount": 296,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -490,13 +470,13 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 32.8029,
+      "popularity": 31.9004,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 7,
-        "weeklyViews": 6200000,
-        "weeksInTop10": 3
+        "weeklyViews": 4200000,
+        "weeksInTop10": 4
       },
       "searchable": false,
       "searchSites": [],
@@ -526,19 +506,19 @@
       ]
     },
     {
-      "id": "46195",
+      "id": "808",
       "type": "tmdb",
-      "tmdbId": 46195,
+      "tmdbId": 808,
       "rank": 8,
-      "title": "Rio",
-      "originalTitle": "Rio",
-      "description": "　　阿蓝 是一只世界上极其稀少的蓝色金刚鹦鹉，当他还是雏鸟时，便被可鄙的偷猎者从里约的热带丛林中掳到美国。阴差阳错，他变成了小女孩琳达的宠物，从此相伴多年，如今的阿蓝俨然一个养尊处优的宅男，甚至到忘记了如何飞行。某天，名叫图里奥 的鸟类学家经过琳达 经营的书店，他被阿蓝所震惊，并希望能将阿蓝带回里约，与世上仅存的另外一只雌鸟繁衍后代。  　　虽然心怀不安，但是考虑到蓝色金刚鹦鹉的命运，琳达还是带着阿蓝来到里约。阿蓝顺利见到了美丽的同类茱儿 。茱儿则一心逃离樊笼，回归大自然。与此同时，一伙犯罪分子盯上了这群可爱的小生灵……",
-      "releaseDate": "2011",
-      "logoPath": "/uRq31RAioogn74Uwl9VMZzAGnK.png",
-      "backdropPath": "/yoyLhm534GHsWvx5cNBDhfZdTG7.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/gNaZHBG0pbOrcWCPHGY2cf5mZBF.jpg",
-      "rating": 6.776,
-      "voteCount": 7466,
+      "title": "Shrek",
+      "originalTitle": "Shrek",
+      "description": "从前，在一片遥远的沼泽里，住着一个脾气暴躁的怪物史莱克（迈克·迈尔斯 配音）。他珍贵的独居生活，突然被一群恼人的童话人物入侵而彻底打乱。[梦工厂]",
+      "releaseDate": "2001",
+      "logoPath": "/ricNZYIlG4qSuB5SdTSwdVfzgM4.png",
+      "backdropPath": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/40bL9rf34UsinhmlyuiG7OjqPO6.jpg",
+      "rating": 7.781,
+      "voteCount": 19760,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -547,12 +527,16 @@
           "title": "动画"
         },
         {
-          "id": "12",
-          "title": "冒险"
-        },
-        {
           "id": "35",
           "title": "喜剧"
+        },
+        {
+          "id": "14",
+          "title": "奇幻"
+        },
+        {
+          "id": "12",
+          "title": "冒险"
         },
         {
           "id": "10751",
@@ -563,65 +547,61 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 11.6183,
+      "popularity": 26.0019,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 8,
-        "weeklyViews": 5300000,
-        "weeksInTop10": 2
+        "weeklyViews": 3700000,
+        "weeksInTop10": 20
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "5714",
-          "name": "卡洛斯·沙尔丹哈"
+          "id": "5524",
+          "name": "安德鲁·亚当森"
         }
       ],
       "actors": [
         {
-          "id": "44735",
-          "name": "杰西·艾森伯格"
+          "id": "12073",
+          "name": "麦克·梅尔斯"
         },
         {
-          "id": "1813",
-          "name": "安妮·海瑟薇"
+          "id": "776",
+          "name": "艾迪·墨菲"
         },
         {
-          "id": "41087",
-          "name": "莱斯利·曼恩"
+          "id": "6941",
+          "name": "卡梅隆·迪亚兹"
         },
         {
-          "id": "43775",
-          "name": "简·林奇"
+          "id": "12074",
+          "name": "约翰·利思戈"
         }
       ]
     },
     {
-      "id": "172385",
+      "id": "227973",
       "type": "tmdb",
-      "tmdbId": 172385,
+      "tmdbId": 227973,
       "rank": 9,
-      "title": "Rio 2",
-      "originalTitle": "Rio 2",
-      "description": "在第二集中，《里约大冒险》主角们在续集全部回归，这一集中布鲁和珠儿有了三个可爱的宝宝，在里约过着完美的家庭生活，但珠儿决定孩子们应该要回到丛林，学习如何去过身为一只鸟应有的生活，坚持全家进入亚马逊丛林，展开一场更欢乐、更刺激、更多音乐及乐趣的狂欢冒险。",
-      "releaseDate": "2014",
-      "logoPath": "/mnWeeKNEI21ceGFfLrc57SkCmz.png",
-      "backdropPath": "/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/qldWHOAHx9kKzMViDjL7VGPwIDz.jpg",
-      "rating": 6.516,
-      "voteCount": 3930,
+      "title": "The Peanuts Movie",
+      "originalTitle": "The Peanuts Movie",
+      "description": "总是闹出一堆笑话的查理·布朗，这一次有了暗恋的“红头发小女孩”，他能否获得她的注意呢？而史努比也将自己的幻想能力升级，变成王牌飞行员，飞上蓝天追逐自己的头号敌人“红色男爵”，还邂逅了梦中情人“菲菲”……",
+      "releaseDate": "2015",
+      "logoPath": "/kDW9rNHhgUwkEy4DVKXEnABxi9m.png",
+      "backdropPath": "/1l1013J6IQIipxN7KHTWipVngT0.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oHP9RLm2STwljotvlDuBUh8QSQf.jpg",
+      "rating": 7.012,
+      "voteCount": 1883,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
         {
           "id": "16",
           "title": "动画"
-        },
-        {
-          "id": "12",
-          "title": "冒险"
         },
         {
           "id": "35",
@@ -636,230 +616,181 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 8.8361,
+      "popularity": 7.1638,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 9,
-        "weeklyViews": 5000000,
+        "weeklyViews": 3600000,
         "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "5714",
-          "name": "卡洛斯·沙尔丹哈"
+          "id": "71729",
+          "name": "史蒂夫·马蒂诺"
         }
       ],
       "actors": [
         {
-          "id": "1813",
-          "name": "安妮·海瑟薇"
+          "id": "1393177",
+          "name": "诺亚·施纳普"
         },
         {
-          "id": "44735",
-          "name": "杰西·艾森伯格"
+          "id": "1393181",
+          "name": "Alex Garfin"
         },
         {
-          "id": "55936",
-          "name": "杰梅奈·克莱门特"
+          "id": "1393178",
+          "name": "Hadley Belle Miller"
         },
         {
-          "id": "52775",
-          "name": "克里斯汀·切诺维斯"
+          "id": "1393182",
+          "name": "Mariel Sheets"
         }
       ]
     },
     {
-      "id": "39254",
+      "id": "1226863",
       "type": "tmdb",
-      "tmdbId": 39254,
+      "tmdbId": 1226863,
       "rank": 10,
-      "title": "Real Steel",
-      "originalTitle": "Real Steel",
-      "description": "在不远的未来2020年，观众不再满足于传统拳击肉搏，取而代之是更具官能刺激的机械人拳击。过气拳手查理生活潦倒，只能靠带着次货机械人参加黑市拳赛维生，同一时间多年不见的11岁儿子麦克斯又突然出现，更令他苦恼不堪。一次意外，麦克斯偶然从垃圾堆中检回一个残破机械人亚当，决心把他改造训练再上擂台，麦克斯的努力感染了查理，父子同心作战竟令被人看扁的亚当创造了一次又一次的奇迹，更打入冠军联赛与不败神话宙斯大帝一决高下。强弱悬殊下，亚当一直处于挨打劣势，查理父子档最后能否扭转局面？",
-      "releaseDate": "2011",
-      "logoPath": "/o9pFZiMs6XggtrmnPUQlOXhFun3.png",
-      "backdropPath": "/2t8uXcm5CuChOoX5gEKl918yv6I.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/hT5x4I6AlEl0TMyRLIydEA6LVxr.jpg",
-      "rating": 7.16,
-      "voteCount": 9804,
+      "title": "The Super Mario Galaxy Movie",
+      "originalTitle": "The Super Mario Galaxy Movie",
+      "description": "击败酷霸后，马力欧和路易吉在蘑菇王国开始了新的生活，并结识了新伙伴耀西。与此同时，酷霸Jr.为了救出父亲、重振酷霸家族，将目标指向生活在彗星天文台、守护奇可们的罗莎塔公主。随着碧姬公主的生日庆典被突如其来的危机打破，马力欧、路易吉、碧姬公主、奇诺比奥和耀西踏上跨越银河的全新冒险，在一个个陌生世界中追寻罗莎塔的下落，并阻止酷霸Jr.的计划……",
+      "releaseDate": "2026",
+      "logoPath": "/f6tMuJzUfKY2sDrXXGi9NQ8vzAV.png",
+      "backdropPath": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/7tLVCMnGg0Q3rWlkoBjdKA0S57R.jpg",
+      "rating": 8.1,
+      "voteCount": 4075,
       "mediaType": "movie",
-      "genreTitle": "动作",
+      "genreTitle": "家庭",
       "genreItems": [
         {
-          "id": "28",
-          "title": "动作"
+          "id": "10751",
+          "title": "家庭"
         },
         {
-          "id": "878",
-          "title": "科幻"
+          "id": "35",
+          "title": "喜剧"
         },
         {
-          "id": "18",
-          "title": "剧情"
+          "id": "12",
+          "title": "冒险"
+        },
+        {
+          "id": "14",
+          "title": "奇幻"
+        },
+        {
+          "id": "16",
+          "title": "动画"
         }
       ],
       "language": "en",
       "originCountries": [
-        "United States",
-        "India"
+        "Japan",
+        "United States"
       ],
-      "popularity": 13.0885,
+      "popularity": 24.3959,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 10,
-        "weeklyViews": 3700000,
+        "weeklyViews": 3600000,
         "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "17825",
-          "name": "肖恩·利维"
+          "id": "113901",
+          "name": "迈克尔·杰勒尼克"
         }
       ],
       "actors": [
         {
-          "id": "6968",
-          "name": "休·杰克曼"
+          "id": "73457",
+          "name": "克里斯·帕拉特"
         },
         {
-          "id": "234479",
-          "name": "达科塔·高尤"
+          "id": "95101",
+          "name": "查理·戴"
         },
         {
-          "id": "19034",
-          "name": "伊万杰琳·莉莉"
+          "id": "1397778",
+          "name": "安雅·泰勒-乔伊"
         },
         {
-          "id": "79072",
-          "name": "凯文·杜兰"
+          "id": "70851",
+          "name": "杰克·布莱克"
         }
       ]
     },
     {
-      "id": "1480665",
+      "id": "623318",
       "type": "tmdb",
-      "tmdbId": 1480665,
+      "tmdbId": 623318,
       "rank": 1,
-      "title": "The Hunchback, Soul of Paris",
-      "originalTitle": "Quasimodo, l'âme de Paris",
-      "description": "1830 年，霍乱肆虐巴黎。一名因医学实验而遭追捕的驼背人，被裹挟在政治动荡与无望的爱恋之间。",
-      "releaseDate": "2026",
-      "logoPath": "/eLhHd8KikXip4j56OOZi7aLiy7F.png",
-      "backdropPath": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/aynC9gZOtwoyZx05l00wYmSxpqc.jpg",
-      "rating": 6.637,
-      "voteCount": 194,
+      "title": "Proxies",
+      "originalTitle": "Proxies",
+      "description": "",
+      "releaseDate": "1921",
+      "logoPath": "",
+      "backdropPath": "/bMVyZyhqy3t87KBpfvSWROvBnA4.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/eNcY1ooRQjX8xhNVRwJPlcFgwfr.jpg",
+      "rating": 9,
+      "voteCount": 1,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
         {
           "id": "18",
           "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
         }
       ],
-      "language": "fr",
+      "language": "en",
       "originCountries": [
-        "France"
+        "United States"
       ],
-      "popularity": 17.9895,
+      "popularity": 1.0058,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-06",
+        "week": "2026-12-13",
         "weeklyRank": 1,
-        "weeklyViews": 11300000,
-        "weeksInTop10": 2
+        "weeklyViews": 9200000,
+        "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "58324",
-          "name": "让-弗朗索瓦·里歇"
+          "id": "1144696",
+          "name": "George D. Baker"
         }
       ],
       "actors": [
         {
-          "id": "1925",
-          "name": "文森特·卡塞尔"
+          "id": "14485",
+          "name": "Norman Kerry"
         },
         {
-          "id": "587142",
-          "name": "Karim Leklou"
+          "id": "1362383",
+          "name": "Zena Keefe"
         },
         {
-          "id": "1527148",
-          "name": "达芙妮·帕塔基亚"
+          "id": "1421774",
+          "name": "Raye Dean"
         },
         {
-          "id": "1871464",
-          "name": "Benjamin Voisin"
-        }
-      ]
-    },
-    {
-      "id": "133183",
-      "type": "tmdb",
-      "tmdbId": 133183,
-      "rank": 2,
-      "title": "The Child",
-      "originalTitle": "The Child",
-      "description": "说的是一个叫西蒙的10岁男孩，自称自己的前世是个连环杀手，并且说出了很多发生在多年前和近期的案件，并且这种恐怖的事件仍在延续。",
-      "releaseDate": "2012",
-      "logoPath": "",
-      "backdropPath": "/2lM5G9hTb0fuwqw6aqZVUQDgfAb.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/pFY8zdfVRcINYfzrqI1YagKRZIP.jpg",
-      "rating": 4.6,
-      "voteCount": 24,
-      "mediaType": "movie",
-      "genreTitle": "惊悚",
-      "genreItems": [
-        {
-          "id": "53",
-          "title": "惊悚"
-        }
-      ],
-      "language": "de",
-      "originCountries": [
-        "Germany"
-      ],
-      "popularity": 0.9951,
-      "netflix": {
-        "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 2,
-        "weeklyViews": 5700000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1096775",
-          "name": "Zsolt Bács"
-        }
-      ],
-      "actors": [
-        {
-          "id": "21315",
-          "name": "埃里克·罗伯茨"
-        },
-        {
-          "id": "14633",
-          "name": "本·贝克尔"
-        },
-        {
-          "id": "1096776",
-          "name": "Christian Traeumer"
-        },
-        {
-          "id": "58707",
-          "name": "桑妮·马布雷"
+          "id": "1391844",
+          "name": "Jack Crosby"
         }
       ]
     },
@@ -867,7 +798,7 @@
       "id": "1448736",
       "type": "tmdb",
       "tmdbId": 1448736,
-      "rank": 3,
+      "rank": 2,
       "title": "Scene",
       "originalTitle": "Scene",
       "description": "",
@@ -887,13 +818,13 @@
       ],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.3125,
+      "popularity": 0.3233,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 3,
-        "weeklyViews": 5400000,
-        "weeksInTop10": 1
+        "week": "2026-12-13",
+        "weeklyRank": 2,
+        "weeklyViews": 5100000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -923,201 +854,128 @@
       ]
     },
     {
-      "id": "1269325",
+      "id": "1625106",
       "type": "tmdb",
-      "tmdbId": 1269325,
-      "rank": 4,
-      "title": "Drishyam: The Conclusion",
-      "originalTitle": "दृश्यम: आखिरी हिस्सा",
-      "description": "《误杀瞒天记3》延续《误杀瞒天记》系列脉络，围绕Salgaonkar家族掩盖谋杀事件展开叙事。新证据恐将揭开维贾伊·萨尔冈卡尔深埋已久的秘密，他必须另寻对策，躲避警方追查，并保护家人。",
+      "tmdbId": 1625106,
+      "rank": 3,
+      "title": "Permafrost",
+      "originalTitle": "Permafrost",
+      "description": "致命病毒落入恶徒之手，两位水火不容的警察必须齐心协力，阻止一场针对斯德哥尔摩诺贝尔奖颁奖典礼的袭击。",
       "releaseDate": "2026",
-      "logoPath": "/xnUMCHAUZ8BLoQqjVeR2vZVfijR.png",
-      "backdropPath": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "rating": 7.794,
-      "voteCount": 34,
+      "logoPath": "/x8Bh0O8emaOnQOWFC5HIq8vySFq.png",
+      "backdropPath": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+      "rating": 6.684,
+      "voteCount": 38,
       "mediaType": "movie",
-      "genreTitle": "犯罪",
+      "genreTitle": "动作",
       "genreItems": [
         {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "hi",
-      "originCountries": [
-        "India"
-      ],
-      "popularity": 14.8533,
-      "netflix": {
-        "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 4,
-        "weeklyViews": 4200000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1323051",
-          "name": "阿布舍克·帕塔克"
-        }
-      ],
-      "actors": [
-        {
-          "id": "42803",
-          "name": "阿贾耶·德乌干"
-        },
-        {
-          "id": "973402",
-          "name": "杰德普.阿赫拉瓦迪"
-        },
-        {
-          "id": "55062",
-          "name": "塔布"
-        },
-        {
-          "id": "145628",
-          "name": "施芮娅·萨兰"
-        }
-      ]
-    },
-    {
-      "id": "1496785",
-      "type": "tmdb",
-      "tmdbId": 1496785,
-      "rank": 5,
-      "title": "Ādarsha Kutumbam House No: 47-AK47",
-      "originalTitle": "Aadarsha Kutumbam House No 47 - AK47",
-      "description": "一个看似完美的家庭在47号住宅中，因一起事件而暴露出隐藏已久的紧张关系。随着秘密浮出水面、亲情纽带出现裂痕，每个成员都必须面对他们完美表象背后的真相——这是一个关于表象与现实的较量故事。",
-      "releaseDate": "2026",
-      "logoPath": "/L3fVB1dWVgFwzjWmAxEiGzpdMi.png",
-      "backdropPath": "/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
-      "rating": 5.3,
-      "voteCount": 7,
-      "mediaType": "movie",
-      "genreTitle": "家庭",
-      "genreItems": [
-        {
-          "id": "10751",
-          "title": "家庭"
+          "id": "28",
+          "title": "动作"
         },
         {
           "id": "35",
           "title": "喜剧"
-        },
-        {
-          "id": "28",
-          "title": "动作"
         }
       ],
-      "language": "te",
+      "language": "sv",
       "originCountries": [
-        "India"
+        "Sweden"
       ],
-      "popularity": 7.0548,
+      "popularity": 49.0213,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 5,
-        "weeklyViews": 3200000,
-        "weeksInTop10": 2
+        "week": "2026-12-13",
+        "weeklyRank": 3,
+        "weeklyViews": 3000000,
+        "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "116923",
-          "name": "Trivikram Srinivas"
+          "id": "986759",
+          "name": "Patrik Eklund"
         }
       ],
       "actors": [
         {
-          "id": "88166",
-          "name": "Venkatesh"
+          "id": "1042841",
+          "name": "Björn Gustafsson"
         },
         {
-          "id": "2182257",
-          "name": "斯里尼迪·谢蒂"
+          "id": "570784",
+          "name": "Aliette Opheim"
         },
         {
-          "id": "938965",
-          "name": "నారా రోహిత్"
+          "id": "1437659",
+          "name": "巴哈多尔·福拉迪"
         },
         {
-          "id": "1532983",
-          "name": "Nivetha Pethuraj"
+          "id": "5024",
+          "name": "玛丽·理查德森"
         }
       ]
     },
     {
-      "id": "313093",
+      "id": "1480665",
       "type": "tmdb",
-      "tmdbId": 313093,
-      "rank": 6,
-      "title": "The Christmas Switch",
-      "originalTitle": "The Christmas Switch",
-      "description": "艾迪班尼特是个在纽约混迹了15年，说话很快的街头蒙特卡骗子。他和他的朋友们掌握了各宗骗局，直到有一天，一位神秘男子造访，给了艾迪一个不同寻常的建议。他会给艾迪一个机会，让他可以为他所做的一切坏事做一个永恒的救赎。条件很简单，他必须将他的思想转移到另一个人身上三个礼拜的时间。这样的话，年迈多病的山姆就可以用艾迪的身体再多当一年圣诞老人。",
-      "releaseDate": "2014",
-      "logoPath": "/2QgObq6L9xuiTnVNEPkardBnETT.png",
-      "backdropPath": "/yOIq94l3d3VA6YwNX7x9Y3y3U2m.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/7ZkhHCvMoOw4wdW6nGQShCQH5yS.jpg",
-      "rating": 6.4,
-      "voteCount": 12,
+      "tmdbId": 1480665,
+      "rank": 4,
+      "title": "The Hunchback, Soul of Paris",
+      "originalTitle": "Quasimodo, l'âme de Paris",
+      "description": "1830 年，霍乱肆虐巴黎。一名因医学实验而遭追捕的驼背人，被裹挟在政治动荡与无望的爱恋之间。",
+      "releaseDate": "2026",
+      "logoPath": "/eLhHd8KikXip4j56OOZi7aLiy7F.png",
+      "backdropPath": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/aynC9gZOtwoyZx05l00wYmSxpqc.jpg",
+      "rating": 6.629,
+      "voteCount": 198,
       "mediaType": "movie",
-      "genreTitle": "家庭",
+      "genreTitle": "剧情",
       "genreItems": [
         {
-          "id": "10751",
-          "title": "家庭"
+          "id": "18",
+          "title": "剧情"
         }
       ],
-      "language": "en",
+      "language": "fr",
       "originCountries": [
-        "Canada"
+        "France"
       ],
-      "popularity": 1.0422,
+      "popularity": 19.7895,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 6,
+        "week": "2026-12-13",
+        "weeklyRank": 4,
         "weeklyViews": 2700000,
-        "weeksInTop10": 4
+        "weeksInTop10": 3
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "44130",
-          "name": "保罗·林奇"
+          "id": "58324",
+          "name": "让-弗朗索瓦·里歇"
         }
       ],
       "actors": [
         {
-          "id": "57395",
-          "name": "娜塔莎·亨斯屈奇"
+          "id": "1925",
+          "name": "文森特·卡塞尔"
         },
         {
-          "id": "69405",
-          "name": "Brian Krause"
+          "id": "587142",
+          "name": "Karim Leklou"
         },
         {
-          "id": "110498",
-          "name": "Cedric Smith"
+          "id": "1527148",
+          "name": "达芙妮·帕塔基亚"
         },
         {
-          "id": "43257",
-          "name": "克里斯塔·布里奇斯"
+          "id": "1871464",
+          "name": "Benjamin Voisin"
         }
       ]
     },
@@ -1125,7 +983,7 @@
       "id": "1616675",
       "type": "tmdb",
       "tmdbId": 1616675,
-      "rank": 7,
+      "rank": 5,
       "title": "Secrets",
       "originalTitle": "Secrets",
       "description": "前性工作者芭尔妮为女儿构筑了平静的生活环境，但有施暴倾向的前任再度现身，恐怕将摧毁她奋力守护的一切。",
@@ -1151,13 +1009,13 @@
       "originCountries": [
         "Indonesia"
       ],
-      "popularity": 14.4878,
+      "popularity": 13.965,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 7,
-        "weeklyViews": 2500000,
-        "weeksInTop10": 1
+        "week": "2026-12-13",
+        "weeklyRank": 5,
+        "weeklyViews": 2600000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -1187,163 +1045,149 @@
       ]
     },
     {
-      "id": "20184",
+      "id": "243352",
       "type": "tmdb",
-      "tmdbId": 20184,
-      "rank": 8,
-      "title": "Never Surrender",
-      "originalTitle": "Never Surrender",
-      "description": "从拳台到荧幕，世界上最著名的拳击冠军们走到了一起共同出演第一部电影。一位冠军被一位神秘的资助人骗去参加了一个非法的地下拳击组织，他很快意识到唯一出去的出路就是杀人或被人杀。在这里，有些战斗是为了荣耀，有些战斗是为了战斗，而他的战斗是为了逃离这里，他不能回头，不能示弱，不能离开，绝不投降。。。",
-      "releaseDate": "2009",
-      "logoPath": "",
-      "backdropPath": "/pZWdW44OtyGD1r8gO3m6g7AsO7m.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3EMaDo7LSbn4kle5hFw4DRIFAK6.jpg",
-      "rating": 3.1,
-      "voteCount": 24,
-      "mediaType": "movie",
-      "genreTitle": "动作",
-      "genreItems": [
-        {
-          "id": "28",
-          "title": "动作"
-        },
-        {
-          "id": "12",
-          "title": "冒险"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 0.8349,
-      "netflix": {
-        "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 8,
-        "weeklyViews": 1600000,
-        "weeksInTop10": 4
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "94046",
-          "name": "Hector Echavarria"
-        }
-      ],
-      "actors": [
-        {
-          "id": "94046",
-          "name": "Hector Echavarria"
-        },
-        {
-          "id": "32286",
-          "name": "帕特里克·基尔帕特里克"
-        },
-        {
-          "id": "785",
-          "name": "詹姆斯·罗素"
-        },
-        {
-          "id": "74750",
-          "name": "乔治·圣皮埃尔"
-        }
-      ]
-    },
-    {
-      "id": "1043808",
-      "type": "tmdb",
-      "tmdbId": 1043808,
-      "rank": 9,
-      "title": "Vitoria",
-      "originalTitle": "Vitória",
-      "description": "本剧改编自真实事件，讲述一位80岁老妇人不顾自己的安危，揭露社区内的 犯罪与腐败。",
-      "releaseDate": "2025",
-      "logoPath": "",
-      "backdropPath": "/oMa31OjTXCqZoee4YhYv8enFFMH.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/pT1j9Y9bpyYKE3wFpARyNK4NdBe.jpg",
-      "rating": 7.8,
-      "voteCount": 81,
+      "tmdbId": 243352,
+      "rank": 6,
+      "title": "Hope",
+      "originalTitle": "Where Hope Grows",
+      "description": "　　本片讲述Kristoffer Polaha饰演的棒球运动员因为个人问题，遗憾地结束了职业生涯。沮丧的他意外结识了在当地杂货店工作的小伙儿。慢慢的，他与这位患有唐氏综合症但乐观善良的打工仔成为朋友，并在他的帮助下，日渐走出人生低谷。",
+      "releaseDate": "2014",
+      "logoPath": "/8iEbFkxcxDoxas1Sb8Oxbix7OLk.png",
+      "backdropPath": "/fLJUO27NcQymwcBkNX4Na8NNk64.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/gQmOsU2hA0PrGvxGjzty1S2OO3H.jpg",
+      "rating": 7.874,
+      "voteCount": 238,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
         {
           "id": "18",
           "title": "剧情"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
         }
       ],
-      "language": "pt",
+      "language": "en",
       "originCountries": [
-        "Brazil"
+        "United States"
       ],
-      "popularity": 6.783,
+      "popularity": 3.0349,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 9,
-        "weeklyViews": 1500000,
+        "week": "2026-12-13",
+        "weeklyRank": 6,
+        "weeklyViews": 2100000,
         "weeksInTop10": 1
       },
-      "searchable": false,
-      "searchSites": [],
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
-          "id": "237884",
-          "name": "Andrucha Waddington"
+          "id": "183724",
+          "name": "Chris Dowling"
         }
       ],
       "actors": [
         {
-          "id": "10055",
-          "name": "费尔兰德·蒙特纳哥"
+          "id": "159386",
+          "name": "克里斯托弗·波拉哈"
         },
         {
-          "id": "2490904",
-          "name": "Alan Rocha"
+          "id": "1453832",
+          "name": "David DeSanctis"
         },
         {
-          "id": "1927757",
-          "name": "Linn da Quebrada"
+          "id": "1355176",
+          "name": "麦凯莉·米勒"
         },
         {
-          "id": "3499920",
-          "name": "Thawan Lucas"
+          "id": "1516554",
+          "name": "Michael Grant"
         }
       ]
     },
     {
-      "id": "1709391",
+      "id": "313093",
       "type": "tmdb",
-      "tmdbId": 1709391,
-      "rank": 10,
-      "title": "Hanuman Ansh",
-      "originalTitle": "हनुमान अंश",
-      "description": "一个悲伤的男孩寻求上帝，希望能与他逝去的母亲重逢。在追寻神性的过程中，他学会用爱、食物和无声的祝福的奇迹来服务人类，最终成为哈奴曼化身——尼姆·卡罗利·巴巴。",
-      "releaseDate": "2026",
-      "logoPath": "/rYGC9fhc9z22cRlLc57BSVch3Zv.png",
-      "backdropPath": "/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
-      "rating": 7.759,
-      "voteCount": 27,
+      "tmdbId": 313093,
+      "rank": 7,
+      "title": "The Christmas Switch",
+      "originalTitle": "The Christmas Switch",
+      "description": "艾迪班尼特是个在纽约混迹了15年，说话很快的街头蒙特卡骗子。他和他的朋友们掌握了各宗骗局，直到有一天，一位神秘男子造访，给了艾迪一个不同寻常的建议。他会给艾迪一个机会，让他可以为他所做的一切坏事做一个永恒的救赎。条件很简单，他必须将他的思想转移到另一个人身上三个礼拜的时间。这样的话，年迈多病的山姆就可以用艾迪的身体再多当一年圣诞老人。",
+      "releaseDate": "2014",
+      "logoPath": "/2QgObq6L9xuiTnVNEPkardBnETT.png",
+      "backdropPath": "/yOIq94l3d3VA6YwNX7x9Y3y3U2m.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/7ZkhHCvMoOw4wdW6nGQShCQH5yS.jpg",
+      "rating": 6.4,
+      "voteCount": 12,
       "mediaType": "movie",
       "genreTitle": "家庭",
       "genreItems": [
         {
           "id": "10751",
           "title": "家庭"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "Canada"
+      ],
+      "popularity": 1.0505,
+      "netflix": {
+        "category": "Films (Non-English)",
+        "week": "2026-12-13",
+        "weeklyRank": 7,
+        "weeklyViews": 2000000,
+        "weeksInTop10": 5
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "44130",
+          "name": "保罗·林奇"
+        }
+      ],
+      "actors": [
+        {
+          "id": "57395",
+          "name": "娜塔莎·亨斯屈奇"
+        },
+        {
+          "id": "69405",
+          "name": "Brian Krause"
+        },
+        {
+          "id": "110498",
+          "name": "Cedric Smith"
+        },
+        {
+          "id": "43257",
+          "name": "克里斯塔·布里奇斯"
+        }
+      ]
+    },
+    {
+      "id": "1081010",
+      "type": "tmdb",
+      "tmdbId": 1081010,
+      "rank": 8,
+      "title": "Prahaar - The Nikam Story",
+      "originalTitle": "प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम",
+      "description": "公诉人乌杰瓦尔·尼卡姆接手了印度历史上最受关注的刑事案件之一——26/11 孟买恐怖袭击案后，他主导对阿杰马勒·卡萨布的起诉。在追查真相、寻求正义的过程中，尼卡姆必须承受这起案件带来的巨大个人与职业压力，而它也将定义他的一生。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+      "rating": 9,
+      "voteCount": 6,
+      "mediaType": "movie",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
         },
         {
           "id": "18",
@@ -1354,38 +1198,160 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 7.3923,
+      "popularity": 12.4026,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-06",
-        "weeklyRank": 10,
-        "weeklyViews": 1400000,
+        "week": "2026-12-13",
+        "weeklyRank": 8,
+        "weeklyViews": 1800000,
         "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "6267426",
-          "name": "Vishal Chaturvedi"
+          "id": "1348503",
+          "name": "Avinash Arun"
         }
       ],
       "actors": [
         {
-          "id": "6267427",
-          "name": "Shobhinaw Satyaa"
+          "id": "117727",
+          "name": "拉吉·库玛"
         },
         {
-          "id": "6404130",
-          "name": "Vihaan Shedge"
+          "id": "1267400",
+          "name": "瓦米恰·嘉碧"
         },
         {
-          "id": "1671081",
-          "name": "Chandan Anand"
+          "id": "973402",
+          "name": "杰德普.阿赫拉瓦迪"
         },
         {
-          "id": "4340251",
-          "name": "Purnima Tiwari"
+          "id": "229123",
+          "name": "西卡德尔·基尔"
+        }
+      ]
+    },
+    {
+      "id": "1683034",
+      "type": "tmdb",
+      "tmdbId": 1683034,
+      "rank": 9,
+      "title": "John Doe",
+      "originalTitle": "John Doe",
+      "description": "",
+      "releaseDate": "",
+      "logoPath": "",
+      "backdropPath": "",
+      "posterPath": "",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "movie",
+      "genreTitle": "动作",
+      "genreItems": [
+        {
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 1.1256,
+      "netflix": {
+        "category": "Films (Non-English)",
+        "week": "2026-12-13",
+        "weeklyRank": 9,
+        "weeklyViews": 1500000,
+        "weeksInTop10": 1
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "19769",
+          "name": "大卫·阿耶"
+        }
+      ],
+      "actors": [
+        {
+          "id": "976",
+          "name": "杰森·斯坦森"
+        }
+      ]
+    },
+    {
+      "id": "1269325",
+      "type": "tmdb",
+      "tmdbId": 1269325,
+      "rank": 10,
+      "title": "Drishyam: The Conclusion",
+      "originalTitle": "दृश्यम: आखिरी हिस्सा",
+      "description": "《误杀瞒天记3》延续《误杀瞒天记》系列脉络，围绕Salgaonkar家族掩盖谋杀事件展开叙事。新证据恐将揭开维贾伊·萨尔冈卡尔深埋已久的秘密，他必须另寻对策，躲避警方追查，并保护家人。",
+      "releaseDate": "2026",
+      "logoPath": "/xnUMCHAUZ8BLoQqjVeR2vZVfijR.png",
+      "backdropPath": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "rating": 7.794,
+      "voteCount": 34,
+      "mediaType": "movie",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "hi",
+      "originCountries": [
+        "India"
+      ],
+      "popularity": 13.7712,
+      "netflix": {
+        "category": "Films (Non-English)",
+        "week": "2026-12-13",
+        "weeklyRank": 10,
+        "weeklyViews": 1500000,
+        "weeksInTop10": 3
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1323051",
+          "name": "阿布舍克·帕塔克"
+        }
+      ],
+      "actors": [
+        {
+          "id": "42803",
+          "name": "阿贾耶·德乌干"
+        },
+        {
+          "id": "973402",
+          "name": "杰德普.阿赫拉瓦迪"
+        },
+        {
+          "id": "55062",
+          "name": "塔布"
+        },
+        {
+          "id": "145628",
+          "name": "施芮娅·萨兰"
         }
       ]
     }

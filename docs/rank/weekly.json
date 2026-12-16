@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:12:11.641Z",
+  "generatedAt": "2026-12-16T12:07:35.250Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-15"
+    "start": "2026-12-16",
+    "end": "2026-12-16"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-15T12:12:11.641Z",
+    "sourceUpdatedAt": "2026-12-16T12:07:35.250Z",
     "requested": 20,
     "matched": 10,
     "unmatched": 0,
@@ -47,7 +47,7 @@
       "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
       "rating": 8.4,
-      "voteCount": 48629,
+      "voteCount": 49463,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -60,7 +60,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 77.4629,
+      "popularity": 73.2123,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -101,7 +101,7 @@
       "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
       "rating": 8.4,
-      "voteCount": 4138,
+      "voteCount": 4222,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -115,7 +115,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 18.8131,
+      "popularity": 17.052,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -155,10 +155,10 @@
       "description": "一对虔诚的罗马尼亚裔挪威夫妇带着五个孩子搬到挪威一座小镇，与邻居逐渐熟络。然而，当女儿带着不明伤痕出现在学校，夫妇二人因涉嫌虐待孩子而受到调查。",
       "releaseDate": "2026",
       "logoPath": "/iWUGzrXAfZi8msTpcMfL9rtV8D3.png",
-      "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+      "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 24519,
+      "voteCount": 25021,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -177,7 +177,7 @@
         "Sweden",
         "United States"
       ],
-      "popularity": 24.9176,
+      "popularity": 21.6519,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -220,7 +220,7 @@
       "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
       "rating": 8.6,
-      "voteCount": 1703,
+      "voteCount": 1789,
       "mediaType": "movie",
       "genreTitle": "奇幻",
       "genreItems": [
@@ -237,7 +237,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 9.4209,
+      "popularity": 9.7577,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -280,7 +280,7 @@
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "rating": 7.6,
-      "voteCount": 111022,
+      "voteCount": 113002,
       "mediaType": "movie",
       "genreTitle": "恐怖",
       "genreItems": [
@@ -301,7 +301,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 209.6415,
+      "popularity": 190.823,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -344,7 +344,7 @@
       "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
       "rating": 7.6,
-      "voteCount": 10434,
+      "voteCount": 10695,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -365,7 +365,7 @@
         "Italy",
         "United Kingdom"
       ],
-      "popularity": 16.6626,
+      "popularity": 17.0325,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -408,7 +408,7 @@
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "rating": 7.4,
-      "voteCount": 11095,
+      "voteCount": 11371,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -430,15 +430,15 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 31.5549,
+      "popularity": 29.938,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1786006",
-          "name": "Alex Huston Fischer"
+          "id": "566414",
+          "name": "Eleanor Wilson"
         }
       ],
       "actors": [
@@ -473,7 +473,7 @@
       "backdropPath": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
       "rating": 7.3,
-      "voteCount": 6714,
+      "voteCount": 6837,
       "mediaType": "movie",
       "genreTitle": "战争",
       "genreItems": [
@@ -490,7 +490,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 20.7811,
+      "popularity": 19.6507,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -533,7 +533,7 @@
       "backdropPath": "/wxe2eKqyRaGgXXqSDMAdFX8Pael.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/l6b9WvDoHgoTYeELOdXP33IUlMU.jpg",
       "rating": 7.1,
-      "voteCount": 3909,
+      "voteCount": 4001,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -554,7 +554,7 @@
         "Taiwan",
         "Italy"
       ],
-      "popularity": 3.4681,
+      "popularity": 3.4924,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -595,7 +595,7 @@
       "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
       "rating": 6.8,
-      "voteCount": 7010,
+      "voteCount": 7268,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -612,7 +612,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 10.661,
+      "popularity": 11.6882,
       "searchable": true,
       "searchSites": [
         "guangsu"

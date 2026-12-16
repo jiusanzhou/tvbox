@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:11:47.832Z",
+  "generatedAt": "2026-12-16T12:07:10.152Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-15"
+    "start": "2026-12-16",
+    "end": "2026-12-16"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-15T12:11:47.832Z",
+    "sourceUpdatedAt": "2026-12-16T12:07:10.152Z",
     "requested": 20,
     "matched": 20,
     "unmatched": 0,
@@ -41,13 +41,13 @@
       "rank": 1,
       "title": "有人刚好提起我吗？",
       "originalTitle": "俺のこと、なんか言ってた？",
-      "description": "舞台剧演员高濑川玄（役所广司 饰）曾在英国伦敦莎士比亚环球剧院实现日本人首次主演的荣耀，却因某些原因无法回国，时隔约两年终于回到日本。然而，对于极度需要外界认可的高濑川玄来说，最大的悲剧降临了——他彻底被全世界遗忘。",
+      "description": "故事的主角是高濑川玄，他是首位在伦敦莎士比亚环球剧院担纲主演的日本演员。一直未能返回日本的他，两年后终于踏上归途，却遭遇了渴望成名之人最大的悲剧：全世界突然彻底忘记了他的存在！\n\n失去名声、家庭和财富后，他还能重返聚光灯下吗？这部喜剧讲述了一个执着于获得认可的男人，在人生被迫“归零”后，如何努力东山再起、重新赢回属于自己的舞台。",
       "releaseDate": "2026",
       "logoPath": "/iDiThQRabmZwpGeuneOzhCrkpF1.png",
       "backdropPath": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/l0YkFVmSt1LgsiraDXBgp3OFJ2k.jpg",
       "rating": 8.3,
-      "voteCount": 10595,
+      "voteCount": 10662,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -64,7 +64,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 14.7965,
+      "popularity": 14.0763,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -88,62 +88,10 @@
       ]
     },
     {
-      "id": "38619251",
-      "type": "douban",
-      "tmdbId": 332683,
-      "rank": 2,
-      "title": "地雷格力高",
-      "originalTitle": "地雷グリコ",
-      "description": "本作改编自荣获第37届山本周五郎奖等九项大奖的青崎有吾的同名小说，在“猜拳”“石头剪刀布”“不倒翁跌倒了”等众所周知游戏的基础上加入独创规则，描绘“极限脑力战”。\n\n故事始于一位在胜负之事上异常强大、令人捉摸不透的女高中生射守矢真兔，应好友矿田风日之请，参与争夺学园祭屋顶使用权的游戏。挡在真兔面前的，是一位位天才高中生与各种别出心裁的游戏。为了争夺学园祭场地、保住社团活动，甚至赢取相当于9000万日元的筹码，她们投身于一场赌上学生生活与青春的激烈较量。",
-      "releaseDate": "2026",
-      "logoPath": "/6ogjbIoRP5ckmP1riHwCT4mSP93.png",
-      "backdropPath": "/4Htao8kvzIdGVImpD614CCQgjDc.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/qK89PNm4j96pwx4ul3e8AkDfBsM.jpg",
-      "rating": 7.6,
-      "voteCount": 1748,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan",
-        "United States"
-      ],
-      "popularity": 8.8886,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "2109360",
-          "name": "森七菜"
-        },
-        {
-          "id": "1669110",
-          "name": "莳田彩珠"
-        },
-        {
-          "id": "2054290",
-          "name": "堀田真由"
-        },
-        {
-          "id": "2094067",
-          "name": "山下美月"
-        }
-      ]
-    },
-    {
       "id": "37296349",
       "type": "douban",
       "tmdbId": 253797,
-      "rank": 3,
+      "rank": 2,
       "title": "幸福伽菜子的快乐杀手生活 第二季",
       "originalTitle": "幸せカナコの殺し屋生活",
       "description": "改编自日本漫画家若林稔弥的四格同名漫画。黑心企业职员伽菜子辞职后，意外进入一家待遇优厚的杀手公司。原以为自己无法杀人，却意外觉醒杀手才能，与冷酷的前辈樱井搭档执行任务，逐渐成为传说中的杀手“K”，同时被刑警和其他杀手盯上。",
@@ -152,7 +100,7 @@
       "backdropPath": "/f6c09PPArv5ntZFYcxOSJq1JbpH.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/lqOMr584aDkAm2MbjgMD9OW8q6T.jpg",
       "rating": 6.5,
-      "voteCount": 11466,
+      "voteCount": 11499,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -173,7 +121,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 9.9172,
+      "popularity": 9.6298,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -202,6 +150,58 @@
       ]
     },
     {
+      "id": "38619251",
+      "type": "douban",
+      "tmdbId": 332683,
+      "rank": 3,
+      "title": "地雷格力高",
+      "originalTitle": "地雷グリコ",
+      "description": "本作改编自荣获第37届山本周五郎奖等九项大奖的青崎有吾的同名小说，在“猜拳”“石头剪刀布”“不倒翁跌倒了”等众所周知游戏的基础上加入独创规则，描绘“极限脑力战”。\n\n故事始于一位在胜负之事上异常强大、令人捉摸不透的女高中生射守矢真兔，应好友矿田风日之请，参与争夺学园祭屋顶使用权的游戏。挡在真兔面前的，是一位位天才高中生与各种别出心裁的游戏。为了争夺学园祭场地、保住社团活动，甚至赢取相当于9000万日元的筹码，她们投身于一场赌上学生生活与青春的激烈较量。",
+      "releaseDate": "2026",
+      "logoPath": "/6ogjbIoRP5ckmP1riHwCT4mSP93.png",
+      "backdropPath": "/4Htao8kvzIdGVImpD614CCQgjDc.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/qK89PNm4j96pwx4ul3e8AkDfBsM.jpg",
+      "rating": 7.6,
+      "voteCount": 1775,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan",
+        "United States"
+      ],
+      "popularity": 8.7525,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "2109360",
+          "name": "森七菜"
+        },
+        {
+          "id": "1669110",
+          "name": "莳田彩珠"
+        },
+        {
+          "id": "2054290",
+          "name": "堀田真由"
+        },
+        {
+          "id": "2094067",
+          "name": "山下美月"
+        }
+      ]
+    },
+    {
       "id": "38433096",
       "type": "douban",
       "tmdbId": 334323,
@@ -214,7 +214,7 @@
       "backdropPath": "/jb5b3OUZwer2bj26F1UVEtRLtBZ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/hXOP9EDwuzbPIZpPrCElf5mM2wF.jpg",
       "rating": 7.1,
-      "voteCount": 2582,
+      "voteCount": 2613,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -227,7 +227,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 4.3747,
+      "popularity": 4.2397,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -263,7 +263,7 @@
       "backdropPath": "/fQcvCzc1ftR401QeUjprgEFS9oN.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/huBx3EVuTG5lbol7QMHXXA4miiE.jpg",
       "rating": 8.6,
-      "voteCount": 2439,
+      "voteCount": 2457,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -276,7 +276,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 5.5226,
+      "popularity": 5.1129,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -296,8 +296,8 @@
       "logoPath": "/nafwd6j3f2JBMYkPBrRecAZOyiM.png",
       "backdropPath": "/whz3C5UA6spIVoZTDGCKAvL2VAa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4bLuyE8BeeSmQGo1oGFiB82E6br.jpg",
-      "rating": 6.5,
-      "voteCount": 261,
+      "rating": 6.4,
+      "voteCount": 269,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -318,7 +318,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 5.6637,
+      "popularity": 5.3333,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -344,61 +344,10 @@
       ]
     },
     {
-      "id": "38563383",
-      "type": "douban",
-      "tmdbId": 329490,
-      "rank": 7,
-      "title": "LOST10",
-      "originalTitle": "LOST10",
-      "description": "以北海道严酷的大自然为舞台，一场名为「支樺岳事件」的登山遇难事故揭开故事的序幕。 刑警小驹与保险调查员联手追查事故真相。 然而，幸存游客、导游及相关人士的证词却相互矛盾。 这起意外背后，隐藏着错综复杂的背叛、巨大权力介入与人性的严峻考验。 面对各怀鬼胎的关键人物，两人能否在层层「迷失」中拼凑出残酷真相？",
-      "releaseDate": "2026",
-      "logoPath": "/1SwihluLsvNd1PS5uGQa7K9OREv.png",
-      "backdropPath": "/blB4qv0LlOUriouoPqkFJlLe6Ki.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
-      "rating": 7.1,
-      "voteCount": 997,
-      "mediaType": "tv",
-      "genreTitle": "悬疑",
-      "genreItems": [
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 10.4424,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1321982",
-          "name": "横滨流星"
-        },
-        {
-          "id": "46364",
-          "name": "小栗旬"
-        },
-        {
-          "id": "1744548",
-          "name": "中村安奈"
-        },
-        {
-          "id": "1309932",
-          "name": "饭丰万理江"
-        }
-      ]
-    },
-    {
       "id": "38611331",
       "type": "douban",
       "tmdbId": 332261,
-      "rank": 8,
+      "rank": 7,
       "title": "政盗鲁邦",
       "originalTitle": "ポリティカルパン",
       "description": "这是一部以政治界为舞台展开的“怪盗娱乐”题材作品。故事设定在一个虚构国家，讲述被称为“史上最强女鲁邦”的怪盗 如月弥生（石原里美 饰），潜入暗流涌动的政坛，与精英议员们斗智斗勇，将那些见不得光的“政治黑金”一网打尽、华丽夺走的故事。与此同时，她与深陷政坛风波的政客之女 雅（河合优实 饰）之间，也将展开一段微妙且充满变数的女性情谊。",
@@ -407,7 +356,7 @@
       "backdropPath": "/7xTvFsxac5k3xIH0cTOkNsEDcm1.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
       "rating": 7.3,
-      "voteCount": 1826,
+      "voteCount": 1838,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -424,7 +373,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 8.5799,
+      "popularity": 8.5284,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -453,7 +402,7 @@
       "id": "38509862",
       "type": "douban",
       "tmdbId": 202396,
-      "rank": 9,
+      "rank": 8,
       "title": "晚酌的流派5：秋・冬篇",
       "originalTitle": "晩酌の流儀",
       "description": "在房地产公司做销售工作的伊泽美幸，深受公司的信赖，每天都过着一帆风顺的生活。另一方面，她也有不为周围人所知的一面。那就是，考虑“在一天结束的时候如何才能喝好喝的酒”，把工作以外的时间全部都花费在喝酒上。以“根据自己的行动，无论如何都能变得好喝！”为座右铭，为了能喝到美味的酒，每天都在进行桑拿、露营、登山等各种各样的活动。",
@@ -462,7 +411,7 @@
       "backdropPath": "/kw27dh1b0jtqLTsMrMoLAxm8Tsf.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nNS1j8CEeHMcbmCpBwnEcWjFOrY.jpg",
       "rating": 7,
-      "voteCount": 397,
+      "voteCount": 414,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -475,7 +424,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 13.9614,
+      "popularity": 13.7787,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -506,10 +455,122 @@
       ]
     },
     {
+      "id": "38230782",
+      "type": "douban",
+      "tmdbId": 320513,
+      "rank": 9,
+      "title": "绑架游戏",
+      "originalTitle": "kiDnap GAME",
+      "description": "本剧是一部惊悚剧，讲述了一起史无前例的绑架案同时发生在包括首尔、东京、台北、新加坡、曼谷、马尼拉和那霸在内的七个亚洲城市。",
+      "releaseDate": "2026",
+      "logoPath": "/bdkE6mC6LiEc6epjB5PDKK5eyDf.png",
+      "backdropPath": "/f2XoQ4503j04kyPFIA6qqweZaRE.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg",
+      "rating": 5.1,
+      "voteCount": 876,
+      "mediaType": "tv",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan",
+        "South Korea"
+      ],
+      "popularity": 19.9693,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2126260",
+          "name": "加藤裕将"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1470127",
+          "name": "坂口健太郎"
+        },
+        {
+          "id": "122408",
+          "name": "李准基"
+        },
+        {
+          "id": "1356718",
+          "name": "柯佳嬿"
+        },
+        {
+          "id": "2987810",
+          "name": "Carrie Wong"
+        }
+      ]
+    },
+    {
+      "id": "38563383",
+      "type": "douban",
+      "tmdbId": 329490,
+      "rank": 10,
+      "title": "LOST10",
+      "originalTitle": "LOST10",
+      "description": "以北海道严酷的大自然为舞台，一场名为「支樺岳事件」的登山遇难事故揭开故事的序幕。 刑警小驹与保险调查员联手追查事故真相。 然而，幸存游客、导游及相关人士的证词却相互矛盾。 这起意外背后，隐藏着错综复杂的背叛、巨大权力介入与人性的严峻考验。 面对各怀鬼胎的关键人物，两人能否在层层「迷失」中拼凑出残酷真相？",
+      "releaseDate": "2026",
+      "logoPath": "/1SwihluLsvNd1PS5uGQa7K9OREv.png",
+      "backdropPath": "/blB4qv0LlOUriouoPqkFJlLe6Ki.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
+      "rating": 7.1,
+      "voteCount": 1009,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 11.2076,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1321982",
+          "name": "横滨流星"
+        },
+        {
+          "id": "46364",
+          "name": "小栗旬"
+        },
+        {
+          "id": "1744548",
+          "name": "中村安奈"
+        },
+        {
+          "id": "1309932",
+          "name": "饭丰万理江"
+        }
+      ]
+    },
+    {
       "id": "37105536",
       "type": "douban",
       "tmdbId": 311955,
-      "rank": 10,
+      "rank": 11,
       "title": "我们的箱根驿传",
       "originalTitle": "俺たちの箱根駅伝",
       "description": "故事以连续两年无缘箱根驿传正式比赛的老牌名校“明诚学院大学”为主轴，从田径部选手、教练，以及负责现场直播的电视台职员等多重视角，揭开箱根驿传的幕后故事，此外还将真实出现青山学院大学等常客校名，并讲述了为何只有“小涌园前”是以旅馆命名的中继点，以及在直播现场代代传承的“播报手形”等鲜为人知的趣闻。",
@@ -518,7 +579,7 @@
       "backdropPath": "/iWeUBHcVZANmKptWXAwm7BG2q5K.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/1cA5ysVK1C4W5KRtxxNkW2zTBqF.jpg",
       "rating": 6.9,
-      "voteCount": 636,
+      "voteCount": 640,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -531,7 +592,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 6.3509,
+      "popularity": 6.1152,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -562,19 +623,19 @@
       ]
     },
     {
-      "id": "38618692",
+      "id": "38422959",
       "type": "douban",
-      "tmdbId": 333357,
-      "rank": 11,
-      "title": "豆与麦",
-      "originalTitle": "まめとむぎ",
-      "description": "本剧是以《那你来做做看啊》闻名的谷口菜津子漫画《豆与麦》改编的电视剧，以一家客人寥寥的发酵料理居酒屋为舞台，讲述性格截然相反的两人重整店铺与人生的“重启人性剧”。\n\n故事始于失去事业、梦想与爱情的前时尚杂志编辑、30岁的清水麦，与继承祖父母留下的居酒屋“大豆堂”却苦于客源的23岁店主米田麻美的相遇。麦活用编辑经验，麻美发挥料理手艺，两人为改造店铺共同努力。通过美味的发酵料理以及与到访客人们的交流，她们逐渐找到了属于自己的人生方式。",
+      "tmdbId": 232412,
+      "rank": 12,
+      "title": "天狗的厨房 第三季",
+      "originalTitle": "天狗の台所",
+      "description": "知道了自己是天狗的后裔的少年·音从小在纽约长大。根据惯例，14岁的1年，在日本与哥哥·饭纲基度过隐居生活。虽说是天狗，但并没有什么特别的力量，只是享受着农活和料理的生活，但知道哥哥长了翅膀后非常兴奋！我的天狗力量也会觉醒吧！？",
       "releaseDate": "2026",
       "logoPath": "",
-      "backdropPath": "/v5RH4TCQSsvEahVqy3pGMFC0x12.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/j1BjpnfmNwgpOHWJZIHCvsS6NTI.jpg",
-      "rating": 7.4,
-      "voteCount": 570,
+      "backdropPath": "/zMWcp1soJd83d7P51aKzgcAae6S.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/hYrOvKSIFk5FN00LdPUSBa2i913.jpg",
+      "rating": 8.4,
+      "voteCount": 333,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -587,7 +648,197 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 3.3436,
+      "popularity": 6.4845,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1611414",
+          "name": "岨手由貴子"
+        }
+      ],
+      "actors": []
+    },
+    {
+      "id": "38481244",
+      "type": "douban",
+      "tmdbId": 334678,
+      "rank": 13,
+      "title": "伊吕波的跨时代之恋",
+      "originalTitle": "いろはの恋は時代をかける",
+      "description": "故事始于江户时代女孩伊吕波的灵魂穿越到令和小学教师梨木彩叶的身体中，是一段跨越300年的浪漫喜剧。伊吕波热爱算学，梦想成为教师，却因时代限制无法实现愿望；彩叶则从小憧憬教师职业，却因压力与挫折陷入迷茫。意外目睹伊吕波灵魂穿越的一之濑生琉负责照顾她，并逐渐爱上江户时代的伊吕波。两个来自不同时代的人相遇，也让他们重新思考教育、生活与人与人之间的理解。",
+      "releaseDate": "2026",
+      "logoPath": "/pncuJd1FqU0lTC5H4qgRRSUSXJG.png",
+      "backdropPath": "/2Z8xvQTkrngX0xqwPoWxlKxVacZ.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/gj1OBd3OYOpg2Dxs6fNqZGM2eIS.jpg",
+      "rating": 6.7,
+      "voteCount": 300,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 3.7121,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1369100",
+          "name": "上白石萌音"
+        },
+        {
+          "id": "2293430",
+          "name": "向井康二"
+        },
+        {
+          "id": "3831182",
+          "name": "山中柔太朗"
+        },
+        {
+          "id": "2162456",
+          "name": "大森元贵"
+        }
+      ]
+    },
+    {
+      "id": "37925782",
+      "type": "douban",
+      "tmdbId": 332713,
+      "rank": 14,
+      "title": "非常律师南田南",
+      "originalTitle": "南田南弁護士は天才肌",
+      "description": "患有自闭症的新晋律师南田南凭借非凡的记忆力和独特的见解在法庭内外应对各种挑战。",
+      "releaseDate": "2026",
+      "logoPath": "/6NKMquExFgqxtA5DQVzrHhK6GMB.png",
+      "backdropPath": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wLBuxgv5eiWNpaDx0iVl6RoRFUv.jpg",
+      "rating": 6.2,
+      "voteCount": 758,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 9.6722,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "559416",
+          "name": "芦田爱菜"
+        },
+        {
+          "id": "2389740",
+          "name": "高桥文哉"
+        },
+        {
+          "id": "2236358",
+          "name": "细田佳央太"
+        },
+        {
+          "id": "2247093",
+          "name": "久保史绪里"
+        }
+      ]
+    },
+    {
+      "id": "37472961",
+      "type": "douban",
+      "tmdbId": 298008,
+      "rank": 15,
+      "title": "假面美颜",
+      "originalTitle": "ダウンタイム",
+      "description": "变美是值得追求的梦想，还是邪恶的陷阱？\n\n沼田文（松冈茉优 饰）是一位才华洋溢的重建外科医师，热衷于以医术拯救生命。因缘际会下，她被迫离开大学附设医院，来到知名整形医师远山凛（仲里依纱 饰）经营的诊所。凛将美视为一种救赎，而文对整形手术抱持批判态度，但还是接下这份工作，希望揭开这个产业的黑暗面。两位医师对美与医的看法大相径庭，一路上因各有坚持而冲突不断。",
+      "releaseDate": "2026",
+      "logoPath": "/y3WDt5bAhhgBIA7brsDbgcrhmNE.png",
+      "backdropPath": "/mIjERiWlnDzQWHTcZdtucLmTCeO.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/r87DTrK1FC5tEjK32JmJzOYw48T.jpg",
+      "rating": 6.2,
+      "voteCount": 3739,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 9.4808,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1130611",
+          "name": "松冈茉优"
+        },
+        {
+          "id": "122468",
+          "name": "仲里依纱"
+        },
+        {
+          "id": "1565630",
+          "name": "间宫祥太朗"
+        },
+        {
+          "id": "2695029",
+          "name": "田中美奈实"
+        }
+      ]
+    },
+    {
+      "id": "38618692",
+      "type": "douban",
+      "tmdbId": 333357,
+      "rank": 16,
+      "title": "豆与麦",
+      "originalTitle": "まめとむぎ",
+      "description": "本剧是以《那你来做做看啊》闻名的谷口菜津子漫画《豆与麦》改编的电视剧，以一家客人寥寥的发酵料理居酒屋为舞台，讲述性格截然相反的两人重整店铺与人生的“重启人性剧”。\n\n故事始于失去事业、梦想与爱情的前时尚杂志编辑、30岁的清水麦，与继承祖父母留下的居酒屋“大豆堂”却苦于客源的23岁店主米田麻美的相遇。麦活用编辑经验，麻美发挥料理手艺，两人为改造店铺共同努力。通过美味的发酵料理以及与到访客人们的交流，她们逐渐找到了属于自己的人生方式。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "/v5RH4TCQSsvEahVqy3pGMFC0x12.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/j1BjpnfmNwgpOHWJZIHCvsS6NTI.jpg",
+      "rating": 7.4,
+      "voteCount": 574,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 3.3125,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -618,209 +869,10 @@
       ]
     },
     {
-      "id": "38422959",
-      "type": "douban",
-      "tmdbId": 232412,
-      "rank": 12,
-      "title": "天狗的厨房 第三季",
-      "originalTitle": "天狗の台所",
-      "description": "知道了自己是天狗的后裔的少年·音从小在纽约长大。根据惯例，14岁的1年，在日本与哥哥·饭纲基度过隐居生活。虽说是天狗，但并没有什么特别的力量，只是享受着农活和料理的生活，但知道哥哥长了翅膀后非常兴奋！我的天狗力量也会觉醒吧！？",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/zMWcp1soJd83d7P51aKzgcAae6S.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/hYrOvKSIFk5FN00LdPUSBa2i913.jpg",
-      "rating": 8.4,
-      "voteCount": 324,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 6.6951,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1611414",
-          "name": "岨手由貴子"
-        }
-      ],
-      "actors": []
-    },
-    {
-      "id": "38409190",
-      "type": "douban",
-      "tmdbId": 318445,
-      "rank": 13,
-      "title": "假面骑士麦斯",
-      "originalTitle": "仮面ライダーマイス",
-      "description": "毒舌管家·音澄宙与天真烂漫的大小姐·瑞生优菜在宅邸中过着二人生活。 过着优雅日子的两人，其实有一个秘密。 那就是消灭被称为“不可思议”的神秘怪物───。 音澄变身为假面骑士麦斯！ 如鼠一般轻巧地将“不可思议”讨伐殆尽。 与此同时，同样以消灭“不可思议”为目标的“十二支同盟”从长达100年的沉睡中苏醒过来。 而其首领，竟然是一只猫！？ 察觉到猎物正在被抢走的同盟。 鼠与猫的战斗，如今，就此拉开帷幕───！",
-      "releaseDate": "2026",
-      "logoPath": "/p7t3pVo9XSm6KRIpkzi5veF2SbE.png",
-      "backdropPath": "/iAlEIgE5Tx56kzuaYpLPV63hJwN.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rP5msGG1CTXsbqDhKt9pxF0V7qV.jpg",
-      "rating": 7.5,
-      "voteCount": 1482,
-      "mediaType": "tv",
-      "genreTitle": "动作冒险",
-      "genreItems": [
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 11.8946,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1673259",
-          "name": "杉原辉昭"
-        }
-      ],
-      "actors": [
-        {
-          "id": "4718844",
-          "name": "秋谷郁甫"
-        },
-        {
-          "id": "3855359",
-          "name": "安宅波飒"
-        },
-        {
-          "id": "6350711",
-          "name": "堀川 梨心"
-        },
-        {
-          "id": "2236806",
-          "name": "东启介"
-        }
-      ]
-    },
-    {
-      "id": "37925782",
-      "type": "douban",
-      "tmdbId": 332713,
-      "rank": 14,
-      "title": "非常律师南田南",
-      "originalTitle": "南田南弁護士は天才肌",
-      "description": "患有自闭症的新晋律师南田南凭借非凡的记忆力和独特的见解在法庭内外应对各种挑战。",
-      "releaseDate": "2026",
-      "logoPath": "/6NKMquExFgqxtA5DQVzrHhK6GMB.png",
-      "backdropPath": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wLBuxgv5eiWNpaDx0iVl6RoRFUv.jpg",
-      "rating": 6.2,
-      "voteCount": 755,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 9.6229,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "559416",
-          "name": "芦田爱菜"
-        },
-        {
-          "id": "2389740",
-          "name": "高桥文哉"
-        },
-        {
-          "id": "2236358",
-          "name": "细田佳央太"
-        },
-        {
-          "id": "2247093",
-          "name": "久保史绪里"
-        }
-      ]
-    },
-    {
-      "id": "38522945",
-      "type": "douban",
-      "tmdbId": 326140,
-      "rank": 15,
-      "title": "虚无的十字架",
-      "originalTitle": "虚ろな十字架",
-      "description": "改编自东野圭吾知名小说《空洞的十字架》。经营宠物葬仪社的中原，因11年前的一场悲剧与妻子离婚，始终无法走出伤痛。某天，他得知前妻小夜子遭人杀害。为了查明她的死因，中原开始追查真相，也不得不重新面对自己逃避多年的过去。",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/51JewT7qqeHT3lPbVsktapT3aZR.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/a1vQoDwtzHGhxv69vURaRjTtif5.jpg",
-      "rating": 6.5,
-      "voteCount": 1083,
-      "mediaType": "tv",
-      "genreTitle": "",
-      "genreItems": [],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 2.6138,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "106549",
-          "name": "濑濑敬久"
-        }
-      ],
-      "actors": [
-        {
-          "id": "110057",
-          "name": "香取慎吾"
-        },
-        {
-          "id": "1509675",
-          "name": "赤楚卫二"
-        },
-        {
-          "id": "150952",
-          "name": "莲佛美沙子"
-        },
-        {
-          "id": "554315",
-          "name": "宇崎龙童"
-        }
-      ]
-    },
-    {
       "id": "38625783",
       "type": "douban",
       "tmdbId": 332635,
-      "rank": 16,
+      "rank": 17,
       "title": "工地恋歌",
       "originalTitle": "赤灯えれじい",
       "description": "在大坂这个人情味浓厚的城市，住在老家、浑浑噩噩度日的废柴男智史（黑崎煌代饰）只有高中毕业，他没有工作，也没有梦想和希望。弟弟都有女朋友了，他却还是个处男，甚至惨到被当地的混混要钱，过着窝囊的日子。他决意振作，开始打工当起交通指挥员。他的工作地点都是大叔，指挥交通时还要被不讲理的司机谩骂，但他却遇见了呛辣的金发太妹小智（鸣海唯饰）。他慑于她的气势，她则受够了他的废柴性格。没想到，这对南辕北辙的组合竟开始交往、同居、就职，在吵闹中互相扶持，共度人生。然而某一天，小智的前男友突然现身…",
@@ -829,7 +881,7 @@
       "backdropPath": "/hcbJIOv31UPuHlJjcVN5RwP9ZXZ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3KzSjN9MJfgGOrjwsN8AumN1VDn.jpg",
       "rating": 7.2,
-      "voteCount": 215,
+      "voteCount": 218,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -846,7 +898,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 4.5321,
+      "popularity": 4.3874,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -872,19 +924,19 @@
       ]
     },
     {
-      "id": "37472961",
+      "id": "38630282",
       "type": "douban",
-      "tmdbId": 298008,
-      "rank": 17,
-      "title": "假面美颜",
-      "originalTitle": "ダウンタイム",
-      "description": "变美是值得追求的梦想，还是邪恶的陷阱？\n\n沼田文（松冈茉优 饰）是一位才华洋溢的重建外科医师，热衷于以医术拯救生命。因缘际会下，她被迫离开大学附设医院，来到知名整形医师远山凛（仲里依纱 饰）经营的诊所。凛将美视为一种救赎，而文对整形手术抱持批判态度，但还是接下这份工作，希望揭开这个产业的黑暗面。两位医师对美与医的看法大相径庭，一路上因各有坚持而冲突不断。",
+      "tmdbId": 333359,
+      "rank": 18,
+      "title": "人生交换",
+      "originalTitle": "ライフトレード",
+      "description": "故事讲述因屡次与客人发生纠纷而被解雇、流落街头的陪酒女杏子，与身处富裕家庭却长期饱受丈夫精神控制及叛逆期女儿冷眼的全职主妇玲，在一个雷雨夜遭遇雷击后互换灵魂。两人在暗中维系对方身份的同时，意外使各自跌入谷底的生活迎来转机，进而展开一段交织着秘密、困境与彼此扶持的奇幻人生互换之旅。",
       "releaseDate": "2026",
-      "logoPath": "/y3WDt5bAhhgBIA7brsDbgcrhmNE.png",
-      "backdropPath": "/mIjERiWlnDzQWHTcZdtucLmTCeO.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/r87DTrK1FC5tEjK32JmJzOYw48T.jpg",
-      "rating": 6.2,
-      "voteCount": 3734,
+      "logoPath": "",
+      "backdropPath": "/6oGPrA82ioCLQq9Jtg6SSGdYfNw.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wQxziim1O4577TaKOF6zUN5ccI.jpg",
+      "rating": 6.8,
+      "voteCount": 781,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -897,36 +949,71 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 9.6484,
+      "popularity": 4.1174,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2087225",
+          "name": "武居正能"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1409121",
+          "name": "马场富美加"
+        },
+        {
+          "id": "592147",
+          "name": "真木阳子"
+        }
+      ]
+    },
+    {
+      "id": "38612064",
+      "type": "douban",
+      "tmdbId": 333064,
+      "rank": 19,
+      "title": "捉迷藏：0秒前的女友",
+      "originalTitle": "ハイド＆シーク 0秒前の彼女",
+      "description": "自由记者津仓勇一（福士苍汰 饰）亲眼目睹了最爱的女友在爆炸事件中死亡，然而事后，他却被国家认定为策划这起爆炸案的恐怖分子，成为全国追捕的对象。为了洗清自己的嫌疑，津仓一边躲避国家机器的追捕，一边追查恋人死亡背后隐藏的真相。就在逃亡到韩国后，他突然接到一通来自女友的电话——明明已经死去的人，为什么还会打来电话？随着调查深入，津仓逐渐发现，恋人似乎拥有一个自己从未见过的“另一重身份”。在层层谎言、背叛与阴谋交织的世界里，他究竟还能相信谁？而这场震动国家的爆炸事件背后，又隐藏着怎样的真相？最爱的恋人究竟是谁？津仓将踏上一场没有退路的极限追逃之旅。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "/rOQP3t66eZlKXz3sXIKo52E1jD7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/m5mAJJqzf4VyDeuyDWv6Absfs71.jpg",
+      "rating": 4.7,
+      "voteCount": 192,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 4.0562,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [],
-      "actors": [
-        {
-          "id": "1130611",
-          "name": "松冈茉优"
-        },
-        {
-          "id": "122468",
-          "name": "仲里依纱"
-        },
-        {
-          "id": "1565630",
-          "name": "间宫祥太朗"
-        },
-        {
-          "id": "2695029",
-          "name": "田中美奈实"
-        }
-      ]
+      "actors": []
     },
     {
       "id": "38531671",
       "type": "douban",
       "tmdbId": 335154,
-      "rank": 18,
+      "rank": 20,
       "title": "公司职员",
       "originalTitle": "会社員",
       "description": "　　某日，一封意想不到的威胁信袭击了即将晋升董事的部长。\n\n　　本应在男性主导的组织中完美胜出的她的人生，开始无声崩塌……\n\n　　这是一部叩问“工作”意义的扣人心弦的娱乐作品！",
@@ -935,7 +1022,7 @@
       "backdropPath": "/X2IlrsNo0tYvdNjvJJ0yA2JQ1t.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sNa1StI0tc8iidRZJW9voVEtb1N.jpg",
       "rating": 6.9,
-      "voteCount": 273,
+      "voteCount": 279,
       "mediaType": "tv",
       "genreTitle": "",
       "genreItems": [],
@@ -943,7 +1030,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 2.5256,
+      "popularity": 2.6788,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -965,92 +1052,6 @@
         {
           "id": "2926920",
           "name": "小久保寿人"
-        }
-      ]
-    },
-    {
-      "id": "38612064",
-      "type": "douban",
-      "tmdbId": 333064,
-      "rank": 19,
-      "title": "捉迷藏：0秒前的女友",
-      "originalTitle": "ハイド＆シーク 0秒前の彼女",
-      "description": "自由记者津仓勇一（福士苍汰 饰）亲眼目睹了最爱的女友在爆炸事件中死亡，然而事后，他却被国家认定为策划这起爆炸案的恐怖分子，成为全国追捕的对象。为了洗清自己的嫌疑，津仓一边躲避国家机器的追捕，一边追查恋人死亡背后隐藏的真相。就在逃亡到韩国后，他突然接到一通来自女友的电话——明明已经死去的人，为什么还会打来电话？随着调查深入，津仓逐渐发现，恋人似乎拥有一个自己从未见过的“另一重身份”。在层层谎言、背叛与阴谋交织的世界里，他究竟还能相信谁？而这场震动国家的爆炸事件背后，又隐藏着怎样的真相？最爱的恋人究竟是谁？津仓将踏上一场没有退路的极限追逃之旅。",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/rOQP3t66eZlKXz3sXIKo52E1jD7.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/m5mAJJqzf4VyDeuyDWv6Absfs71.jpg",
-      "rating": 4.8,
-      "voteCount": 188,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 4.1352,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": []
-    },
-    {
-      "id": "38630282",
-      "type": "douban",
-      "tmdbId": 333359,
-      "rank": 20,
-      "title": "人生交换",
-      "originalTitle": "ライフトレード",
-      "description": "故事讲述因屡次与客人发生纠纷而被解雇、流落街头的陪酒女杏子，与身处富裕家庭却长期饱受丈夫精神控制及叛逆期女儿冷眼的全职主妇玲，在一个雷雨夜遭遇雷击后互换灵魂。两人在暗中维系对方身份的同时，意外使各自跌入谷底的生活迎来转机，进而展开一段交织着秘密、困境与彼此扶持的奇幻人生互换之旅。",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/6oGPrA82ioCLQq9Jtg6SSGdYfNw.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wQxziim1O4577TaKOF6zUN5ccI.jpg",
-      "rating": 6.8,
-      "voteCount": 777,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 3.7939,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2087225",
-          "name": "武居正能"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1409121",
-          "name": "马场富美加"
-        },
-        {
-          "id": "592147",
-          "name": "真木阳子"
         }
       ]
     }

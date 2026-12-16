@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:12:04.091Z",
+  "generatedAt": "2026-12-16T12:07:27.539Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-15"
+    "start": "2026-12-16",
+    "end": "2026-12-16"
   },
   "region": {
     "id": "chinese",
@@ -22,15 +22,15 @@
       "key": "douban_tv_documentary",
       "site": "豆瓣",
       "name": "最近热门纪录片",
-      "count": 16
+      "count": 15
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-15T12:12:04.091Z",
+    "sourceUpdatedAt": "2026-12-16T12:07:27.539Z",
     "requested": 20,
-    "matched": 16,
-    "unmatched": 4,
-    "fallbackQueries": 28,
+    "matched": 15,
+    "unmatched": 5,
+    "fallbackQueries": 29,
     "sourcesFailed": []
   },
   "items": [
@@ -47,7 +47,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2160,
+      "voteCount": 2202,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -62,7 +62,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 4.763,
+      "popularity": 4.3453,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -86,7 +86,7 @@
       "backdropPath": "/i50h4Gz6e9BMGak5l6gg5qfIjcv.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2Vn1hN6Wa41ShoxgdJngnm4Cktn.jpg",
       "rating": 9.6,
-      "voteCount": 18929,
+      "voteCount": 18959,
       "mediaType": "tv",
       "genreTitle": "真人秀",
       "genreItems": [
@@ -103,7 +103,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 18.4358,
+      "popularity": 16.5831,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -139,13 +139,13 @@
       "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
       "rating": 9.5,
-      "voteCount": 4357,
+      "voteCount": 4373,
       "mediaType": "tv",
       "genreTitle": "",
       "genreItems": [],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.341,
+      "popularity": 0.2315,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -164,7 +164,7 @@
       "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
       "rating": 7.7,
-      "voteCount": 1528,
+      "voteCount": 1539,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -175,7 +175,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 1.7887,
+      "popularity": 1.4847,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -217,7 +217,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 5.8892,
+      "popularity": 5.9568,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -237,7 +237,7 @@
       "id": "39051892",
       "type": "douban",
       "tmdbId": 342631,
-      "rank": 8,
+      "rank": 9,
       "title": "请记得我",
       "originalTitle": "请记得我",
       "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
@@ -257,7 +257,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.5236,
+      "popularity": 0.4317,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -274,47 +274,10 @@
       ]
     },
     {
-      "id": "38481868",
-      "type": "douban",
-      "tmdbId": 226796,
-      "rank": 10,
-      "title": "闪闪的儿科医生 第四季",
-      "originalTitle": "闪闪的儿科医生",
-      "description": "节目选取最具代表性的科室及医护人员，聚焦普通人与医院最常发生交集的场景，以儿科医生的工作生活为缩影，围绕不同儿科科室，讲述新生儿、学习困难、单亲带娃、心理问题等育儿热点，将故事辐射社会生活的各个层面，带领观众感悟人生百态，以点带面树立极致鲜活的儿科医生形象，构建温馨、和谐、互助共赢的医患关系。",
-      "releaseDate": "2026",
-      "logoPath": "/divDOAuQS3xgZizspOAAe7vknO5.png",
-      "backdropPath": "/bqTRZZV3O25ulwQYx2wGL0nTZg1.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/4dzvhnSbfTiwXrxHmBp6qTCrNSF.jpg",
-      "rating": 8.1,
-      "voteCount": 2813,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 1.8661,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "6432954",
-          "name": "廖莎"
-        }
-      ],
-      "actors": []
-    },
-    {
       "id": "38992310",
       "type": "douban",
       "tmdbId": 340215,
-      "rank": 12,
+      "rank": 10,
       "title": "广济沧海",
       "originalTitle": "广济沧海",
       "description": "以广东千年外贸史为线索，上溯汉唐，下至当代，立足广东作为海上丝绸之路发源地和千年外贸窗口的独特地位，以“外贸”为切口，讲述中国开放包容、兼济天下的文明特质。开放的价值不仅在于获利，更在于文明自身的丰富与成长。",
@@ -334,58 +297,17 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.011,
+      "popularity": 0.0481,
       "searchable": false,
       "searchSites": [],
       "directors": [],
       "actors": []
     },
     {
-      "id": "37459364",
-      "type": "douban",
-      "tmdbId": 239261,
-      "rank": 13,
-      "title": "一路前行 第三季",
-      "originalTitle": "一路前行",
-      "description": "《一路前行》是上海广播电视台联合哔哩哔哩出品的大型公益环保纪实节目。胡歌、刘涛、陈龙三位著名演员作为项目发起人，实地参与到了诸多公益环保的实践中，完成了一次绿色低碳的全媒体行动。该节目以沉浸观察记录的形式，聚焦环境保护工作和低碳生活方式，展现了一系列推动绿色发展、共同建设美丽中国的故事，是一次重审人与自然关系的问心之旅。",
-      "releaseDate": "2026",
-      "logoPath": "/xHIj96jMHO3BfuGpZW8cZplAsI2.png",
-      "backdropPath": "/3DTrOikdNfE283qktn3ngyUnwHi.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/pQ8vfGwO8an8Adgg84oMrWMcEau.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 2.8258,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1106514",
-          "name": "胡歌"
-        },
-        {
-          "id": "2311832",
-          "name": "陈龙"
-        }
-      ]
-    },
-    {
       "id": "37090476",
       "type": "douban",
       "tmdbId": 257765,
-      "rank": 14,
+      "rank": 12,
       "title": "前浪 第二季",
       "originalTitle": "前浪",
       "description": "　　《前浪》是上海广播电视台真实传媒与腾讯视频联合打造的系列人文纪录片，总导演范士广（《人间世》团队核心），把镜头对准中国老年群体——用真实的老年人生故事，回应“老龄化”这个时代命题。\n\n1963 年是中国人口学意义上第一次“婴儿潮”（当年出生近三千万人），如今这批人正陆续退休，中国加速进入老龄化社会：60 岁以上人口超 3.2 亿，65 岁以上占 15.87%；创作理念：“无预设故事、无预设人物、无预设结果”——不做宏大答案，沉入具体的人与细节；第一季的终极母题是“我们如何看待老年”，第二季的精神内核是“前浪，也无风雨也无晴”（取自苏轼《定风波》），即历经岁月沉淀后的通透豁达——生命前行的脚步永不停歇。\n\n　　内容覆盖的老年议题：黄昏恋与相亲（不老爱神/爱神普拉斯）、阿尔茨海默症照护（爱人/一次远行）、意定监护（监护人/我在天堂等你）、老年自我实现（明天会更好/母亲写作计划/永不停歇）、独居（根福的心事）、失能照护（洗澡）、家庭债务与代际和解（李源救母记）等。\n\n　　第一季获第 33 届中国电视金鹰奖最佳电视纪录片提名、第 29 届中国电视文艺星光奖提名；其中《明天会更好》获第 29 届亚洲电视大奖最佳摄影奖；第二季开播三集即拿下腾讯视频飙升榜、纪录片热播榜、热搜榜第一。",
@@ -405,70 +327,17 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.4453,
+      "popularity": 0.4231,
       "searchable": false,
       "searchSites": [],
       "directors": [],
       "actors": []
     },
     {
-      "id": "37163615",
-      "type": "douban",
-      "tmdbId": 279884,
-      "rank": 15,
-      "title": "纳达尔",
-      "originalTitle": "Rafa",
-      "description": "本片深入探讨了拉斐尔·纳达尔辉煌的网球职业生涯。除了介绍他的比赛表现外，还揭示了他的私人生活、鲜为人知的幕后故事，以及他在 2023 年克服伤病后，在 2024 年重新重返赛场的历程。",
-      "releaseDate": "2026",
-      "logoPath": "/ps6rBaXStvJAR1KOQEgzgFxwvvD.png",
-      "backdropPath": "/gHPr19knxIUckVn2r11Jjb4WvjM.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/utyZY9NKMC0Ci9Rh0ohW9giFKee.jpg",
-      "rating": 9.2,
-      "voteCount": 2913,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States",
-        "Spain",
-        "France"
-      ],
-      "popularity": 3.395,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1565476",
-          "name": "拉菲尔·纳达尔"
-        },
-        {
-          "id": "1074567",
-          "name": "Carlos Moyá"
-        },
-        {
-          "id": "4944782",
-          "name": "Toni Nadal"
-        },
-        {
-          "id": "5502260",
-          "name": "Rafael Maymó"
-        }
-      ]
-    },
-    {
       "id": "39034211",
       "type": "douban",
       "tmdbId": 342406,
-      "rank": 16,
+      "rank": 13,
       "title": "孙中山",
       "originalTitle": "孙中山",
       "description": "该片以孙中山先生热爱祖国、献身祖国的崇高风范和天下为公、心系民众的博大情怀为主题，以其革命生涯为主线，深入阐释孙中山先生的爱国思想、革命意志和进取精神，阐述其在当下对于巩固和发展海内外中华儿女大团结，巩固和发展最广泛的爱国统一战线，推动两岸关系和平发展、推进祖国统一大业的重大现实意义和深远历史意义。",
@@ -488,7 +357,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.3225,
+      "popularity": 0.2771,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -497,98 +366,10 @@
       "actors": []
     },
     {
-      "id": "38553480",
-      "type": "douban",
-      "tmdbId": 329274,
-      "rank": 17,
-      "title": "若泽·穆里尼奥：特立之道",
-      "originalTitle": "MOURINHO",
-      "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
-      "releaseDate": "2026",
-      "logoPath": "/jJO6NfWZsSEe6jZlcPDaj87Hrvg.png",
-      "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
-      "rating": 8.3,
-      "voteCount": 1909,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 4.1169,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2880535",
-          "name": "Joe Perlman"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1150526",
-          "name": "若泽·穆里尼奥"
-        }
-      ]
-    },
-    {
-      "id": "38639602",
-      "type": "douban",
-      "tmdbId": 333533,
-      "rank": 18,
-      "title": "马修·派瑞：老友最后的传记",
-      "originalTitle": "The One About Matthew Perry",
-      "description": "这部纪录片剧集通过圈内亲友的讲述，记录了这位备受喜爱的《老友记》演员在好莱坞取得的成功、其直言不讳的倡议，以及令人痛心的离世。",
-      "releaseDate": "2026",
-      "logoPath": "/wNjfHLNJH9BS8mQeboxKCHIg3Wk.png",
-      "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
-      "rating": 7.8,
-      "voteCount": 573,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 4.4217,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "14408",
-          "name": "马修·派瑞"
-        }
-      ],
-      "actors": [
-        {
-          "id": "14408",
-          "name": "马修·派瑞"
-        }
-      ]
-    },
-    {
       "id": "38586438",
       "type": "douban",
       "tmdbId": 331946,
-      "rank": 19,
+      "rank": 14,
       "title": "美丽的执念",
       "originalTitle": "A Beautiful Obsession",
       "description": "这是一部深入记录曼城足球俱乐部横跨两个定义时代赛季的纪实影片。凭借前所未有的独家镜头，影片全程记录了他们遭遇数十年来最大的低谷，并一路绝地反击、重铸辉煌的历程。",
@@ -597,7 +378,7 @@
       "backdropPath": "/kqaqrGjVthqrK2kcjQEIeDYAAdH.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sMGr6FeYhA799ZU50r4wjt5HVdV.jpg",
       "rating": 8.3,
-      "voteCount": 1164,
+      "voteCount": 1166,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -608,7 +389,7 @@
       ],
       "language": "en",
       "originCountries": [],
-      "popularity": 1.815,
+      "popularity": 1.8223,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -639,19 +420,19 @@
       ]
     },
     {
-      "id": "38481199",
+      "id": "38553480",
       "type": "douban",
-      "tmdbId": 323111,
-      "rank": 20,
-      "title": "迈克尔·杰克逊：裁决",
-      "originalTitle": "Michael Jackson: The Verdict",
-      "description": "通过法庭内部关键人员的讲述，这部内容详实的纪录片对迈克尔·杰克逊的庭审及其复杂的名望。",
+      "tmdbId": 329274,
+      "rank": 15,
+      "title": "若泽·穆里尼奥：特立之道",
+      "originalTitle": "MOURINHO",
+      "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
       "releaseDate": "2026",
-      "logoPath": "/zlTAcLCQYVYvFbodDW89PgoWMms.png",
-      "backdropPath": "/jaT8cc5VhOXO1JCbuNt8cgeu3ah.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/285fsbAaJKhRwFU7SfX2YFrbPS0.jpg",
-      "rating": 6,
-      "voteCount": 656,
+      "logoPath": "/jJO6NfWZsSEe6jZlcPDaj87Hrvg.png",
+      "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
+      "rating": 8.3,
+      "voteCount": 1910,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -664,31 +445,221 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 3.1591,
-      "searchable": false,
-      "searchSites": [],
+      "popularity": 3.935,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
-          "id": "161966",
-          "name": "David Herman"
+          "id": "2880535",
+          "name": "Joe Perlman"
         }
       ],
       "actors": [
         {
-          "id": "82702",
-          "name": "迈克尔·杰克逊"
+          "id": "1150526",
+          "name": "若泽·穆里尼奥"
+        }
+      ]
+    },
+    {
+      "id": "35953078",
+      "type": "douban",
+      "tmdbId": 205002,
+      "rank": 16,
+      "title": "地球·劫后重生",
+      "originalTitle": "Surviving Earth",
+      "description": "这部纪录片横跨五亿年时空，完整梳理了地球生命史上八次颠覆性的大灭绝事件，从四亿五千万年前的巨型海蝎，到四十五万年前的猛犸象与剑齿虎，呈现了一幅生命在劫难中不断重生的宏大画卷。",
+      "releaseDate": "2026",
+      "logoPath": "/wpWcEsj9rwjqV1YDqO4SBzFf0ZE.png",
+      "backdropPath": "/3ZXBYjKCc7OyG1d4BY0Qubzrf62.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wU6rk0j1Z7fSd1fT2p4gVXX1fLy.jpg",
+      "rating": 7.9,
+      "voteCount": 750,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 3.9897,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "2965860",
+          "name": "David Fowler"
         },
         {
-          "id": "1039339",
-          "name": "Martin Bashir"
+          "id": "34954",
+          "name": "Nitin Sawhney"
         },
         {
-          "id": "2583775",
-          "name": "Ron Zonen"
+          "id": "6399181",
+          "name": "Sheryl Trinh"
+        }
+      ]
+    },
+    {
+      "id": "37459364",
+      "type": "douban",
+      "tmdbId": 239261,
+      "rank": 17,
+      "title": "一路前行 第三季",
+      "originalTitle": "一路前行",
+      "description": "《一路前行》是上海广播电视台联合哔哩哔哩出品的大型公益环保纪实节目。胡歌、刘涛、陈龙三位著名演员作为项目发起人，实地参与到了诸多公益环保的实践中，完成了一次绿色低碳的全媒体行动。该节目以沉浸观察记录的形式，聚焦环境保护工作和低碳生活方式，展现了一系列推动绿色发展、共同建设美丽中国的故事，是一次重审人与自然关系的问心之旅。",
+      "releaseDate": "2026",
+      "logoPath": "/xHIj96jMHO3BfuGpZW8cZplAsI2.png",
+      "backdropPath": "/3DTrOikdNfE283qktn3ngyUnwHi.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/pQ8vfGwO8an8Adgg84oMrWMcEau.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 2.9841,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1106514",
+          "name": "胡歌"
         },
         {
-          "id": "2584351",
-          "name": "Brian Oxman"
+          "id": "2311832",
+          "name": "陈龙"
+        }
+      ]
+    },
+    {
+      "id": "37163614",
+      "type": "douban",
+      "tmdbId": 335536,
+      "rank": 18,
+      "title": "泰森",
+      "originalTitle": "TYSON",
+      "description": "这部扣人心弦的四集纪录片剧集聚焦迈克·泰森这位体育史上最令人敬畏和迷人的人物之一，探寻了他的劲爆人生。",
+      "releaseDate": "2026",
+      "logoPath": "/j89YHfel2suyjYhCpymVWFoBPWC.png",
+      "backdropPath": "/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/bHyUKbN8My4burTpJkls5IPNKYK.jpg",
+      "rating": 8.4,
+      "voteCount": 287,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 5.3363,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "80757",
+          "name": "迈克·泰森"
+        },
+        {
+          "id": "153842",
+          "name": "Bobby Stewart"
+        },
+        {
+          "id": "6597061",
+          "name": "Tom Patti"
+        },
+        {
+          "id": "2563713",
+          "name": "Cus D'Amato"
+        }
+      ]
+    },
+    {
+      "id": "38613967",
+      "type": "douban",
+      "tmdbId": 331616,
+      "rank": 19,
+      "title": "牧师妻之死",
+      "originalTitle": "Death of the Pastor's Wife",
+      "description": "米卡·米勒身上发生了什么？这部纪录片回顾了她前途一片光明的人生、与牧师的有毒婚姻及其死亡的可疑之处。",
+      "releaseDate": "2026",
+      "logoPath": "/epczGJA42T8Yg7P5f0nQZjMdOET.png",
+      "backdropPath": "/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/5S8gaSgbFnNe3u8DuplqLCvmIux.jpg",
+      "rating": 7.2,
+      "voteCount": 610,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 2.1881,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1001797",
+          "name": "Julia Willoughby Nason"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6409171",
+          "name": "Mica Miller"
+        },
+        {
+          "id": "6409172",
+          "name": "John-Paul Miller"
+        },
+        {
+          "id": "6478838",
+          "name": "Charlotte Korn"
+        },
+        {
+          "id": "6478839",
+          "name": "Bruna Pabon"
         }
       ]
     }
