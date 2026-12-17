@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:07:35.250Z",
+  "generatedAt": "2026-12-17T06:55:24.740Z",
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-16"
+    "start": "2026-12-17",
+    "end": "2026-12-17"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-16T12:07:35.250Z",
+    "sourceUpdatedAt": "2026-12-17T06:55:24.740Z",
     "requested": 20,
     "matched": 10,
     "unmatched": 0,
@@ -47,7 +47,7 @@
       "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
       "rating": 8.4,
-      "voteCount": 49463,
+      "voteCount": 50023,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -60,7 +60,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 73.2123,
+      "popularity": 69.3832,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -101,7 +101,7 @@
       "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
       "rating": 8.4,
-      "voteCount": 4222,
+      "voteCount": 4295,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -115,7 +115,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 17.052,
+      "popularity": 16.4802,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -158,7 +158,7 @@
       "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 25021,
+      "voteCount": 25427,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -177,7 +177,7 @@
         "Sweden",
         "United States"
       ],
-      "popularity": 21.6519,
+      "popularity": 21.4942,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -219,8 +219,8 @@
       "logoPath": "/29vKBAhtyxxwFw1yWSGb1hU3DaZ.png",
       "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
-      "rating": 8.6,
-      "voteCount": 1789,
+      "rating": 8.5,
+      "voteCount": 1849,
       "mediaType": "movie",
       "genreTitle": "奇幻",
       "genreItems": [
@@ -280,7 +280,7 @@
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "rating": 7.6,
-      "voteCount": 113002,
+      "voteCount": 114399,
       "mediaType": "movie",
       "genreTitle": "恐怖",
       "genreItems": [
@@ -344,7 +344,7 @@
       "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
       "rating": 7.6,
-      "voteCount": 10695,
+      "voteCount": 10874,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -365,7 +365,7 @@
         "Italy",
         "United Kingdom"
       ],
-      "popularity": 17.0325,
+      "popularity": 15.3849,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -408,7 +408,7 @@
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "rating": 7.4,
-      "voteCount": 11371,
+      "voteCount": 11545,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -430,7 +430,7 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 29.938,
+      "popularity": 29.293,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -473,7 +473,7 @@
       "backdropPath": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
       "rating": 7.3,
-      "voteCount": 6837,
+      "voteCount": 6946,
       "mediaType": "movie",
       "genreTitle": "战争",
       "genreItems": [
@@ -533,7 +533,7 @@
       "backdropPath": "/wxe2eKqyRaGgXXqSDMAdFX8Pael.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/l6b9WvDoHgoTYeELOdXP33IUlMU.jpg",
       "rating": 7.1,
-      "voteCount": 4001,
+      "voteCount": 4044,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -554,7 +554,7 @@
         "Taiwan",
         "Italy"
       ],
-      "popularity": 3.4924,
+      "popularity": 3.825,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -595,7 +595,7 @@
       "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
       "rating": 6.8,
-      "voteCount": 7268,
+      "voteCount": 7452,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -612,7 +612,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 11.6882,
+      "popularity": 11.853,
       "searchable": true,
       "searchSites": [
         "guangsu"

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:07:44.703Z",
+  "generatedAt": "2026-12-17T06:55:34.112Z",
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-16"
+    "start": "2026-12-17",
+    "end": "2026-12-17"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-16T12:07:44.703Z",
+    "sourceUpdatedAt": "2026-12-17T06:55:34.112Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -44,8 +44,8 @@
       "logoPath": "/9qMQpOYwsmpF25T0u5Mp6DpciMP.png",
       "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/57HDehyGb3HDLah0infmvT8padS.jpg",
-      "rating": 6.093,
-      "voteCount": 81,
+      "rating": 6.104,
+      "voteCount": 82,
       "mediaType": "tv",
       "genreTitle": "War & Politics",
       "genreItems": [
@@ -114,8 +114,8 @@
       "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
       "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
-      "rating": 5.778,
-      "voteCount": 45,
+      "rating": 5.87,
+      "voteCount": 46,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -128,7 +128,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 25.9929,
+      "popularity": 24.8443,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-13",
@@ -175,8 +175,8 @@
       "logoPath": "/3utdzfGY2B6peA7ytyR3juxhrn8.png",
       "backdropPath": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
-      "rating": 7.2,
-      "voteCount": 20,
+      "rating": 7.196,
+      "voteCount": 23,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -193,7 +193,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 38.2796,
+      "popularity": 35.2655,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-13",
@@ -319,7 +319,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 21.219,
+      "popularity": 20.1822,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-13",
@@ -384,7 +384,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 3.1415,
+      "popularity": 2.6403,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-13",
@@ -474,8 +474,8 @@
       "logoPath": "/oX9TIZJ764CvMhgEpuQX4wvdYfP.png",
       "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-      "rating": 8.027,
-      "voteCount": 238,
+      "rating": 8.023,
+      "voteCount": 243,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -492,7 +492,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 66.0185,
+      "popularity": 63.6901,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-13",
@@ -553,7 +553,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 303.5466,
+      "popularity": 298.1765,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-13",
@@ -584,7 +584,7 @@
       "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
       "rating": 8.484,
-      "voteCount": 4534,
+      "voteCount": 4537,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -605,7 +605,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 168.0955,
+      "popularity": 168.9339,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-13",
@@ -652,8 +652,8 @@
       "logoPath": "/uKs8DB0e9ifW6SoU8zCkLtUmxZX.png",
       "backdropPath": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pAl63daEmh67C66aXSQMMGWt93E.jpg",
-      "rating": 5.909,
-      "voteCount": 11,
+      "rating": 6.167,
+      "voteCount": 12,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -670,7 +670,7 @@
       "originCountries": [
         "Brazil"
       ],
-      "popularity": 65.9672,
+      "popularity": 65.7234,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -731,7 +731,7 @@
       "originCountries": [
         "Colombia"
       ],
-      "popularity": 13.2695,
+      "popularity": 12.477,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -792,7 +792,7 @@
       "originCountries": [
         "Poland"
       ],
-      "popularity": 22.0063,
+      "popularity": 17.1398,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -853,7 +853,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 14.0442,
+      "popularity": 13.3317,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -909,7 +909,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 6.0392,
+      "popularity": 5.7288,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -970,7 +970,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 69.3038,
+      "popularity": 69.0042,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -983,7 +983,7 @@
       "directors": [
         {
           "id": "1803427",
-          "name": "이윤정"
+          "name": "李允贞"
         }
       ],
       "actors": [
@@ -1006,32 +1006,27 @@
       ]
     },
     {
-      "id": "294025",
+      "id": "216711",
       "type": "tmdb",
-      "tmdbId": 294025,
+      "tmdbId": 216711,
       "rank": 7,
       "title": "HONEY TRAP",
       "originalTitle": "Honey Trap",
-      "description": "从甜蜜诱惑到意外邂逅，恶作剧的目标人物在不知不觉中落入悄然出现在日常生活中的“陷阱”。\n\n　　参与者可能邂逅一位令自己觉得高攀不起的人，意外预感到爱情的到来，听见夜晚城市的甜蜜低语，或期待开启新生活；但也可能因一夜情陷入困境，或遭到心爱之人的背叛。多个甜蜜陷阱同时设下，牵动着目标人物的情绪，让他们濒临崩溃。\n\n　　当这些恶作剧的目标人物从天堂坠入地狱，从狂喜陷入绝望，他们真实而此前不为人知的一面也逐渐显露。而原本各自展开的故事最终交织在一起，事情的发展出现谁也没料到的转折。",
-      "releaseDate": "2025",
-      "logoPath": "/hBqBzogPOJPw3B9rA4vOFwmQxkk.png",
-      "backdropPath": "/cWapmPfCuokqTqYgP6ZcxAjjSK4.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ryyJvnMc3YQb27s1kIgHBqigCqR.jpg",
+      "description": "",
+      "releaseDate": "2022",
+      "logoPath": "",
+      "backdropPath": "/4HeJz1OUOeCkI2a4y0k326J9dVq.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/yCSmEc70DOowQSfFq7IfnUBR50R.jpg",
       "rating": 0,
       "voteCount": 0,
       "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ms",
+      "genreTitle": "",
+      "genreItems": [],
+      "language": "hi",
       "originCountries": [
-        "Malaysia"
+        "India"
       ],
-      "popularity": 3.0559,
+      "popularity": 2.9539,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -1041,28 +1036,23 @@
       },
       "searchable": false,
       "searchSites": [],
-      "directors": [
-        {
-          "id": "2591228",
-          "name": "Imran Sheik"
-        }
-      ],
+      "directors": [],
       "actors": [
         {
-          "id": "2938228",
-          "name": "Nina Kho"
+          "id": "3839354",
+          "name": "Hiral Radahiya"
         },
         {
-          "id": "4036668",
-          "name": "Syarul Ezani"
+          "id": "3839356",
+          "name": "Ankush Kalyan"
         },
         {
-          "id": "2460349",
-          "name": "Irfan Zaini"
+          "id": "3839358",
+          "name": "Imran Amir Shaikh"
         },
         {
-          "id": "1738263",
-          "name": "Ungku Ismail Aziz"
+          "id": "2992060",
+          "name": "Neha Gupta"
         }
       ]
     },
@@ -1093,7 +1083,7 @@
         "Mexico",
         "United States"
       ],
-      "popularity": 16.5918,
+      "popularity": 15.5298,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",
@@ -1135,8 +1125,8 @@
       "logoPath": "/x4xnoYQz0rxggCudBhGYIioEDRx.png",
       "backdropPath": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
-      "rating": 8.406,
-      "voteCount": 53,
+      "rating": 8.313,
+      "voteCount": 56,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -1203,8 +1193,8 @@
       "logoPath": "/3kkjD0F5E9etkH3JufiQEF4xgGx.png",
       "backdropPath": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/btI2oK42WghsXktCMP1ULt7l7bG.jpg",
-      "rating": 7.423,
-      "voteCount": 13,
+      "rating": 7.536,
+      "voteCount": 14,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1221,7 +1211,7 @@
       "originCountries": [
         "Netherlands"
       ],
-      "popularity": 7.5138,
+      "popularity": 7.1357,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-13",

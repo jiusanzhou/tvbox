@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:07:18.995Z",
+  "generatedAt": "2026-12-17T06:55:09.563Z",
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-16"
+    "start": "2026-12-17",
+    "end": "2026-12-17"
   },
   "region": {
     "id": "chinese",
@@ -26,11 +26,11 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-16T12:07:18.995Z",
+    "sourceUpdatedAt": "2026-12-17T06:55:09.563Z",
     "requested": 20,
     "matched": 20,
     "unmatched": 0,
-    "fallbackQueries": 25,
+    "fallbackQueries": 28,
     "sourcesFailed": []
   },
   "items": [
@@ -47,7 +47,7 @@
       "backdropPath": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
       "rating": 7.4,
-      "voteCount": 7810,
+      "voteCount": 7903,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -110,7 +110,7 @@
       "backdropPath": "/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/kL0jycZo9QAIhempGbsb88uw1E1.jpg",
       "rating": 5.6,
-      "voteCount": 18186,
+      "voteCount": 18211,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -137,7 +137,7 @@
         "Poland",
         "United States"
       ],
-      "popularity": 38.0717,
+      "popularity": 38.9369,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -166,10 +166,138 @@
       ]
     },
     {
+      "id": "37660601",
+      "type": "douban",
+      "tmdbId": 70923,
+      "rank": 3,
+      "title": "镇魂街 第五季",
+      "originalTitle": "镇魂街",
+      "description": "普通的应届大学毕业生夏铃在求职之际，收到了一条奇怪的面试通知，因此误入罗刹街并遭到了危险，幸而被镇魂将曹焱兵搭救。然而接触中，曹焱兵却发现夏铃并非看起来那样普通，因为她的身体里也存在着灵力，并且寄宿着一位神秘的守护灵。与此同时，夏铃开始遭到不明身份刺客的追杀，曹焱兵亦被卷入其中，二人的命运从此开始了交集，而在这一切的背后，似乎还隐藏着某些更加危险的秘密……",
+      "releaseDate": "2026",
+      "logoPath": "/ydgnJ2gRvKpyi1JQovgYyT2gq9l.png",
+      "backdropPath": "/pvZPoC4HYVvUkjuDvlJkbBf7bYW.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 17.1991,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "4944906",
+          "name": "许大"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2121612",
+          "name": "黎筱濛"
+        },
+        {
+          "id": "1837238",
+          "name": "宝木中阳"
+        },
+        {
+          "id": "2591662",
+          "name": "郭盛"
+        },
+        {
+          "id": "2121692",
+          "name": "小连杀"
+        }
+      ]
+    },
+    {
+      "id": "35170007",
+      "type": "douban",
+      "tmdbId": 297921,
+      "rank": 4,
+      "title": "雪中悍刀行",
+      "originalTitle": "雪中悍刀行",
+      "description": "年六千里苦旅，天下第一纨绔徐凤年重返北凉。面对父亲徐骁，他明白这把北凉刀终归要握在自己手中。这一次，仆从老黄以命为帖，恭请世子入江湖。徐凤年不再藏锋，而是悍然出刀，直面庙堂与江湖的双重杀局，铺开自己的谋篇布局。",
+      "releaseDate": "2026",
+      "logoPath": "/3RJwSyc9Mqmf2UlS44KGMyMFrdn.png",
+      "backdropPath": "/ff6E2p65UmIhtFMTErJELf8ThOx.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 1.8312,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3719169",
+          "name": "石头熊"
+        }
+      ],
+      "actors": [
+        {
+          "id": "3351908",
+          "name": "烽火戏诸侯"
+        },
+        {
+          "id": "4946765",
+          "name": "余昌宇"
+        },
+        {
+          "id": "3621845",
+          "name": "贺文潇"
+        },
+        {
+          "id": "2866415",
+          "name": "白雪岑"
+        }
+      ]
+    },
+    {
       "id": "36912925",
       "type": "douban",
       "tmdbId": 261305,
-      "rank": 3,
+      "rank": 5,
       "title": "火旺",
       "originalTitle": "火旺",
       "description": "改编自另类修仙小说《道诡异仙》。诡异的天道，异常的仙佛，是真？是假？ 陷入迷惘的李火旺无法分辨。",
@@ -203,7 +331,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 8.02,
+      "popularity": 8.4503,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -220,7 +348,7 @@
       "id": "38540867",
       "type": "douban",
       "tmdbId": 283428,
-      "rank": 4,
+      "rank": 6,
       "title": "冰之城墙 第2季",
       "originalTitle": "氷の城壁",
       "description": "冰川小雪不擅长与人接触，与他人之间竖起了一堵城墙。尽管在高中里不与人扯上关系独自度过，却和不知为何不停逼近的雨宫凑相遇了……孤高的女子小雪，学校里的人气之人美姬，毫无距离感男子凑，有着悠哉温柔氛围的阳太。有些问题的四人的，令人着急的青春混线故事！",
@@ -229,7 +357,7 @@
       "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
       "rating": 8.3,
-      "voteCount": 1176,
+      "voteCount": 1192,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -270,129 +398,6 @@
       ]
     },
     {
-      "id": "37193332",
-      "type": "douban",
-      "tmdbId": 283938,
-      "rank": 5,
-      "title": "学生会也有洞！",
-      "originalTitle": "生徒会にも穴はある！",
-      "description": "高一生水之江梅有着极其高超的文学造诣，文科成绩无人能及，但与之相反的是数理化等理科却差强人意，有留级甚至影响保送的风险，为此班主任平冢推荐他加入学生会，以提高其在学生之间的评价。但水之江成为学生会书记后，才发现内里都是些怪人，包括遗留内裤在学生会室的会长古都吹寿子、会敲诈男生的“雌小鬼”伪娘宣传委员尾鸟绽、看似温柔却无比腹黑的会计照井有栖、以及因受伤而住院一个月才复学的不幸少女陆奥小麻吕。水之江在这些充满个性的同学围绕之下，为了顺利毕业，正式展开学生会生涯。",
-      "releaseDate": "2026",
-      "logoPath": "/snstmsNtOLla33P5z67jU1PFuIy.png",
-      "backdropPath": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/4EgNPER5TRh2wrfM59gQF2BJGze.jpg",
-      "rating": 8.2,
-      "voteCount": 1691,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 15.7021,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "2812912",
-          "name": "坂田将吾"
-        },
-        {
-          "id": "1124536",
-          "name": "白石晴香"
-        },
-        {
-          "id": "1647636",
-          "name": "富田美忧"
-        },
-        {
-          "id": "2363264",
-          "name": "河野日和"
-        }
-      ]
-    },
-    {
-      "id": "37660601",
-      "type": "douban",
-      "tmdbId": 70923,
-      "rank": 6,
-      "title": "镇魂街 第五季",
-      "originalTitle": "镇魂街",
-      "description": "普通的应届大学毕业生夏铃在求职之际，收到了一条奇怪的面试通知，因此误入罗刹街并遭到了危险，幸而被镇魂将曹焱兵搭救。然而接触中，曹焱兵却发现夏铃并非看起来那样普通，因为她的身体里也存在着灵力，并且寄宿着一位神秘的守护灵。与此同时，夏铃开始遭到不明身份刺客的追杀，曹焱兵亦被卷入其中，二人的命运从此开始了交集，而在这一切的背后，似乎还隐藏着某些更加危险的秘密……",
-      "releaseDate": "2026",
-      "logoPath": "/ydgnJ2gRvKpyi1JQovgYyT2gq9l.png",
-      "backdropPath": "/pvZPoC4HYVvUkjuDvlJkbBf7bYW.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        },
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 16.6736,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "4944906",
-          "name": "许大"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2121612",
-          "name": "黎筱濛"
-        },
-        {
-          "id": "1837238",
-          "name": "宝木中阳"
-        },
-        {
-          "id": "2591662",
-          "name": "郭盛"
-        },
-        {
-          "id": "2121692",
-          "name": "小连杀"
-        }
-      ]
-    },
-    {
       "id": "37426245",
       "type": "douban",
       "tmdbId": 220542,
@@ -405,7 +410,7 @@
       "backdropPath": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
       "rating": 8.3,
-      "voteCount": 1408,
+      "voteCount": 1415,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -426,7 +431,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 104.0137,
+      "popularity": 113.3225,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -448,122 +453,10 @@
       ]
     },
     {
-      "id": "37923549",
-      "type": "douban",
-      "tmdbId": 311842,
-      "rank": 8,
-      "title": "FX战士久留美",
-      "originalTitle": "FX戦士くるみちゃん",
-      "description": "“这个是，一名美少女开始接触FX的故事……”大学生福贺久留美终于迎来了梦寐以求的FX（外汇保证金交易）出道，她的目标是夺回过世母亲因为FX赔掉的2000万日圆。“区区2000万，看我轻松把它赚回来！”发下豪语的她，一头栽进了这个随时从天堂跌入地狱的世界。未实现亏损、强制平仓、不能平复的心情……即便如此，她还是想要买进、想要卖出、想要赚钱！萌智子、芽吹、安子——加上这群性格超独特的FX战士们，市场行情变得愈发白热化！ 随着图表起伏一喜一忧、可爱又有点危险（！？）的金钱游戏就此踏入，无法回头！久留美等人究竟能不能在这疯狂的世界中存活下来呢！？",
-      "releaseDate": "2026",
-      "logoPath": "/qhMHaFn7AKw1SiL9JOU5UvkMewg.png",
-      "backdropPath": "/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
-      "rating": 8,
-      "voteCount": 1999,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 7.8271,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1661870",
-          "name": "铃木爱奈"
-        },
-        {
-          "id": "1254672",
-          "name": "濑户麻沙美"
-        },
-        {
-          "id": "2241366",
-          "name": "伊藤彩沙"
-        },
-        {
-          "id": "2138490",
-          "name": "冈咲美保"
-        }
-      ]
-    },
-    {
-      "id": "37352866",
-      "type": "douban",
-      "tmdbId": 73223,
-      "rank": 9,
-      "title": "黑色五叶草 第二季",
-      "originalTitle": "ブラッククローバー",
-      "description": "两个孤儿一起长大，情同手足，却为争夺这个世界最高的魔法等级“魔法帝”的称号成为了对手。",
-      "releaseDate": "2026",
-      "logoPath": "/83MaaryuVFam9kWFsbDktF8xw8M.png",
-      "backdropPath": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
-      "rating": 9,
-      "voteCount": 1160,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 41.1013,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1919881",
-          "name": "梶原岳人"
-        },
-        {
-          "id": "1210634",
-          "name": "岛崎信长"
-        },
-        {
-          "id": "1919889",
-          "name": "优木加奈"
-        },
-        {
-          "id": "9721",
-          "name": "诹访部顺一"
-        }
-      ]
-    },
-    {
       "id": "37937084",
       "type": "douban",
       "tmdbId": 313068,
-      "rank": 10,
+      "rank": 8,
       "title": "你好、我是受心上人所托来做恋爱药的魔女。",
       "originalTitle": "どうも、好きな人に惚れ薬を依頼された魔女です。",
       "description": "“希望你能帮我制作迷情药”隐居在湖畔的魔女萝赛，从她暗恋的骑士哈利玖口中听到了这句话。他心里挂念着别人，而非自己——面对这一现实，萝赛失恋了。即便如此，她依然无法拒绝他的委托。心想哪怕只在迷情药完成前的这段时间里能和他待在一起也好，萝赛将这份苦涩的爱恋深藏心底，度过着每一天。哪怕明知这是一场无望的单恋，这份心意也无法抹去。这是一位笨拙的家里蹲魔女×一位爱照顾人又一本正经的骑士。以迷情药为契机交织而成的，令人揪心的恋爱物语。",
@@ -572,7 +465,7 @@
       "backdropPath": "/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg",
       "rating": 7.4,
-      "voteCount": 490,
+      "voteCount": 496,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -593,7 +486,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 13.6149,
+      "popularity": 12.3937,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -619,10 +512,177 @@
       ]
     },
     {
+      "id": "37193332",
+      "type": "douban",
+      "tmdbId": 283938,
+      "rank": 9,
+      "title": "学生会也有洞！",
+      "originalTitle": "生徒会にも穴はある！",
+      "description": "高一生水之江梅有着极其高超的文学造诣，文科成绩无人能及，但与之相反的是数理化等理科却差强人意，有留级甚至影响保送的风险，为此班主任平冢推荐他加入学生会，以提高其在学生之间的评价。但水之江成为学生会书记后，才发现内里都是些怪人，包括遗留内裤在学生会室的会长古都吹寿子、会敲诈男生的“雌小鬼”伪娘宣传委员尾鸟绽、看似温柔却无比腹黑的会计照井有栖、以及因受伤而住院一个月才复学的不幸少女陆奥小麻吕。水之江在这些充满个性的同学围绕之下，为了顺利毕业，正式展开学生会生涯。",
+      "releaseDate": "2026",
+      "logoPath": "/snstmsNtOLla33P5z67jU1PFuIy.png",
+      "backdropPath": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/4EgNPER5TRh2wrfM59gQF2BJGze.jpg",
+      "rating": 8.2,
+      "voteCount": 1695,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 14.335,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "2812912",
+          "name": "坂田将吾"
+        },
+        {
+          "id": "1124536",
+          "name": "白石晴香"
+        },
+        {
+          "id": "1647636",
+          "name": "富田美忧"
+        },
+        {
+          "id": "2363264",
+          "name": "河野日和"
+        }
+      ]
+    },
+    {
+      "id": "37352866",
+      "type": "douban",
+      "tmdbId": 73223,
+      "rank": 10,
+      "title": "黑色五叶草 第二季",
+      "originalTitle": "ブラッククローバー",
+      "description": "两个孤儿一起长大，情同手足，却为争夺这个世界最高的魔法等级“魔法帝”的称号成为了对手。",
+      "releaseDate": "2026",
+      "logoPath": "/83MaaryuVFam9kWFsbDktF8xw8M.png",
+      "backdropPath": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
+      "rating": 9,
+      "voteCount": 1176,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 44.0343,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1919881",
+          "name": "梶原岳人"
+        },
+        {
+          "id": "1210634",
+          "name": "岛崎信长"
+        },
+        {
+          "id": "1919889",
+          "name": "优木加奈"
+        },
+        {
+          "id": "9721",
+          "name": "诹访部顺一"
+        }
+      ]
+    },
+    {
+      "id": "37923549",
+      "type": "douban",
+      "tmdbId": 311842,
+      "rank": 11,
+      "title": "FX战士久留美",
+      "originalTitle": "FX戦士くるみちゃん",
+      "description": "“这个是，一名美少女开始接触FX的故事……”大学生福贺久留美终于迎来了梦寐以求的FX（外汇保证金交易）出道，她的目标是夺回过世母亲因为FX赔掉的2000万日圆。“区区2000万，看我轻松把它赚回来！”发下豪语的她，一头栽进了这个随时从天堂跌入地狱的世界。未实现亏损、强制平仓、不能平复的心情……即便如此，她还是想要买进、想要卖出、想要赚钱！萌智子、芽吹、安子——加上这群性格超独特的FX战士们，市场行情变得愈发白热化！ 随着图表起伏一喜一忧、可爱又有点危险（！？）的金钱游戏就此踏入，无法回头！久留美等人究竟能不能在这疯狂的世界中存活下来呢！？",
+      "releaseDate": "2026",
+      "logoPath": "/qhMHaFn7AKw1SiL9JOU5UvkMewg.png",
+      "backdropPath": "/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
+      "rating": 8,
+      "voteCount": 2007,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 7.8738,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1661870",
+          "name": "铃木爱奈"
+        },
+        {
+          "id": "1254672",
+          "name": "濑户麻沙美"
+        },
+        {
+          "id": "2241366",
+          "name": "伊藤彩沙"
+        },
+        {
+          "id": "2138490",
+          "name": "冈咲美保"
+        }
+      ]
+    },
+    {
       "id": "37570011",
       "type": "douban",
       "tmdbId": 255752,
-      "rank": 11,
+      "rank": 12,
       "title": "闹鬼酒店 第二季",
       "originalTitle": "Haunted Hotel",
       "description": "从亡兄手中继承酒店后，这位单亲妈妈搬了进去，同住的还有哥哥那只好脾气的鬼魂，以及一群难伺候、永远不肯退房的客人。",
@@ -631,7 +691,7 @@
       "backdropPath": "/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4WGZlo7aKdCEjksjFQoZlUvZWHd.jpg",
       "rating": 8.6,
-      "voteCount": 2173,
+      "voteCount": 2182,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -656,7 +716,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 13.8594,
+      "popularity": 13.7722,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -688,7 +748,7 @@
       "id": "36575676",
       "type": "douban",
       "tmdbId": 338725,
-      "rank": 12,
+      "rank": 13,
       "title": "地下城与小猫",
       "originalTitle": "Donjons & Chatons",
       "description": "在危机四伏的奇幻世界之中，矗立着猫咪王国——它是一座坚固堡垒，也是这片大地唯一的安全绿洲。这个王国很难进去，但被赶出去却轻而易举：只要惹恼敏感易怒的沃尔特国王，你就会被永久放逐。一场意外变故，四只毫无防备的小猫：咻咻（Chouchou）、菲塞（Ficelle）、慕斯（Mousse）、罗凯特（Roquette），就遭遇了这件事。他们回家唯一的希望：找到一件足够珍贵的宝物，换取国王沃尔特的宽恕。为此，他们要直面无数险境、闯过重重冒险，拿出勇气、毅力与巧思，而最重要的是——学会彼此好好相处！",
@@ -717,7 +777,7 @@
         "Belgium",
         "Bulgaria"
       ],
-      "popularity": 1.0901,
+      "popularity": 0.9752,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -741,10 +801,47 @@
       ]
     },
     {
+      "id": "37317360",
+      "type": "douban",
+      "tmdbId": 126437,
+      "rank": 14,
+      "title": "青之芦苇 第二季",
+      "originalTitle": "アオアシ",
+      "description": "“我来带你走向世界。”\n\n生活在爱媛县的中学生青井苇人是弱小足球部的王牌。\n\n在中学最后一场比赛中输了的那一天，青井在海边奔跑发泄他的不满。此时，青井遇到了一名来观看比赛的男人。\n\n那个男人——福田达也，来自J联赛屈指可数的俱乐部「Esperion FC」，是培育高中时期的「青年队」的主教练。\n\n福田在拥有某种特殊才能的青井身上发现了无限的可能性，开始讲述自己的野心。\n\n“我的野心。是我建立的俱乐部，掌握世界。不是走向世界的垫脚石。我认为我的俱乐部才是世界。这就是肩负着所有野心的培养“青年军”。\n\n接受福田的邀请，青井决定去东京参加选拔考试。",
+      "releaseDate": "2026",
+      "logoPath": "/xa0Gj14tfhf6EcmN4PZkWMpkEBy.png",
+      "backdropPath": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
+      "rating": 9.1,
+      "voteCount": 517,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 40.5367,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "3288856",
+          "name": "大铃功起"
+        }
+      ]
+    },
+    {
       "id": "37471475",
       "type": "douban",
       "tmdbId": 87007,
-      "rank": 13,
+      "rank": 15,
       "title": "武动乾坤 第七季",
       "originalTitle": "武动乾坤",
       "description": "修炼一途，乃窃阴阳，夺造化，转涅槃，握生死，掌轮回。武之极，破苍穹，动乾坤！一个浩瀚的仙侠世界，光怪陆离，神秘无尽。热血似火山沸腾，激情若瀚海汹涌，欲望如深渊无止境。",
@@ -778,7 +875,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 13.3995,
+      "popularity": 13.0119,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -804,47 +901,10 @@
       ]
     },
     {
-      "id": "37317360",
-      "type": "douban",
-      "tmdbId": 126437,
-      "rank": 14,
-      "title": "青之芦苇 第二季",
-      "originalTitle": "アオアシ",
-      "description": "“我来带你走向世界。”\n\n生活在爱媛县的中学生青井苇人是弱小足球部的王牌。\n\n在中学最后一场比赛中输了的那一天，青井在海边奔跑发泄他的不满。此时，青井遇到了一名来观看比赛的男人。\n\n那个男人——福田达也，来自J联赛屈指可数的俱乐部「Esperion FC」，是培育高中时期的「青年队」的主教练。\n\n福田在拥有某种特殊才能的青井身上发现了无限的可能性，开始讲述自己的野心。\n\n“我的野心。是我建立的俱乐部，掌握世界。不是走向世界的垫脚石。我认为我的俱乐部才是世界。这就是肩负着所有野心的培养“青年军”。\n\n接受福田的邀请，青井决定去东京参加选拔考试。",
-      "releaseDate": "2026",
-      "logoPath": "/xa0Gj14tfhf6EcmN4PZkWMpkEBy.png",
-      "backdropPath": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
-      "rating": 9.1,
-      "voteCount": 513,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 42.3875,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "3288856",
-          "name": "大铃功起"
-        }
-      ]
-    },
-    {
       "id": "38239691",
       "type": "douban",
       "tmdbId": 313346,
-      "rank": 15,
+      "rank": 16,
       "title": "被流放的开挂魔术师讴歌随心所欲第二人生",
       "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
       "description": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、被作为杀人机器培养长大的暗杀者——全都是些背负着无法轻易抹去创伤的人。即便如此，雷恩也毫不否定她们的过去和伤痛，坦率而开朗地接纳了她们。故事的舞台，是一个连乌兹冲锋枪、弹珠机甚至黑道都存在的另类奇幻世界。然而在这个世界里，越是依赖便利的科学技术，魔力就会越低，冒险者也会变得越弱。拥有智慧的凶恶怪物横行霸道，在地下社会，法外狂徒们赤裸裸地展现出欲望与野心，各种阴谋与策略交织。在这个理想与正义被轻易践踏的世界中，冒险者们仅以自己的魔力和信念为武器奋战到底。这是一个失去归宿的人们，自己去抓住生存方式的故事。雷恩和同伴们破天荒且随心所欲的第二人生，现在开始了！！",
@@ -853,7 +913,7 @@
       "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
       "rating": 7.1,
-      "voteCount": 488,
+      "voteCount": 490,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -878,7 +938,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 12.8944,
+      "popularity": 13.0285,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -907,7 +967,7 @@
       "id": "36942777",
       "type": "douban",
       "tmdbId": 105009,
-      "rank": 16,
+      "rank": 17,
       "title": "东京复仇者 三天战争篇",
       "originalTitle": "東京リベンジャーズ",
       "description": "东京卍复仇者动画全集改编自同名漫画，2021年4月播出。 主角‧武道做什么事情都不顺，又住在破旧老公寓里，从电视上得知国中时期的前女友‧日向无端卷入帮派火拼而身亡。某天他在月台等车，居然跌落铁轨，正他以为自己死定了，回神之后却发现自己回到12年前的国中时期。后来又遇上了日向的弟弟‧直人，告诉他12年后发生的事实，要求他要保护姐姐，双方握手之后他又再次回到现代。",
@@ -916,7 +976,7 @@
       "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nXsAZCWvsuN2GoGKE2GM625nKx.jpg",
       "rating": 8.1,
-      "voteCount": 322,
+      "voteCount": 326,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -941,7 +1001,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 49.0532,
+      "popularity": 50.0119,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -967,10 +1027,67 @@
       ]
     },
     {
+      "id": "38396475",
+      "type": "douban",
+      "tmdbId": 259140,
+      "rank": 18,
+      "title": "乱马1/2 第三季",
+      "originalTitle": "らんま1/2",
+      "description": "电视动画片《乱马1/2》改编自漫画家高桥留美子创作的同名漫画作品，由MAPPA负责制作，于2024年10月播出。该片以一遇冷水就会变为女生的高中生早乙女乱马和他的未婚妻天道茜为主角，描绘了他们与家人、朋友等人的混乱搞笑的日常生活。",
+      "releaseDate": "2026",
+      "logoPath": "/8ht4dyjjq27EoCK1VtLDj3V0Ddk.png",
+      "backdropPath": "/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/hOmadnDmq8aNdygqsxFkEVclxgF.jpg",
+      "rating": 8.8,
+      "voteCount": 393,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 46.8105,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "68472",
+          "name": "山口胜平"
+        },
+        {
+          "id": "40325",
+          "name": "林原惠美"
+        },
+        {
+          "id": "55662",
+          "name": "日高范子"
+        }
+      ]
+    },
+    {
       "id": "37667036",
       "type": "douban",
       "tmdbId": 312850,
-      "rank": 17,
+      "rank": 19,
       "title": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
       "originalTitle": "凶乱令嬢ニア‧リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
       "description": "拥有最强前世的转生千金，第二人生也要大闹天下！！“既然人难免一死，我宁可死在战斗中。”过去曾有个达成弑神伟业的大英雄。强大过头的她在临死之际，仍梦想着能遇见杀得了自己的强大对手——想不到在死亡的另一端等待着她的，竟是转生成为娇弱贵族千金的崭新人生！？她在未来的世界成为有着美丽容貌，身体却过于孱弱的千金小姐倪亚·利斯顿，获得第二人生后，仍追求与强者的邂逅，愉悦地投身于接连不断的战场之中!“啊哈哈！还愣着干什么呢！再不快点摆好架式，可就只能任我蹂躏了！”由美如天使的乱世千金主演的最强无双传说，在此揭开序幕！！",
@@ -979,7 +1096,7 @@
       "backdropPath": "/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/b3G09ehxxquTWvBfc3qnlOjlB6m.jpg",
       "rating": 7,
-      "voteCount": 201,
+      "voteCount": 202,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -996,7 +1113,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 11.5859,
+      "popularity": 10.8533,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1022,139 +1139,19 @@
       ]
     },
     {
-      "id": "38396475",
+      "id": "36645838",
       "type": "douban",
-      "tmdbId": 259140,
-      "rank": 18,
-      "title": "乱马1/2 第三季",
-      "originalTitle": "らんま1/2",
-      "description": "电视动画片《乱马1/2》改编自漫画家高桥留美子创作的同名漫画作品，由MAPPA负责制作，于2024年10月播出。该片以一遇冷水就会变为女生的高中生早乙女乱马和他的未婚妻天道茜为主角，描绘了他们与家人、朋友等人的混乱搞笑的日常生活。",
-      "releaseDate": "2026",
-      "logoPath": "/8ht4dyjjq27EoCK1VtLDj3V0Ddk.png",
-      "backdropPath": "/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/hOmadnDmq8aNdygqsxFkEVclxgF.jpg",
-      "rating": 8.8,
-      "voteCount": 391,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 46.6856,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "68472",
-          "name": "山口胜平"
-        },
-        {
-          "id": "40325",
-          "name": "林原惠美"
-        },
-        {
-          "id": "55662",
-          "name": "日高范子"
-        }
-      ]
-    },
-    {
-      "id": "37247391",
-      "type": "douban",
-      "tmdbId": 284580,
-      "rank": 19,
-      "title": "某暗部的少女共栖",
-      "originalTitle": "とある暗部の少女共棲",
-      "description": "位于东京西部的巨大的“学园都市”，这座总人口达230万的城市中，学生比例约占八成。为了开发学生的超能力，这里实施着特殊的课程体系能力，从“无能力(Level0)”到“超能力(Level5)”，共分为六个等级进行评定。这是一所拥有远超世间常识的科学技术，让每个人都能获得科学能力、安全生活的梦幻般教育机构——在这份和平的表象之下，存在着名为“暗部”的组织，他们专门接手那些永远无法见光的“脏活”。“道具(Item)”是由四名少女组成的精锐部队：能够自由操控氮气，构筑铁壁防御的绢旗最爱；善用爆炸物与陷阱，将战场玩弄于股掌之间的芙兰达·塞维伦；能够读取并追踪能力者所释放的微弱力量的泷壶理后；在学园都市中仅有的七位“超能力者(Level5)”之一的麦野沉利。出现在她们面前的第五位少女，这份相遇将“道具”引向了新的黑暗深渊……这是一个描绘暴力、不义与背德交织，一群相当特立独行的超能力少女们的日常、羁绊，以及那深邃无边的“黑暗”的故事。",
-      "releaseDate": "2026",
-      "logoPath": "/rI8PgU7WIjGu6OpaDVJQeSrnlMX.png",
-      "backdropPath": "/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
-      "rating": 7.7,
-      "voteCount": 378,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 6.4362,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1220947",
-          "name": "小清水亚美"
-        },
-        {
-          "id": "1258548",
-          "name": "洲崎绫"
-        },
-        {
-          "id": "1296667",
-          "name": "内田真礼"
-        },
-        {
-          "id": "1296666",
-          "name": "赤崎千夏"
-        }
-      ]
-    },
-    {
-      "id": "38221205",
-      "type": "douban",
-      "tmdbId": 312359,
+      "tmdbId": 230246,
       "rank": 20,
-      "title": "七龙珠超：比鲁斯",
-      "originalTitle": "ドラゴンボール超 ビルス",
-      "description": "魔人布欧之战结束数年后，地球重归和平。沉睡已久的破坏神比鲁斯苏醒，听闻打败弗利萨的赛亚人孙悟空后，突然现身地球。面对拥有毁灭星球之力的比鲁斯，悟空和伙伴们迎来关乎地球存亡的宇宙级战斗。",
+      "title": "第一序列 第二季",
+      "originalTitle": "第一序列",
+      "description": "因经历过核冬天，在这里人类不再是世界的主宰，物种变异、生存资源稀缺，面对无法预测的未来和环境，危机迭出。人类为了保护自己建造了一座座壁垒，但也有很多人没有进入壁垒生活，在荒野打猎为生。主人公任小粟和弟弟颜六元就是其中之一。并无血缘关系但却相依为命的兄弟二人凭借着他们顽强的意志力不断成长，并在偶然的机会下觉醒了超能力。任小粟为生计和保护家人，离开自己生活的集镇前往境山，一路遭遇狼群、人面虫、变异生物的袭击，觉醒超能力，任小粟能否在危机中逃生...",
       "releaseDate": "2026",
-      "logoPath": "/5564l6NyDzoJm3CGvnaihuNvHdL.png",
-      "backdropPath": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
-      "rating": 8.4,
-      "voteCount": 706,
+      "logoPath": "/pHwgMMONwzfQu1KeFH5DIWH4Nic.png",
+      "backdropPath": "/bimNEAYulIAJUeY8tswd7LBU0Sd.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
+      "rating": 0,
+      "voteCount": 0,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -1167,15 +1164,15 @@
           "title": "动作冒险"
         },
         {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
+          "id": "18",
+          "title": "剧情"
         }
       ],
-      "language": "ja",
+      "language": "zh",
       "originCountries": [
-        "Japan"
+        "China"
       ],
-      "popularity": 25.8198,
+      "popularity": 4.5861,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1183,20 +1180,20 @@
       "directors": [],
       "actors": [
         {
-          "id": "90496",
-          "name": "野泽雅子"
+          "id": "2463716",
+          "name": "李诗萌"
         },
         {
-          "id": "122501",
-          "name": "堀川亮"
+          "id": "2156487",
+          "name": "沈念如"
         },
         {
-          "id": "122192",
-          "name": "渡边菜生子"
+          "id": "1674213",
+          "name": "苏尚卿"
         },
         {
-          "id": "68916",
-          "name": "石冢运升"
+          "id": "4339155",
+          "name": "邓宥希"
         }
       ]
     }
