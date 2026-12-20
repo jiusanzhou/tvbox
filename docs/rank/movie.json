@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:56:26.963Z",
+  "generatedAt": "2026-12-20T05:55:34.190Z",
   "window": {
-    "start": "2026-12-19",
-    "end": "2026-12-19"
+    "start": "2026-12-20",
+    "end": "2026-12-20"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-19T05:56:26.963Z",
+    "sourceUpdatedAt": "2026-12-20T05:55:34.190Z",
     "requested": 40,
     "matched": 40,
     "unmatched": 0,
@@ -43,11 +43,11 @@
       "originalTitle": "En nombre de otro",
       "description": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
       "releaseDate": "2026",
-      "logoPath": "/bYCqiTIp4580mKkYCZgrdTiDYeD.png",
+      "logoPath": "/mnwKbSfoC8l1ARg0lQ6dAjfiQvX.png",
       "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
       "rating": 8.5,
-      "voteCount": 18235,
+      "voteCount": 22813,
       "mediaType": "movie",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -68,7 +68,7 @@
       "originCountries": [
         "Spain"
       ],
-      "popularity": 168.873,
+      "popularity": 175.2142,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -111,7 +111,7 @@
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "rating": 7.5,
-      "voteCount": 117695,
+      "voteCount": 120334,
       "mediaType": "movie",
       "genreTitle": "恐怖",
       "genreItems": [
@@ -132,7 +132,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 143.6291,
+      "popularity": 134.7982,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -163,197 +163,186 @@
       ]
     },
     {
-      "id": "36131687",
+      "id": "37425898",
       "type": "douban",
-      "tmdbId": 1210268,
+      "tmdbId": 1616908,
       "rank": 3,
-      "title": "冰释雪融",
-      "originalTitle": "El deshielo",
-      "description": "1992年智利。九岁的伊内丝住在祖父母经营偏远酒店，酒店位于安第斯山脉附近的滑雪胜地。她在那里结识了十五岁的德国滑雪少女汉娜，并与之建立了深厚情谊。然而，随着汉娜离奇失踪，一场调查随之展开，揭开了尘封已久的秘密。",
+      "title": "冷藏",
+      "originalTitle": "チルド",
+      "description": "东京一家便利店，副店长堺从学生时代起就在这里工作，每天过着重复日常，他在不允许出现丝毫差池、完全支配着店铺的店主手下，维持着店内的系统运转。然而，随着新人兼职员工小河的出现，这份平衡开始悄然崩塌。",
       "releaseDate": "2026",
-      "logoPath": "/s8Dk7da22dEyNbrdf1zOYvlNan3.png",
-      "backdropPath": "/9OGwh7Q3YaggcmJqUSSu6JXhswC.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lA2ixB5KfPL4whgOHq1RUJUyFwv.jpg",
-      "rating": 6.6,
-      "voteCount": 319,
+      "logoPath": "",
+      "backdropPath": "/lv9A4JuBWQWTAWc1Pdd3O1PMlWh.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9tKmCvDkuutJvUfbzYY5vl2n7DC.jpg",
+      "rating": 6.4,
+      "voteCount": 1159,
       "mediaType": "movie",
-      "genreTitle": "悬疑",
+      "genreTitle": "恐怖",
       "genreItems": [
         {
-          "id": "9648",
-          "title": "悬疑"
+          "id": "27",
+          "title": "恐怖"
         },
         {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
+          "id": "35",
+          "title": "喜剧"
         }
       ],
-      "language": "es",
+      "language": "ja",
       "originCountries": [
-        "Chile",
-        "Mexico",
-        "Spain",
-        "United States"
+        "Japan"
       ],
-      "popularity": 4.8237,
+      "popularity": 4.3676,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1040061",
-          "name": "玛鲁薇拉·马特利"
+          "id": "4438052",
+          "name": "岩崎裕介"
         }
       ],
       "actors": [
         {
-          "id": "5967396",
-          "name": "Maya O’Rourke"
+          "id": "1018944",
+          "name": "染谷将太"
         },
         {
-          "id": "4753219",
-          "name": "Maia Domagala"
+          "id": "1822694",
+          "name": "唐田英里佳"
         },
         {
-          "id": "1075020",
-          "name": "莎斯琪亚·罗森道尔"
+          "id": "5135115",
+          "name": "高比良直树"
         },
         {
-          "id": "489961",
-          "name": "Jakub Gierszał"
+          "id": "20333",
+          "name": "西村雅彦"
         }
       ]
     },
     {
-      "id": "36907232",
+      "id": "37077011",
       "type": "douban",
-      "tmdbId": 1391239,
+      "tmdbId": 1370191,
       "rank": 4,
-      "title": "首演",
-      "originalTitle": "The Debut",
-      "description": "一个性格内向害羞的女子意外被选中出演一部社区原创音乐剧，该剧的导演神秘莫测、固执己见，而她走向了极端，完全迷失在了这个角色里。",
+      "title": "温柔以待",
+      "originalTitle": "Tender Loving Care",
+      "description": "艾米是一名敬业的社会工作者，全心帮助有需要的人。但回到家中，她还要面对父亲日渐衰退的状况，以及家庭生活的变化。幸好，多年好友罗茜始终陪伴在旁，两人通过小酌闲聊、分享烦恼，在彼此的陪伴中寻找面对生活的力量。",
       "releaseDate": "2026",
-      "logoPath": "/yJcDLg6zUwUQxiNkDAZTk3YbuZ3.png",
-      "backdropPath": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/txpUjdjSYkNvolXnTssbXpmMzAM.jpg",
-      "rating": 7.6,
-      "voteCount": 365,
+      "logoPath": "/sHxo8eiRanBv34dlC0ihnuHxkM4.png",
+      "backdropPath": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/j2STc68yM2s2vFq51tTWPeotJz1.jpg",
+      "rating": 7.2,
+      "voteCount": 438,
       "mediaType": "movie",
-      "genreTitle": "音乐",
+      "genreTitle": "剧情",
       "genreItems": [
         {
-          "id": "10402",
-          "title": "音乐"
+          "id": "18",
+          "title": "剧情"
         },
         {
           "id": "35",
           "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States",
+        "Singapore"
+      ],
+      "popularity": 5.2429,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "65452",
+          "name": "迈克·李"
+        }
+      ],
+      "actors": [
+        {
+          "id": "72307",
+          "name": "Marion Bailey"
         },
         {
-          "id": "18",
-          "title": "剧情"
+          "id": "72308",
+          "name": "Paul Jesson"
+        },
+        {
+          "id": "65446",
+          "name": "Kate O'Flynn"
+        },
+        {
+          "id": "1798353",
+          "name": "Alice Bailey Johnson"
+        }
+      ]
+    },
+    {
+      "id": "38613270",
+      "type": "douban",
+      "tmdbId": 1389765,
+      "rank": 5,
+      "title": "蝙蝠侠：骑士陨落 第二部",
+      "originalTitle": "Batman: Knightfall Part 2: Knightquest",
+      "description": "布鲁斯·韦恩遭贝恩重创，腰部以下瘫痪，无法继续担任蝙蝠侠。为了守护哥谭市，他任命圣杜马教团成员让-保罗·瓦利接替自己。然而，继承蝙蝠侠之名的瓦利逐渐展现出更加暴力的行事方式，他能否抵御内心的黑暗，并阻止贝恩？改编自DC漫画《骑士陨落》。",
+      "releaseDate": "2026",
+      "logoPath": "/9GuzwqWzXZksXRJTAooTIviyU9t.png",
+      "backdropPath": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/pQPhxQ5rwz4v4d4KR76t7InZPXP.jpg",
+      "rating": 7.2,
+      "voteCount": 409,
+      "mediaType": "movie",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "12",
+          "title": "冒险"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 18.7598,
+      "popularity": 78.5326,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "44735",
-          "name": "杰西·艾森伯格"
+          "id": "2927725",
+          "name": "Jeff Wamester"
         }
       ],
       "actors": [
         {
-          "id": "1231",
-          "name": "朱丽安·摩尔"
+          "id": "56675",
+          "name": "安森·蒙特"
         },
         {
-          "id": "13242",
-          "name": "保罗·吉亚玛提"
+          "id": "829372",
+          "name": "迈克尔·曼多"
         },
         {
-          "id": "1735828",
-          "name": "Halle Bailey"
+          "id": "59254",
+          "name": "巴勃罗·施赖伯"
         },
         {
-          "id": "1948602",
-          "name": "科尔顿·瑞安"
-        }
-      ]
-    },
-    {
-      "id": "37246500",
-      "type": "douban",
-      "tmdbId": 1528830,
-      "rank": 5,
-      "title": "地理补习课",
-      "originalTitle": "Extra Geography",
-      "description": "英国一所女子寄宿学校里，性格跳脱的弗里克和内敛的克莉尔是绑定最深的死党，两人一起闯祸一起八卦，连想法和行动都总能同频。在少女心事泛滥的年纪，她们一起吐槽刻薄的地理老师，偷偷憧憬成人世界的模样，也在彼此的依赖与试探里，慢慢面对成长里的尴尬、悸动和身不由己，在闺蜜的陪伴里走完懵懂又珍贵的青春期。",
-      "releaseDate": "2026",
-      "logoPath": "/j3NBaYrhlJ8jatOltHyIRF7ujj0.png",
-      "backdropPath": "/ptLT3O7XmXOLplR8T0e9ykGcw8l.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/yhHRpLhtaFXGYMsE5LuaRvZYs77.jpg",
-      "rating": 6.6,
-      "voteCount": 339,
-      "mediaType": "movie",
-      "genreTitle": "喜剧",
-      "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10749",
-          "title": "爱情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom"
-      ],
-      "popularity": 5.1173,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1744624",
-          "name": "Molly Manners"
-        }
-      ],
-      "actors": [
-        {
-          "id": "5871794",
-          "name": "Marni Duggan"
-        },
-        {
-          "id": "5871776",
-          "name": "加拉克西·克利尔"
-        },
-        {
-          "id": "587823",
-          "name": "Alice Englert"
-        },
-        {
-          "id": "5938234",
-          "name": "Aoife Riddell"
+          "id": "2547",
+          "name": "布鲁斯·博克斯莱特纳"
         }
       ]
     },
@@ -370,7 +359,7 @@
       "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 26484,
+      "voteCount": 27354,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -420,70 +409,10 @@
       ]
     },
     {
-      "id": "37824195",
-      "type": "douban",
-      "tmdbId": 1591961,
-      "rank": 7,
-      "title": "疯了！我女友是女性主义者",
-      "originalTitle": "僕の狂ったフェミ彼女",
-      "description": "一名男子所爱的前任成为一个无所畏惧的女权主义者，在爱与权益方面与其产生正面交锋。改编自韩国畅销小说。",
-      "releaseDate": "2026",
-      "logoPath": "/9gyg6WRf0uGglypFYXKqGadfFM.png",
-      "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
-      "rating": 6.8,
-      "voteCount": 7854,
-      "mediaType": "movie",
-      "genreTitle": "爱情",
-      "genreItems": [
-        {
-          "id": "10749",
-          "title": "爱情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 11.1541,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1195583",
-          "name": "小林启一"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1115068",
-          "name": "永野芽郁"
-        },
-        {
-          "id": "3811388",
-          "name": "木户大圣"
-        },
-        {
-          "id": "1186981",
-          "name": "户冢纯贵"
-        },
-        {
-          "id": "132153",
-          "name": "野波麻帆"
-        }
-      ]
-    },
-    {
       "id": "36847425",
       "type": "douban",
       "tmdbId": 1483525,
-      "rank": 8,
+      "rank": 7,
       "title": "可能的爱",
       "originalTitle": "가능한 사랑",
       "description": "一对失业夫妻遇上一对纪录片导演夫妇，并直面他们内心深处的渴望。",
@@ -492,7 +421,7 @@
       "backdropPath": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7hEGIiIRdtFYA11fKPY1Kz8CpyI.jpg",
       "rating": 8.6,
-      "voteCount": 121791,
+      "voteCount": 123262,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -506,7 +435,7 @@
         "South Korea",
         "United States"
       ],
-      "popularity": 15.4369,
+      "popularity": 15.5241,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -537,19 +466,19 @@
       ]
     },
     {
-      "id": "36618556",
+      "id": "37824195",
       "type": "douban",
-      "tmdbId": 1195803,
-      "rank": 9,
-      "title": "编个丈夫",
-      "originalTitle": "Wicker",
-      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+      "tmdbId": 1591961,
+      "rank": 8,
+      "title": "疯了！我女友是女性主义者",
+      "originalTitle": "僕の狂ったフェミ彼女",
+      "description": "一名男子所爱的前任成为一个无所畏惧的女权主义者，在爱与权益方面与其产生正面交锋。改编自韩国畅销小说。",
       "releaseDate": "2026",
-      "logoPath": "/l12rqADTtunvGiK6GK9UFIH3tmv.png",
-      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.4,
-      "voteCount": 11984,
+      "logoPath": "/9gyg6WRf0uGglypFYXKqGadfFM.png",
+      "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
+      "rating": 6.8,
+      "voteCount": 8114,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -558,110 +487,41 @@
           "title": "爱情"
         },
         {
-          "id": "14",
-          "title": "奇幻"
-        },
-        {
           "id": "35",
           "title": "喜剧"
         }
       ],
-      "language": "en",
+      "language": "ja",
       "originCountries": [
-        "United Kingdom",
-        "United States"
+        "Japan"
       ],
-      "popularity": 26.1691,
+      "popularity": 9.2107,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "566414",
-          "name": "Eleanor Wilson"
+          "id": "1195583",
+          "name": "小林启一"
         }
       ],
       "actors": [
         {
-          "id": "39187",
-          "name": "奥利维娅·科尔曼"
+          "id": "1115068",
+          "name": "永野芽郁"
         },
         {
-          "id": "28846",
-          "name": "亚历山大·斯卡斯加德"
+          "id": "3811388",
+          "name": "木户大圣"
         },
         {
-          "id": "22970",
-          "name": "彼特·丁拉基"
+          "id": "1186981",
+          "name": "户冢纯贵"
         },
         {
-          "id": "1133349",
-          "name": "伊丽莎白·德比齐"
-        }
-      ]
-    },
-    {
-      "id": "35524329",
-      "type": "douban",
-      "tmdbId": 1165366,
-      "rank": 10,
-      "title": "戴高乐之战：淬炼时代",
-      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
-      "description": "传记片《戴高乐之战》两部曲第一部。1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。",
-      "releaseDate": "2026",
-      "logoPath": "/oqau1TW3RmrGsaOXUpLYKmzDYND.png",
-      "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oIItgRbcXmOFvxMm4MvGqdTbu6.jpg",
-      "rating": 7.7,
-      "voteCount": 6744,
-      "mediaType": "movie",
-      "genreTitle": "历史",
-      "genreItems": [
-        {
-          "id": "36",
-          "title": "历史"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10752",
-          "title": "战争"
-        }
-      ],
-      "language": "fr",
-      "originCountries": [
-        "France",
-        "Belgium",
-        "United States"
-      ],
-      "popularity": 10.4051,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2194514",
-          "name": "安东·鲍德里"
-        }
-      ],
-      "actors": [
-        {
-          "id": "10917",
-          "name": "西蒙·阿布卡瑞安"
-        },
-        {
-          "id": "57461",
-          "name": "西蒙·拉塞尔·比尔"
-        },
-        {
-          "id": "3702892",
-          "name": "Florian Lesieur"
-        },
-        {
-          "id": "5442",
-          "name": "伯努瓦·马吉梅尔"
+          "id": "132153",
+          "name": "野波麻帆"
         }
       ]
     },
@@ -669,16 +529,16 @@
       "id": "37487816",
       "type": "douban",
       "tmdbId": 1437696,
-      "rank": 11,
+      "rank": 9,
       "title": "故土",
       "originalTitle": "Fatherland",
       "description": "改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。",
       "releaseDate": "2026",
-      "logoPath": "/2aKW3o4GYRjn2W6hXDxHYSpNFzA.png",
+      "logoPath": "/iGBerfd25aglIGBZLK8eNDJlgaC.png",
       "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
       "rating": 7.6,
-      "voteCount": 11317,
+      "voteCount": 11617,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -730,6 +590,135 @@
       ]
     },
     {
+      "id": "36618556",
+      "type": "douban",
+      "tmdbId": 1195803,
+      "rank": 10,
+      "title": "编个丈夫",
+      "originalTitle": "Wicker",
+      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+      "releaseDate": "2026",
+      "logoPath": "/l12rqADTtunvGiK6GK9UFIH3tmv.png",
+      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
+      "rating": 7.4,
+      "voteCount": 12294,
+      "mediaType": "movie",
+      "genreTitle": "爱情",
+      "genreItems": [
+        {
+          "id": "10749",
+          "title": "爱情"
+        },
+        {
+          "id": "14",
+          "title": "奇幻"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 26.1691,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1786006",
+          "name": "Alex Huston Fischer"
+        }
+      ],
+      "actors": [
+        {
+          "id": "39187",
+          "name": "奥利维娅·科尔曼"
+        },
+        {
+          "id": "28846",
+          "name": "亚历山大·斯卡斯加德"
+        },
+        {
+          "id": "22970",
+          "name": "彼特·丁拉基"
+        },
+        {
+          "id": "1133349",
+          "name": "伊丽莎白·德比齐"
+        }
+      ]
+    },
+    {
+      "id": "35524329",
+      "type": "douban",
+      "tmdbId": 1165366,
+      "rank": 11,
+      "title": "戴高乐之战：淬炼时代",
+      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
+      "description": "传记片《戴高乐之战》两部曲第一部。1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。",
+      "releaseDate": "2026",
+      "logoPath": "/oqau1TW3RmrGsaOXUpLYKmzDYND.png",
+      "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oIItgRbcXmOFvxMm4MvGqdTbu6.jpg",
+      "rating": 7.7,
+      "voteCount": 7030,
+      "mediaType": "movie",
+      "genreTitle": "历史",
+      "genreItems": [
+        {
+          "id": "36",
+          "title": "历史"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10752",
+          "title": "战争"
+        }
+      ],
+      "language": "fr",
+      "originCountries": [
+        "France",
+        "Belgium",
+        "United States"
+      ],
+      "popularity": 9.712,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "2194514",
+          "name": "安东·鲍德里"
+        }
+      ],
+      "actors": [
+        {
+          "id": "10917",
+          "name": "西蒙·阿布卡瑞安"
+        },
+        {
+          "id": "57461",
+          "name": "西蒙·拉塞尔·比尔"
+        },
+        {
+          "id": "3702892",
+          "name": "Florian Lesieur"
+        },
+        {
+          "id": "5442",
+          "name": "伯努瓦·马吉梅尔"
+        }
+      ]
+    },
+    {
       "id": "37215318",
       "type": "douban",
       "tmdbId": 1422041,
@@ -742,7 +731,7 @@
       "backdropPath": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/6dymCrXqX9ezF2SNum6tfHtfWVO.jpg",
       "rating": 8.7,
-      "voteCount": 64999,
+      "voteCount": 65889,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -760,7 +749,7 @@
         "Spain",
         "France"
       ],
-      "popularity": 36.072,
+      "popularity": 37.3317,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -791,10 +780,139 @@
       ]
     },
     {
+      "id": "37100986",
+      "type": "douban",
+      "tmdbId": 1381273,
+      "rank": 13,
+      "title": "纸老虎",
+      "originalTitle": "Paper Tiger",
+      "description": "1986年的纽约皇后区，两兄弟联手参与一桩与俄罗斯黑手党有关的灰色交易。原本看似美好的致富契机逐渐演变成噩梦，家庭、尊严与兄弟情谊均面临严峻考验。",
+      "releaseDate": "2026",
+      "logoPath": "/8r4dWZGHOY8eTMQOtb3w2LaJCIn.png",
+      "backdropPath": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/t13FqN83IPYGfMAxaRuDt0YiGfn.jpg",
+      "rating": 6.7,
+      "voteCount": 4108,
+      "mediaType": "movie",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Brazil",
+        "Italy",
+        "France",
+        "Cyprus",
+        "United Kingdom",
+        "Qatar"
+      ],
+      "popularity": 70.9755,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "20561",
+          "name": "詹姆斯·格雷"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1023139",
+          "name": "亚当·德赖弗"
+        },
+        {
+          "id": "996701",
+          "name": "迈尔斯·特勒"
+        },
+        {
+          "id": "1245",
+          "name": "斯嘉丽·约翰逊"
+        },
+        {
+          "id": "5267696",
+          "name": "Gavin Goudey"
+        }
+      ]
+    },
+    {
+      "id": "37342630",
+      "type": "douban",
+      "tmdbId": 1476614,
+      "rank": 14,
+      "title": "突如其来",
+      "originalTitle": "急に具合が悪くなる",
+      "description": "改编自宫野真生子、矶野真穗合著的同名书信集。法国巴黎郊外，护理机构负责人玛丽-露·方丹结识了正在与癌症抗争的日本舞台导演森崎真理。因名字发音相近而结缘的两人，在交流中逐渐加深彼此的理解。然而，真理的病情突然恶化，两人的关系也随之发生变化。",
+      "releaseDate": "2026",
+      "logoPath": "/j4mfpLjBySWffzcnRJEA93wbPlb.png",
+      "backdropPath": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/doj7KCyppxhVKJptwMUqIxLfzRl.jpg",
+      "rating": 7.7,
+      "voteCount": 14424,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan",
+        "France",
+        "Belgium",
+        "Germany"
+      ],
+      "popularity": 13.3297,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1487492",
+          "name": "滨口龙介"
+        }
+      ],
+      "actors": [
+        {
+          "id": "118178",
+          "name": "维尔日妮·埃菲拉"
+        },
+        {
+          "id": "1156024",
+          "name": "冈本多绪"
+        },
+        {
+          "id": "555190",
+          "name": "长冢京三"
+        },
+        {
+          "id": "4492720",
+          "name": "黑崎煌代"
+        }
+      ]
+    },
+    {
       "id": "37305697",
       "type": "douban",
       "tmdbId": 1458300,
-      "rank": 13,
+      "rank": 15,
       "title": "蚊子杯：最后一役",
       "originalTitle": "The Mosquito Bowl",
       "description": "根据巴兹·贝辛格的同名非虚构作品改编。珍珠港事件后，四位大学生橄榄球明星加入了海军陆战队，体会到了兄弟情谊的力量和战争的代价。",
@@ -803,7 +921,7 @@
       "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
       "rating": 7.3,
-      "voteCount": 7187,
+      "voteCount": 7341,
       "mediaType": "movie",
       "genreTitle": "战争",
       "genreItems": [
@@ -820,7 +938,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 16.8754,
+      "popularity": 16.2326,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -854,7 +972,7 @@
       "id": "37322519",
       "type": "douban",
       "tmdbId": 1437511,
-      "rank": 14,
+      "rank": 16,
       "title": "干一票大的",
       "originalTitle": "How to Rob a Bank",
       "description": "别人抢劫东躲西藏，他们直播全网教学，别人抢劫只想暴富，他们只为分给需要的人！当规则不再公平，欲望横流的金钱游戏，谁才是真的掠夺者？",
@@ -863,7 +981,7 @@
       "backdropPath": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/qAoG1zAfc3Phd0u4A6TY2JjikyW.jpg",
       "rating": 5.8,
-      "voteCount": 2568,
+      "voteCount": 2676,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -884,7 +1002,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 56.9394,
+      "popularity": 49.9212,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -915,61 +1033,66 @@
       ]
     },
     {
-      "id": "37342630",
+      "id": "36783248",
       "type": "douban",
-      "tmdbId": 1476614,
-      "rank": 15,
-      "title": "突如其来",
-      "originalTitle": "急に具合が悪くなる",
-      "description": "改编自宫野真生子、矶野真穗合著的同名书信集。法国巴黎郊外，护理机构负责人玛丽-露·方丹结识了正在与癌症抗争的日本舞台导演森崎真理。因名字发音相近而结缘的两人，在交流中逐渐加深彼此的理解。然而，真理的病情突然恶化，两人的关系也随之发生变化。",
+      "tmdbId": 1248832,
+      "rank": 17,
+      "title": "挖掘者",
+      "originalTitle": "Digger",
+      "description": "世界上最有权势的男子极力证明自己其实是人类的救世主，结果等来了他酝酿的灾难要摧毁万物。",
       "releaseDate": "2026",
-      "logoPath": "/j4mfpLjBySWffzcnRJEA93wbPlb.png",
-      "backdropPath": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/doj7KCyppxhVKJptwMUqIxLfzRl.jpg",
-      "rating": 7.7,
-      "voteCount": 14201,
+      "logoPath": "/wNzEXaXjZVnjeN9LVcCtn2COQSM.png",
+      "backdropPath": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/c8UJ50GM0jiVIk6YO9hEiqEe0dP.jpg",
+      "rating": 6.8,
+      "voteCount": 3670,
       "mediaType": "movie",
-      "genreTitle": "剧情",
+      "genreTitle": "喜剧",
       "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
         {
           "id": "18",
           "title": "剧情"
+        },
+        {
+          "id": "878",
+          "title": "科幻"
         }
       ],
-      "language": "ja",
+      "language": "en",
       "originCountries": [
-        "Japan",
-        "France",
-        "Belgium",
-        "Germany"
+        "United States"
       ],
-      "popularity": 12.7806,
+      "popularity": 29.2331,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1487492",
-          "name": "滨口龙介"
+          "id": "223",
+          "name": "亚历杭德罗·冈萨雷斯·伊尼亚里图"
         }
       ],
       "actors": [
         {
-          "id": "118178",
-          "name": "维尔日妮·埃菲拉"
+          "id": "500",
+          "name": "汤姆·克鲁斯"
         },
         {
-          "id": "1156024",
-          "name": "冈本多绪"
+          "id": "53240",
+          "name": "里兹·阿迈德"
         },
         {
-          "id": "555190",
-          "name": "长冢京三"
+          "id": "1230",
+          "name": "约翰·古德曼"
         },
         {
-          "id": "4492720",
-          "name": "黑崎煌代"
+          "id": "7152",
+          "name": "桑德拉·惠勒"
         }
       ]
     },
@@ -977,7 +1100,7 @@
       "id": "35275131",
       "type": "douban",
       "tmdbId": 1724637,
-      "rank": 16,
+      "rank": 18,
       "title": "去你的岛",
       "originalTitle": "去你的岛",
       "description": "影片改编自番大王的同名网络小说。面包店老板王结香被一只千纸鹤带到一座神奇的小岛上，与变成兔子的失忆前男友殷显一同闯关冒险，找回殷显过去的记忆。在最后一个小屋里，他们重新经历了从相遇到分手的全过程。王结香终于放下心结，与殷显好好告别。　",
@@ -986,7 +1109,7 @@
       "backdropPath": "/sUtCmlkUcup2aI10p5XxVELaFbg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/goewchMbcsmo8xtM4tvTHpKA4oB.jpg",
       "rating": 7.5,
-      "voteCount": 34285,
+      "voteCount": 34652,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -1007,7 +1130,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 2.969,
+      "popularity": 2.5538,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1033,7 +1156,7 @@
       "id": "37383586",
       "type": "douban",
       "tmdbId": 1595124,
-      "rank": 17,
+      "rank": 19,
       "title": "童话继姐妹",
       "originalTitle": "Steps",
       "description": "在这部别具一格、妙趣横生的动作喜剧中，灰姑娘的“邪恶”继姐利莉思偷走了仙女教母昀魔杖，彻底颠覆了我们熟知的童话故事。",
@@ -1042,7 +1165,7 @@
       "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
       "rating": 7.7,
-      "voteCount": 7975,
+      "voteCount": 8191,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -1102,74 +1225,10 @@
       ]
     },
     {
-      "id": "36783248",
-      "type": "douban",
-      "tmdbId": 1248832,
-      "rank": 18,
-      "title": "挖掘者",
-      "originalTitle": "Digger",
-      "description": "世界上最有权势的男子极力证明自己其实是人类的救世主，结果等来了他酝酿的灾难要摧毁万物。",
-      "releaseDate": "2026",
-      "logoPath": "/wNzEXaXjZVnjeN9LVcCtn2COQSM.png",
-      "backdropPath": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/c8UJ50GM0jiVIk6YO9hEiqEe0dP.jpg",
-      "rating": 6.8,
-      "voteCount": 3567,
-      "mediaType": "movie",
-      "genreTitle": "喜剧",
-      "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "878",
-          "title": "科幻"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 30.496,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "223",
-          "name": "亚历杭德罗·冈萨雷斯·伊尼亚里图"
-        }
-      ],
-      "actors": [
-        {
-          "id": "500",
-          "name": "汤姆·克鲁斯"
-        },
-        {
-          "id": "53240",
-          "name": "里兹·阿迈德"
-        },
-        {
-          "id": "1230",
-          "name": "约翰·古德曼"
-        },
-        {
-          "id": "7152",
-          "name": "桑德拉·惠勒"
-        }
-      ]
-    },
-    {
       "id": "37021936",
       "type": "douban",
       "tmdbId": 1713529,
-      "rank": 19,
+      "rank": 20,
       "title": "想你了",
       "originalTitle": "想你了",
       "description": "从小时候相见时的“一眼定情”，再到长大后从北闯南的相伴同行，一路跌宕快乐走过二十余载，两人是彼此主动选择的“家人。高凡会和汪美丽分享她全部的野心与秘密，高凡会让汪美丽陪她度过一切重要的时刻，高凡会永远站在汪美丽这边……最重要的是，高凡会和汪美丽做一辈子的朋友，很长很长的那种，一辈子的朋友。",
@@ -1178,7 +1237,7 @@
       "backdropPath": "/2UC691pg5qNavMThV3e903BbkCy.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2uzoEbGiJxfhC5Jx45SPAX5TbLL.jpg",
       "rating": 6.8,
-      "voteCount": 21322,
+      "voteCount": 21631,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1191,7 +1250,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 3.0381,
+      "popularity": 3.0025,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1222,371 +1281,10 @@
       ]
     },
     {
-      "id": "37100986",
-      "type": "douban",
-      "tmdbId": 1381273,
-      "rank": 20,
-      "title": "纸老虎",
-      "originalTitle": "Paper Tiger",
-      "description": "1986年的纽约皇后区，两兄弟联手参与一桩与俄罗斯黑手党有关的灰色交易。原本看似美好的致富契机逐渐演变成噩梦，家庭、尊严与兄弟情谊均面临严峻考验。",
-      "releaseDate": "2026",
-      "logoPath": "/8r4dWZGHOY8eTMQOtb3w2LaJCIn.png",
-      "backdropPath": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/t13FqN83IPYGfMAxaRuDt0YiGfn.jpg",
-      "rating": 6.7,
-      "voteCount": 3683,
-      "mediaType": "movie",
-      "genreTitle": "犯罪",
-      "genreItems": [
-        {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States",
-        "Brazil",
-        "Italy",
-        "France",
-        "Cyprus",
-        "United Kingdom",
-        "Qatar"
-      ],
-      "popularity": 68.8701,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "20561",
-          "name": "詹姆斯·格雷"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1023139",
-          "name": "亚当·德赖弗"
-        },
-        {
-          "id": "996701",
-          "name": "迈尔斯·特勒"
-        },
-        {
-          "id": "1245",
-          "name": "斯嘉丽·约翰逊"
-        },
-        {
-          "id": "5267696",
-          "name": "Gavin Goudey"
-        }
-      ]
-    },
-    {
-      "id": "35811064",
-      "type": "douban",
-      "tmdbId": 1391021,
-      "rank": 21,
-      "title": "欢迎来龙餐馆",
-      "originalTitle": "欢迎来龙餐馆",
-      "description": "根据真实事件改编。徐福为养家还债远赴中东，在当地结识大堂经理马俊生。两人以地道中国风味招揽食客，令龙餐馆生意兴隆。然而战争爆发，平静生活被打破，他们将如何面对命运的变故？",
-      "releaseDate": "2026",
-      "logoPath": "/9Wtz9ZbwPucOzpd0qlmU7cMun9B.png",
-      "backdropPath": "/x4sR1INMC2cy66mrP2HHF10eju1.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2OJX7udqqpk5c82pXXdL2hnny0D.jpg",
-      "rating": 8.7,
-      "voteCount": 913149,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10752",
-          "title": "战争"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 14.7508,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1958907",
-          "name": "文牧野"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1519026",
-          "name": "沈腾"
-        },
-        {
-          "id": "3863054",
-          "name": "蒋奇明"
-        },
-        {
-          "id": "3361500",
-          "name": "奥马尔·谢里夫"
-        },
-        {
-          "id": "3172812",
-          "name": "谢里夫·萨比"
-        }
-      ]
-    },
-    {
-      "id": "36871702",
-      "type": "douban",
-      "tmdbId": 1281331,
-      "rank": 22,
-      "title": "社交清算",
-      "originalTitle": "The Social Reckoning",
-      "description": "当科技巨头凌驾于政府之上，当青少年身心健康成为流量牺牲品，充斥着谎言的数字时代，谁有勇气赌上一切戳穿真相？Facebook年轻工程师弗朗西丝·霍根发现了这个平台最黑暗的秘密，于是联系华尔街日报记者杰夫·霍维茨，计划揭露“脸书”内部腐败，开始了对抗这个科技巨头及其创始人马克·扎克伯格的艰难道路。",
-      "releaseDate": "2026",
-      "logoPath": "/oY6s19ylbUGdTr1a5lOuZj2pr4B.png",
-      "backdropPath": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/on14cDF7G7lHYiLzxH4yHMKGPsO.jpg",
-      "rating": 6.4,
-      "voteCount": 5907,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 17.8182,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "13520",
-          "name": "亚伦·索金"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1640439",
-          "name": "麦琪·麦迪森"
-        },
-        {
-          "id": "206905",
-          "name": "杰瑞米·艾伦·怀特"
-        },
-        {
-          "id": "239271",
-          "name": "杰里米·斯特朗"
-        },
-        {
-          "id": "92572",
-          "name": "贝蒂·吉尔平"
-        }
-      ]
-    },
-    {
-      "id": "36392039",
-      "type": "douban",
-      "tmdbId": 858035,
-      "rank": 23,
-      "title": "克拉拉与太阳",
-      "originalTitle": "Klara and the Sun",
-      "description": "改编自石黑一雄的同名小说。人工智能机器人克拉拉被设计用于陪伴青少年，防止他们变得孤独。一名母亲和聪明但患有神秘疾病的乔茜买下它，克拉拉帮助这个家庭度过心碎时期，也在此过程中认识到人类爱的力量。",
-      "releaseDate": "2026",
-      "logoPath": "/zCSeHjeWjZZaoT0f4vt5egSccgy.png",
-      "backdropPath": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/syzxaCGdVZ9YWUHctN29fVUuGkb.jpg",
-      "rating": 6.2,
-      "voteCount": 1534,
-      "mediaType": "movie",
-      "genreTitle": "科幻",
-      "genreItems": [
-        {
-          "id": "878",
-          "title": "科幻"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom",
-        "United States"
-      ],
-      "popularity": 26.3014,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "55934",
-          "name": "塔伊加·维迪提"
-        }
-      ],
-      "actors": [
-        {
-          "id": "974169",
-          "name": "詹娜·奥尔特加"
-        },
-        {
-          "id": "9273",
-          "name": "艾米·亚当斯"
-        },
-        {
-          "id": "4140137",
-          "name": "米亞·塔里亞"
-        },
-        {
-          "id": "4210247",
-          "name": "阿兰·墨菲"
-        }
-      ]
-    },
-    {
-      "id": "39031675",
-      "type": "douban",
-      "tmdbId": 1822400,
-      "rank": 24,
-      "title": "金哲",
-      "originalTitle": "金哲",
-      "description": "1983年夏，七岁的尚民到吉童村姥姥家过暑假，遇见了被全村叫作\"傻子\"的金哲。山野间的疯跑嬉戏，抓河蚌、捉迷藏，让尚民读懂了他藏在\"傻\"背后的孤独，而这份不掺杂质的陪伴，也让长久被轻视的金哲，第一次萌生出了为自己赢一次的勇气。夏末，村里摔跤赛开场，金哲第一次代表村子站上赛场赢得尊严。",
-      "releaseDate": "2026",
-      "logoPath": "/kZ2jVFdeMQAoOoU0vcT1YCPqNHz.png",
-      "backdropPath": "/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
-      "rating": 8.1,
-      "voteCount": 5396,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "10751",
-          "title": "家庭"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 1.208,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "6626760",
-          "name": "金成峰"
-        }
-      ],
-      "actors": []
-    },
-    {
-      "id": "37148241",
-      "type": "douban",
-      "tmdbId": 1437981,
-      "rank": 25,
-      "title": "懦夫",
-      "originalTitle": "Les Braves",
-      "description": "1916年，第一次世界大战期间，皮埃尔加入比利时前线部队，渴望证明自己的勇气。在后方负责补给的弗朗西斯组织演出，为士兵鼓舞士气。战火纷飞之际，两人试图寻找片刻喘息，逃离战争的残酷。",
-      "releaseDate": "2026",
-      "logoPath": "/ojBOMbo3VOQAvLM7T0UjdMoCIzS.png",
-      "backdropPath": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/hzNLSUQmk1zPtdK3ooQ9WD4iHu7.jpg",
-      "rating": 7.6,
-      "voteCount": 8572,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10749",
-          "title": "爱情"
-        },
-        {
-          "id": "10752",
-          "title": "战争"
-        }
-      ],
-      "language": "fr",
-      "originCountries": [
-        "Belgium",
-        "France",
-        "Netherlands",
-        "United Kingdom"
-      ],
-      "popularity": 11.7497,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1274468",
-          "name": "卢卡斯·德霍特"
-        }
-      ],
-      "actors": [
-        {
-          "id": "5598414",
-          "name": "Emmanuel Macchia"
-        },
-        {
-          "id": "4237002",
-          "name": "Valentin Campagne"
-        },
-        {
-          "id": "5375322",
-          "name": "Jef Jacobs"
-        },
-        {
-          "id": "3307000",
-          "name": "Willem De Schryver"
-        }
-      ]
-    },
-    {
       "id": "35322132",
       "type": "douban",
       "tmdbId": 1176962,
-      "rank": 26,
+      "rank": 21,
       "title": "罗斯",
       "originalTitle": "Rose",
       "description": "三十年战争结束后，一名神秘士兵来到偏僻的新教村庄，自称是废弃庄园的继承人。为了获得村民的接纳与追求新的生活，他竭力隐瞒自己的真实身份。故事取材于欧洲历史上女性女扮男装的真实事件。",
@@ -1595,7 +1293,7 @@
       "backdropPath": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/c4p2lQ5JdubYmPiY1gyizOhSJ71.jpg",
       "rating": 8.5,
-      "voteCount": 31787,
+      "voteCount": 32037,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1640,6 +1338,314 @@
       ]
     },
     {
+      "id": "36871702",
+      "type": "douban",
+      "tmdbId": 1281331,
+      "rank": 22,
+      "title": "社交清算",
+      "originalTitle": "The Social Reckoning",
+      "description": "当科技巨头凌驾于政府之上，当青少年身心健康成为流量牺牲品，充斥着谎言的数字时代，谁有勇气赌上一切戳穿真相？Facebook年轻工程师弗朗西丝·霍根发现了这个平台最黑暗的秘密，于是联系华尔街日报记者杰夫·霍维茨，计划揭露“脸书”内部腐败，开始了对抗这个科技巨头及其创始人马克·扎克伯格的艰难道路。",
+      "releaseDate": "2026",
+      "logoPath": "/oY6s19ylbUGdTr1a5lOuZj2pr4B.png",
+      "backdropPath": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/on14cDF7G7lHYiLzxH4yHMKGPsO.jpg",
+      "rating": 6.4,
+      "voteCount": 5989,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 18.0686,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "13520",
+          "name": "亚伦·索金"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1640439",
+          "name": "麦琪·麦迪森"
+        },
+        {
+          "id": "206905",
+          "name": "杰瑞米·艾伦·怀特"
+        },
+        {
+          "id": "239271",
+          "name": "杰里米·斯特朗"
+        },
+        {
+          "id": "92572",
+          "name": "贝蒂·吉尔平"
+        }
+      ]
+    },
+    {
+      "id": "35811064",
+      "type": "douban",
+      "tmdbId": 1391021,
+      "rank": 23,
+      "title": "欢迎来龙餐馆",
+      "originalTitle": "欢迎来龙餐馆",
+      "description": "根据真实事件改编。徐福为养家还债远赴中东，在当地结识大堂经理马俊生。两人以地道中国风味招揽食客，令龙餐馆生意兴隆。然而战争爆发，平静生活被打破，他们将如何面对命运的变故？",
+      "releaseDate": "2026",
+      "logoPath": "/9Wtz9ZbwPucOzpd0qlmU7cMun9B.png",
+      "backdropPath": "/x4sR1INMC2cy66mrP2HHF10eju1.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2OJX7udqqpk5c82pXXdL2hnny0D.jpg",
+      "rating": 8.7,
+      "voteCount": 917192,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10752",
+          "title": "战争"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 14.7481,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1958907",
+          "name": "文牧野"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1519026",
+          "name": "沈腾"
+        },
+        {
+          "id": "3863054",
+          "name": "蒋奇明"
+        },
+        {
+          "id": "3361500",
+          "name": "奥马尔·谢里夫"
+        },
+        {
+          "id": "3172812",
+          "name": "谢里夫·萨比"
+        }
+      ]
+    },
+    {
+      "id": "36392039",
+      "type": "douban",
+      "tmdbId": 858035,
+      "rank": 24,
+      "title": "克拉拉与太阳",
+      "originalTitle": "Klara and the Sun",
+      "description": "改编自石黑一雄的同名小说。人工智能机器人克拉拉被设计用于陪伴青少年，防止他们变得孤独。一名母亲和聪明但患有神秘疾病的乔茜买下它，克拉拉帮助这个家庭度过心碎时期，也在此过程中认识到人类爱的力量。",
+      "releaseDate": "2026",
+      "logoPath": "/zCSeHjeWjZZaoT0f4vt5egSccgy.png",
+      "backdropPath": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/syzxaCGdVZ9YWUHctN29fVUuGkb.jpg",
+      "rating": 6.2,
+      "voteCount": 1594,
+      "mediaType": "movie",
+      "genreTitle": "科幻",
+      "genreItems": [
+        {
+          "id": "878",
+          "title": "科幻"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "popularity": 23.5091,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "55934",
+          "name": "塔伊加·维迪提"
+        }
+      ],
+      "actors": [
+        {
+          "id": "974169",
+          "name": "詹娜·奥尔特加"
+        },
+        {
+          "id": "9273",
+          "name": "艾米·亚当斯"
+        },
+        {
+          "id": "4140137",
+          "name": "米亞·塔里亞"
+        },
+        {
+          "id": "4210247",
+          "name": "阿兰·墨菲"
+        }
+      ]
+    },
+    {
+      "id": "37148241",
+      "type": "douban",
+      "tmdbId": 1437981,
+      "rank": 25,
+      "title": "懦夫",
+      "originalTitle": "Les Braves",
+      "description": "1916年，第一次世界大战期间，皮埃尔加入比利时前线部队，渴望证明自己的勇气。在后方负责补给的弗朗西斯组织演出，为士兵鼓舞士气。战火纷飞之际，两人试图寻找片刻喘息，逃离战争的残酷。",
+      "releaseDate": "2026",
+      "logoPath": "/ojBOMbo3VOQAvLM7T0UjdMoCIzS.png",
+      "backdropPath": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/hzNLSUQmk1zPtdK3ooQ9WD4iHu7.jpg",
+      "rating": 7.6,
+      "voteCount": 8679,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10749",
+          "title": "爱情"
+        },
+        {
+          "id": "10752",
+          "title": "战争"
+        }
+      ],
+      "language": "fr",
+      "originCountries": [
+        "Belgium",
+        "France",
+        "Netherlands",
+        "United Kingdom"
+      ],
+      "popularity": 11.8334,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1274468",
+          "name": "卢卡斯·德霍特"
+        }
+      ],
+      "actors": [
+        {
+          "id": "5598414",
+          "name": "Emmanuel Macchia"
+        },
+        {
+          "id": "4237002",
+          "name": "Valentin Campagne"
+        },
+        {
+          "id": "5375322",
+          "name": "Jef Jacobs"
+        },
+        {
+          "id": "3307000",
+          "name": "Willem De Schryver"
+        }
+      ]
+    },
+    {
+      "id": "23788377",
+      "type": "douban",
+      "tmdbId": 1272405,
+      "rank": 26,
+      "title": "功夫",
+      "originalTitle": "功夫",
+      "description": "讲述两个鲁蛇高中生渊仔、阿义遇上了身怀盖世武功的流浪汉黄骏，他们不只要重建这个城市的正义，也要解开黄骏的身世之谜，还有功夫背后的颠覆性大秘密。",
+      "releaseDate": "2026",
+      "logoPath": "/zUquLoCV5dk4y007jn8i9RCYIQ2.png",
+      "backdropPath": "/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
+      "rating": 5.5,
+      "voteCount": 1805,
+      "mediaType": "movie",
+      "genreTitle": "动作",
+      "genreItems": [
+        {
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "Taiwan"
+      ],
+      "popularity": 22.194,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1012319",
+          "name": "九把刀"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1133858",
+          "name": "戴立忍"
+        },
+        {
+          "id": "1012320",
+          "name": "柯震东"
+        },
+        {
+          "id": "2407771",
+          "name": "朱轩洋"
+        },
+        {
+          "id": "2270252",
+          "name": "王净"
+        }
+      ]
+    },
+    {
       "id": "37199698",
       "type": "douban",
       "tmdbId": 1643567,
@@ -1652,7 +1658,7 @@
       "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
       "rating": 8.5,
-      "voteCount": 2028,
+      "voteCount": 2141,
       "mediaType": "movie",
       "genreTitle": "奇幻",
       "genreItems": [
@@ -1669,7 +1675,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 11.4909,
+      "popularity": 11.4926,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1700,10 +1706,293 @@
       ]
     },
     {
+      "id": "37446297",
+      "type": "douban",
+      "tmdbId": 1514026,
+      "rank": 28,
+      "title": "逃出布迪秀",
+      "originalTitle": "Buddy",
+      "description": "一群孩子被困在看似欢乐的儿童电视节目中。随着橙色独角兽布迪露出凶残本性，这个充满歌舞与欢笑的世界逐渐显露出恐怖真相。",
+      "releaseDate": "2026",
+      "logoPath": "/rMf35CwHbhOae4kz7paPqHvHgag.png",
+      "backdropPath": "/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/qG84lCvV5wDVBDYaNFPDFWa9IAl.jpg",
+      "rating": 7.3,
+      "voteCount": 52058,
+      "mediaType": "movie",
+      "genreTitle": "恐怖",
+      "genreItems": [
+        {
+          "id": "27",
+          "title": "恐怖"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "14",
+          "title": "奇幻"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Israel"
+      ],
+      "popularity": 16.5498,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1232064",
+          "name": "Casper Kelly"
+        }
+      ],
+      "actors": [
+        {
+          "id": "298410",
+          "name": "科甘-迈克尔·凯"
+        },
+        {
+          "id": "3484285",
+          "name": "Delaney Quinn"
+        },
+        {
+          "id": "4119575",
+          "name": "Tristan Borders"
+        },
+        {
+          "id": "4505121",
+          "name": "麦迪逊·波朗"
+        }
+      ]
+    },
+    {
+      "id": "39031675",
+      "type": "douban",
+      "tmdbId": 1822400,
+      "rank": 29,
+      "title": "金哲",
+      "originalTitle": "金哲",
+      "description": "1983年夏，七岁的尚民到吉童村姥姥家过暑假，遇见了被全村叫作\"傻子\"的金哲。山野间的疯跑嬉戏，抓河蚌、捉迷藏，让尚民读懂了他藏在\"傻\"背后的孤独，而这份不掺杂质的陪伴，也让长久被轻视的金哲，第一次萌生出了为自己赢一次的勇气。夏末，村里摔跤赛开场，金哲第一次代表村子站上赛场赢得尊严。",
+      "releaseDate": "2026",
+      "logoPath": "/kZ2jVFdeMQAoOoU0vcT1YCPqNHz.png",
+      "backdropPath": "/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
+      "rating": 8.1,
+      "voteCount": 5413,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "10751",
+          "title": "家庭"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.5331,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "6626760",
+          "name": "金成峰"
+        }
+      ],
+      "actors": []
+    },
+    {
+      "id": "36159749",
+      "type": "douban",
+      "tmdbId": 1655419,
+      "rank": 30,
+      "title": "每时每刻",
+      "originalTitle": "Everytime",
+      "description": "一场悲剧，将一位母亲、她的女儿和一名少年牵引到了一起。在自责与宽恕之间挣扎的三人，踏上前往特内里费岛的旅程，补上一场从未成行的家庭假期。阳光之下，过去与当下悄然交叠。",
+      "releaseDate": "2026",
+      "logoPath": "/iq2oxaX2qRcaxqLsuHier9ss6Ca.png",
+      "backdropPath": "/bRkk5HjNLQMWB3LlZdxySSzxVLi.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/717HnuG76k83GpqupEWd6S1iy5j.jpg",
+      "rating": 7.4,
+      "voteCount": 3757,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "de",
+      "originCountries": [
+        "Austria",
+        "Germany"
+      ],
+      "popularity": 3.9484,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1589053",
+          "name": "桑德拉·沃纳尔"
+        }
+      ],
+      "actors": [
+        {
+          "id": "8800",
+          "name": "比吉特·米尼希迈尔"
+        },
+        {
+          "id": "4849771",
+          "name": "Lotte Keiling"
+        },
+        {
+          "id": "3693310",
+          "name": "Tristán López"
+        },
+        {
+          "id": "2590383",
+          "name": "Carla Hüttermann"
+        }
+      ]
+    },
+    {
+      "id": "35801126",
+      "type": "douban",
+      "tmdbId": 950028,
+      "rank": 31,
+      "title": "激情邀约",
+      "originalTitle": "The Invite",
+      "description": "影片改编自西班牙电影《多愁善感》。一对夫妇邀请楼上的邻居到家中做客，一场意想不到的夜晚逐渐揭开彼此深藏的情感与未曾探索的性欲。",
+      "releaseDate": "2026",
+      "logoPath": "/cOjkbtS5Tl9vDD4LIbr61aE7l4O.png",
+      "backdropPath": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/3T3FolKgLQtYGcFHUAWRCwCKTsp.jpg",
+      "rating": 7.3,
+      "voteCount": 23389,
+      "mediaType": "movie",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10749",
+          "title": "爱情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 23.4555,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "59315",
+          "name": "奥利维亚·王尔德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "59315",
+          "name": "奥利维亚·王尔德"
+        },
+        {
+          "id": "19274",
+          "name": "塞斯·罗根"
+        },
+        {
+          "id": "955",
+          "name": "佩内洛普·克鲁兹"
+        },
+        {
+          "id": "819",
+          "name": "爱德华·诺顿"
+        }
+      ]
+    },
+    {
+      "id": "37437634",
+      "type": "douban",
+      "tmdbId": 1515392,
+      "rank": 32,
+      "title": "超级倒霉日",
+      "originalTitle": "Bad Day",
+      "description": "在人生中最糟糕最混乱的一天，单亲妈妈乔伊努力兑现对女儿的一个小小承诺。",
+      "releaseDate": "2026",
+      "logoPath": "/bUPjnsMS64FKVRT0YBJUw0bY4Hm.png",
+      "backdropPath": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
+      "rating": 6.4,
+      "voteCount": 1486,
+      "mediaType": "movie",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 116.535,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1061773",
+          "name": "Jake Szymanski"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6941",
+          "name": "卡梅隆·迪亚兹"
+        },
+        {
+          "id": "1761634",
+          "name": "蘭斯·菲利斯"
+        },
+        {
+          "id": "1075037",
+          "name": "达尼埃尔·布鲁克斯"
+        },
+        {
+          "id": "1496341",
+          "name": "杰西卡·贝尔金"
+        }
+      ]
+    },
+    {
       "id": "37097143",
       "type": "douban",
       "tmdbId": 1379537,
-      "rank": 28,
+      "rank": 33,
       "title": "画廊主",
       "originalTitle": "The Gallerist",
       "description": "波琳娜经营着一家陷入困境的迈阿密画廊。为了挽救事业，她竟将一具意外死亡的尸体伪装成艺术品展出，没想到作品迅速走红，也引来了网红与警方的关注。一场荒诞的骗局就此失控。",
@@ -1712,7 +2001,7 @@
       "backdropPath": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gxoL76u7JPmwbcz55zoLzN257x7.jpg",
       "rating": 6.6,
-      "voteCount": 2494,
+      "voteCount": 2581,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -1764,7 +2053,7 @@
       "id": "36415264",
       "type": "douban",
       "tmdbId": 1269325,
-      "rank": 29,
+      "rank": 34,
       "title": "误杀瞒天记3",
       "originalTitle": "दृश्यम: आखिरी हिस्सा",
       "description": "《误杀瞒天记3》延续《误杀瞒天记》系列脉络，围绕Salgaonkar家族掩盖谋杀事件展开叙事。新证据恐将揭开维贾伊·萨尔冈卡尔深埋已久的秘密，他必须另寻对策，躲避警方追查，并保护家人。",
@@ -1773,7 +2062,7 @@
       "backdropPath": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
       "rating": 7.2,
-      "voteCount": 4047,
+      "voteCount": 4202,
       "mediaType": "movie",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -1794,7 +2083,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 12.632,
+      "popularity": 12.8741,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1825,131 +2114,10 @@
       ]
     },
     {
-      "id": "37437634",
-      "type": "douban",
-      "tmdbId": 1515392,
-      "rank": 30,
-      "title": "超级倒霉日",
-      "originalTitle": "Bad Day",
-      "description": "在人生中最糟糕最混乱的一天，单亲妈妈乔伊努力兑现对女儿的一个小小承诺。",
-      "releaseDate": "2026",
-      "logoPath": "/bUPjnsMS64FKVRT0YBJUw0bY4Hm.png",
-      "backdropPath": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
-      "rating": 6.4,
-      "voteCount": 1350,
-      "mediaType": "movie",
-      "genreTitle": "喜剧",
-      "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 141.2734,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1061773",
-          "name": "Jake Szymanski"
-        }
-      ],
-      "actors": [
-        {
-          "id": "6941",
-          "name": "卡梅隆·迪亚兹"
-        },
-        {
-          "id": "1761634",
-          "name": "蘭斯·菲利斯"
-        },
-        {
-          "id": "1075037",
-          "name": "达尼埃尔·布鲁克斯"
-        },
-        {
-          "id": "1496341",
-          "name": "杰西卡·贝尔金"
-        }
-      ]
-    },
-    {
-      "id": "37446297",
-      "type": "douban",
-      "tmdbId": 1514026,
-      "rank": 31,
-      "title": "逃出布迪秀",
-      "originalTitle": "Buddy",
-      "description": "一群孩子被困在看似欢乐的儿童电视节目中。随着橙色独角兽布迪露出凶残本性，这个充满歌舞与欢笑的世界逐渐显露出恐怖真相。",
-      "releaseDate": "2026",
-      "logoPath": "/rMf35CwHbhOae4kz7paPqHvHgag.png",
-      "backdropPath": "/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/qG84lCvV5wDVBDYaNFPDFWa9IAl.jpg",
-      "rating": 7.3,
-      "voteCount": 51703,
-      "mediaType": "movie",
-      "genreTitle": "恐怖",
-      "genreItems": [
-        {
-          "id": "27",
-          "title": "恐怖"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "14",
-          "title": "奇幻"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States",
-        "Israel"
-      ],
-      "popularity": 16.5626,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1232064",
-          "name": "Casper Kelly"
-        }
-      ],
-      "actors": [
-        {
-          "id": "298410",
-          "name": "科甘-迈克尔·凯"
-        },
-        {
-          "id": "3484285",
-          "name": "Delaney Quinn"
-        },
-        {
-          "id": "4119575",
-          "name": "Tristan Borders"
-        },
-        {
-          "id": "4505121",
-          "name": "麦迪逊·波朗"
-        }
-      ]
-    },
-    {
       "id": "36882191",
       "type": "douban",
       "tmdbId": 1633056,
-      "rank": 32,
+      "rank": 35,
       "title": "八仙！",
       "originalTitle": "八仙！",
       "description": "“八仙”在成仙和成功之间选择了“成团”，在搞钱和搞事业之间选择了“搞事情”？！八个身份各异的凡人因不同机缘稀里糊涂凑在了蓬莱仙境，有人临时起意有人开团秒跟，开起道观过足了“神仙”瘾！面对蓬莱百姓主打一个“有求必应”，草台班子的外壳下却暗藏着“瞒天过海”的胆识。怎料一个惊天阴谋正悄咪咪朝他们砸过来，这场啼笑皆非的奇幻之旅，最终会走向何处呢？",
@@ -1958,7 +2126,7 @@
       "backdropPath": "/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/a5jFcSRxnZoibVbHsO8okpTtcvK.jpg",
       "rating": 8.2,
-      "voteCount": 545996,
+      "voteCount": 547267,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -1987,7 +2155,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 5.7631,
+      "popularity": 5.9979,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -2016,10 +2184,71 @@
       ]
     },
     {
+      "id": "36885904",
+      "type": "douban",
+      "tmdbId": 1286656,
+      "rank": 36,
+      "title": "我演洛奇",
+      "originalTitle": "I Play Rocky",
+      "description": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
+      "releaseDate": "2026",
+      "logoPath": "/9ZdLfWtOBf0FIQE6oNv3YRzAxt.png",
+      "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
+      "rating": 7.8,
+      "voteCount": 1252,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "36",
+          "title": "历史"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Australia"
+      ],
+      "popularity": 96.2025,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "7396",
+          "name": "彼得·法雷利"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1496755",
+          "name": "安东尼·伊波利托"
+        },
+        {
+          "id": "1285",
+          "name": "安娜索菲亚·罗伯"
+        },
+        {
+          "id": "1211946",
+          "name": "P·J·伯恩"
+        },
+        {
+          "id": "20286",
+          "name": "托比·凯贝尔"
+        }
+      ]
+    },
+    {
       "id": "36806762",
       "type": "douban",
       "tmdbId": 1255833,
-      "rank": 33,
+      "rank": 37,
       "title": "鲸口脱险",
       "originalTitle": "Whalefall",
       "description": "杰伊的父亲痴迷大海，却与儿子的关系日渐生疏。父亲去世后，杰伊前往加州中部海岸潜水，只为寻找父亲的遗骨，却意外被一头巨型抹香鲸吞入腹中。幽暗、狭窄、黏腻的鲸腹之内，他携带的氧气仅够维持一小时。时间的每一秒流逝，都意味着生机正被一点点吞噬，没有救援，更没有退路——50层楼深度的深海死寂，与巨兽体内的压迫交织成一张密不透风的死亡罗网，杰伊必须在这前所未有的绝境之中，与时间赛跑、与恐惧对抗，为自己杀出一条生路。当逃生的希望只剩最后一口气，他能否在心跳归零之前，重返海面？",
@@ -2028,7 +2257,7 @@
       "backdropPath": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/yWHIxYJII7fRpbgZZVEUk7uxDZs.jpg",
       "rating": 6.1,
-      "voteCount": 11555,
+      "voteCount": 11648,
       "mediaType": "movie",
       "genreTitle": "惊悚",
       "genreItems": [
@@ -2041,7 +2270,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 34.9819,
+      "popularity": 30.8373,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -2072,242 +2301,6 @@
       ]
     },
     {
-      "id": "35801126",
-      "type": "douban",
-      "tmdbId": 950028,
-      "rank": 34,
-      "title": "激情邀约",
-      "originalTitle": "The Invite",
-      "description": "影片改编自西班牙电影《多愁善感》。一对夫妇邀请楼上的邻居到家中做客，一场意想不到的夜晚逐渐揭开彼此深藏的情感与未曾探索的性欲。",
-      "releaseDate": "2026",
-      "logoPath": "/cOjkbtS5Tl9vDD4LIbr61aE7l4O.png",
-      "backdropPath": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3T3FolKgLQtYGcFHUAWRCwCKTsp.jpg",
-      "rating": 7.3,
-      "voteCount": 23223,
-      "mediaType": "movie",
-      "genreTitle": "喜剧",
-      "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10749",
-          "title": "爱情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 24.395,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "59315",
-          "name": "奥利维亚·王尔德"
-        }
-      ],
-      "actors": [
-        {
-          "id": "59315",
-          "name": "奥利维亚·王尔德"
-        },
-        {
-          "id": "19274",
-          "name": "塞斯·罗根"
-        },
-        {
-          "id": "955",
-          "name": "佩内洛普·克鲁兹"
-        },
-        {
-          "id": "819",
-          "name": "爱德华·诺顿"
-        }
-      ]
-    },
-    {
-      "id": "36159749",
-      "type": "douban",
-      "tmdbId": 1655419,
-      "rank": 35,
-      "title": "每时每刻",
-      "originalTitle": "Everytime",
-      "description": "一场悲剧，将一位母亲、她的女儿和一名少年牵引到了一起。在自责与宽恕之间挣扎的三人，踏上前往特内里费岛的旅程，补上一场从未成行的家庭假期。阳光之下，过去与当下悄然交叠。",
-      "releaseDate": "2026",
-      "logoPath": "/iq2oxaX2qRcaxqLsuHier9ss6Ca.png",
-      "backdropPath": "/bRkk5HjNLQMWB3LlZdxySSzxVLi.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/717HnuG76k83GpqupEWd6S1iy5j.jpg",
-      "rating": 7.4,
-      "voteCount": 3681,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "de",
-      "originCountries": [
-        "Austria",
-        "Germany"
-      ],
-      "popularity": 4.2082,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1589053",
-          "name": "桑德拉·沃纳尔"
-        }
-      ],
-      "actors": [
-        {
-          "id": "8800",
-          "name": "比吉特·米尼希迈尔"
-        },
-        {
-          "id": "4849771",
-          "name": "Lotte Keiling"
-        },
-        {
-          "id": "3693310",
-          "name": "Tristán López"
-        },
-        {
-          "id": "2590383",
-          "name": "Carla Hüttermann"
-        }
-      ]
-    },
-    {
-      "id": "37317907",
-      "type": "douban",
-      "tmdbId": 1400837,
-      "rank": 36,
-      "title": "另一个妈妈",
-      "originalTitle": "Other Mommy",
-      "description": "改编自乔什·马勒曼的小说《屋中异闻》。贝拉与父母生活在关系日渐紧张的家庭中。一天，一个与母亲长相相同的邪恶实体出现，并逐渐威胁到贝拉及其家人的安全。",
-      "releaseDate": "2026",
-      "logoPath": "/2YvTGYPcGZwXWyVPfnR2lBFI3lL.png",
-      "backdropPath": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/7a7gsU774b0zsupvpt8qRPdhif3.jpg",
-      "rating": 5.8,
-      "voteCount": 13104,
-      "mediaType": "movie",
-      "genreTitle": "恐怖",
-      "genreItems": [
-        {
-          "id": "27",
-          "title": "恐怖"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 32.5491,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1129908",
-          "name": "罗布·萨维奇"
-        }
-      ],
-      "actors": [
-        {
-          "id": "83002",
-          "name": "杰西卡·查斯坦"
-        },
-        {
-          "id": "45405",
-          "name": "杰伊·杜普拉斯"
-        },
-        {
-          "id": "3484286",
-          "name": "阿拉贝拉·奥利维娅·克拉克"
-        },
-        {
-          "id": "650",
-          "name": "凯伦·阿兰"
-        }
-      ]
-    },
-    {
-      "id": "37508847",
-      "type": "douban",
-      "tmdbId": 1567937,
-      "rank": 37,
-      "title": "空枪",
-      "originalTitle": "空枪",
-      "description": "20世纪90年代初的香港，打工仔万梓强一心渴望改变命运，在结识空姐骆嘉苑后，两人决定铤而走险，联手实施了一场巨额劫案。意外获得的财富让万梓强尝到了成功的滋味，也使他的野心不断膨胀，并逐渐卷入与富商陈辉延之间更加复杂的利益争斗。与此同时，内地警察亓宏刚与香港警察关苏辰始终没有放弃对万梓强的调查。随着两地警方逐渐掌握线索，万梓强在金钱、欲望与利益交织的犯罪漩涡中越陷越深，一场围绕巨额财富的警匪较量也逐渐升级……",
-      "releaseDate": "2026",
-      "logoPath": "/vXytwaSFu3Wgp4InZ8blvgUh2dq.png",
-      "backdropPath": "/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
-      "rating": 7.1,
-      "voteCount": 277547,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China",
-        "Hong Kong SAR China"
-      ],
-      "popularity": 10.193,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1068848",
-          "name": "韩延"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1743471",
-          "name": "朱一龙"
-        },
-        {
-          "id": "2122379",
-          "name": "檀健次"
-        },
-        {
-          "id": "56861",
-          "name": "梁家辉"
-        },
-        {
-          "id": "1005911",
-          "name": "卫诗雅"
-        }
-      ]
-    },
-    {
       "id": "36246195",
       "type": "douban",
       "tmdbId": 969681,
@@ -2320,7 +2313,7 @@
       "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9zFVOpQ0QSg0pOHQdFtNj7NDamp.jpg",
       "rating": 7.7,
-      "voteCount": 470221,
+      "voteCount": 471190,
       "mediaType": "movie",
       "genreTitle": "科幻",
       "genreItems": [
@@ -2341,7 +2334,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 236.581,
+      "popularity": 246.5561,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -2372,134 +2365,123 @@
       ]
     },
     {
-      "id": "37332150",
+      "id": "36801617",
       "type": "douban",
-      "tmdbId": 1545621,
+      "tmdbId": 1240889,
       "rank": 39,
-      "title": "名侦探柯南：高速公路的堕天使",
-      "originalTitle": "名探偵コナン ハイウェイの堕天使",
-      "description": "柯南、小兰、园子和小五郎，与喜欢摩托车的世良真纯前往举行摩托车庆典“神奈川摩托车节”的横滨港未来。紧接着柯南等人所乘的车上方，出现飞越而来横冲直撞的神秘“黑色摩托车”。而追踪它的，是小兰曾见过的“风之女神”神奈川县警交通机动队的萩原千速——  然而在激烈的追车后，千速的摩托车严重受损，在只差一步的地方让对方逃跑了。  之后，当柯南等人抵达横滨的庆典会场时，搭载了某项最新技术的白摩“天使”的展出正举行。就在此时，有情报称疯狂的“黑色摩托车”这次出现在东京都内，还摆脱了警视厅的追踪。 虽然疯狂行为目的不明，但人们得知其车身酷似“天使”，故称其为黑色天使——“路西法”，继续追踪。  犯人的真身，以及其目的究竟是什么——  而不知为何，千速的脑海里，闪过了和弟弟萩原研二与其同期松田阵平一起的记忆……  风之女神（天使）对战黑色堕天使（路西法），掀起旋风的史上最快（突破极限）战斗推理，即将开战（竞速开始）！",
+      "title": "瘴气营地的青春性事与死亡",
+      "originalTitle": "Teenage Sex and Death at Camp Miasma",
+      "description": "一个虚构的、曾经流行的恐怖电影系列正逐渐失去观众。在多年的草率续集和日渐式微的粉丝基础上，Camp Miasma 杀人狂系列被一位充满热情的年轻酷儿导演接管，以重振这部作品。但当她拜访原电影的女主角——一位如今隐居且充满神秘色彩的女演员时，两位女性陷入了一个充满欲望、恐惧和狂乱的血腥世界。",
       "releaseDate": "2026",
-      "logoPath": "/qtEBYopTWu04RWv9hLQl0EIzLN3.png",
-      "backdropPath": "/zT5S4GNs8Eu2gIkGORoN6yC1uE2.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/vsre1rnZ9mA8Tb4Lejp1UbZ6ca9.jpg",
-      "rating": 5,
-      "voteCount": 9137,
+      "logoPath": "/pPCk6E5gkzwA2J9pc5I4KbWxrMb.png",
+      "backdropPath": "/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/s5QXLOe3UCvfeveI29xDHuTjTgy.jpg",
+      "rating": 6.6,
+      "voteCount": 20235,
       "mediaType": "movie",
-      "genreTitle": "动作",
+      "genreTitle": "喜剧",
       "genreItems": [
         {
-          "id": "28",
-          "title": "动作"
+          "id": "35",
+          "title": "喜剧"
         },
         {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 11.2593,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2376066",
-          "name": "莲井隆弘"
-        }
-      ],
-      "actors": [
-        {
-          "id": "68470",
-          "name": "高山南"
-        },
-        {
-          "id": "186341",
-          "name": "泽城美雪"
-        },
-        {
-          "id": "87582",
-          "name": "山崎和佳奈"
-        },
-        {
-          "id": "40451",
-          "name": "大冢明夫"
-        }
-      ]
-    },
-    {
-      "id": "38586131",
-      "type": "douban",
-      "tmdbId": 1578079,
-      "rank": 40,
-      "title": "多萝西",
-      "originalTitle": "டோரதி",
-      "description": "在一个充斥着有毒男子气概的村庄里，勇于挑战世俗规范的多萝西到来，彻底颠覆了两位多年好友的世界观。",
-      "releaseDate": "2026",
-      "logoPath": "/pWn0B0xvjhL0OEP0owGagCJscst.png",
-      "backdropPath": "/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/gLdyzvD8umqIEngD9vd5H6d6RUj.jpg",
-      "rating": 8,
-      "voteCount": 1677,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
+          "id": "27",
+          "title": "恐怖"
         },
         {
           "id": "10749",
           "title": "爱情"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
         }
       ],
-      "language": "ta",
+      "language": "en",
       "originCountries": [
-        "India"
+        "United Kingdom",
+        "United States"
       ],
-      "popularity": 3.7116,
+      "popularity": 12.9506,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1123763",
-          "name": "Karthik Subbaraj"
+          "id": "1827119",
+          "name": "Jane Schoenbrun"
         }
       ],
       "actors": [
         {
-          "id": "1540756",
-          "name": "Sananth"
+          "id": "2559506",
+          "name": "Hannah Einbinder"
         },
         {
-          "id": "3356248",
-          "name": "Rishikanth"
+          "id": "12214",
+          "name": "吉莲·安德森"
         },
         {
-          "id": "1295762",
-          "name": "珂尔蒂·苏雷什"
+          "id": "3054663",
+          "name": "Amanda Fix"
         },
         {
-          "id": "1489945",
-          "name": "Ramachandran Durairaj"
+          "id": "3706720",
+          "name": "亚瑟·康提"
+        }
+      ]
+    },
+    {
+      "id": "37317907",
+      "type": "douban",
+      "tmdbId": 1400837,
+      "rank": 40,
+      "title": "另一个妈妈",
+      "originalTitle": "Other Mommy",
+      "description": "改编自乔什·马勒曼的小说《屋中异闻》。贝拉与父母生活在关系日渐紧张的家庭中。一天，一个与母亲长相相同的邪恶实体出现，并逐渐威胁到贝拉及其家人的安全。",
+      "releaseDate": "2026",
+      "logoPath": "/2YvTGYPcGZwXWyVPfnR2lBFI3lL.png",
+      "backdropPath": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/7a7gsU774b0zsupvpt8qRPdhif3.jpg",
+      "rating": 5.8,
+      "voteCount": 13188,
+      "mediaType": "movie",
+      "genreTitle": "恐怖",
+      "genreItems": [
+        {
+          "id": "27",
+          "title": "恐怖"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 30.8484,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1129908",
+          "name": "罗布·萨维奇"
+        }
+      ],
+      "actors": [
+        {
+          "id": "83002",
+          "name": "杰西卡·查斯坦"
+        },
+        {
+          "id": "45405",
+          "name": "杰伊·杜普拉斯"
+        },
+        {
+          "id": "3484286",
+          "name": "阿拉贝拉·奥利维娅·克拉克"
+        },
+        {
+          "id": "650",
+          "name": "凯伦·阿兰"
         }
       ]
     }

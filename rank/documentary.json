@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:56:51.361Z",
+  "generatedAt": "2026-12-20T05:55:53.875Z",
   "window": {
-    "start": "2026-12-19",
-    "end": "2026-12-19"
+    "start": "2026-12-20",
+    "end": "2026-12-20"
   },
   "region": {
     "id": "chinese",
@@ -26,11 +26,11 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-19T05:56:51.361Z",
+    "sourceUpdatedAt": "2026-12-20T05:55:53.875Z",
     "requested": 20,
     "matched": 14,
     "unmatched": 6,
-    "fallbackQueries": 28,
+    "fallbackQueries": 31,
     "sourcesFailed": []
   },
   "items": [
@@ -47,7 +47,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2297,
+      "voteCount": 2351,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -62,7 +62,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 3.8749,
+      "popularity": 4.0952,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -86,7 +86,7 @@
       "backdropPath": "/i50h4Gz6e9BMGak5l6gg5qfIjcv.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2Vn1hN6Wa41ShoxgdJngnm4Cktn.jpg",
       "rating": 9.6,
-      "voteCount": 19040,
+      "voteCount": 19073,
       "mediaType": "tv",
       "genreTitle": "真人秀",
       "genreItems": [
@@ -103,7 +103,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 16.9291,
+      "popularity": 17.0878,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -139,13 +139,13 @@
       "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
       "rating": 9.5,
-      "voteCount": 4420,
+      "voteCount": 4439,
       "mediaType": "tv",
       "genreTitle": "",
       "genreItems": [],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.2376,
+      "popularity": 0.2114,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -177,7 +177,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 5.7819,
+      "popularity": 5.6322,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -205,8 +205,8 @@
       "logoPath": "/xr3PHvANCgybJXpz8FGUCA7a2Sx.png",
       "backdropPath": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
-      "rating": 0,
-      "voteCount": 0,
+      "rating": 9.1,
+      "voteCount": 190,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -248,42 +248,43 @@
       ]
     },
     {
-      "id": "39051892",
+      "id": "38508636",
       "type": "douban",
-      "tmdbId": 342631,
-      "rank": 8,
-      "title": "请记得我",
-      "originalTitle": "请记得我",
-      "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
+      "tmdbId": 277640,
+      "rank": 9,
+      "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
+      "originalTitle": "Pompeii: Out of Time with Tom Hiddleston",
+      "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？跟着汤姆·希德勒斯顿重返灾难前的最后一天。结合尖端考古学与历史推演，层层揭开尘封千年的真相。见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
       "releaseDate": "2026",
-      "logoPath": "/9l8DcFQp4NwGuTw1tmllvARIdP6.png",
-      "backdropPath": "",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9qZEG2RpXwNzJPXJI11skLQbMnL.jpg",
-      "rating": 0,
-      "voteCount": 0,
+      "logoPath": "/x5OMugUeHZ1TvxXMu2yFz7sYSa3.png",
+      "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
+      "rating": 7.5,
+      "voteCount": 591,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
         {
           "id": "99",
           "title": "纪录"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
         }
       ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 0.5517,
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 4.6636,
       "searchable": false,
       "searchSites": [],
-      "directors": [
-        {
-          "id": "1206673",
-          "name": "吴克群"
-        }
-      ],
+      "directors": [],
       "actors": [
         {
-          "id": "1206673",
-          "name": "吴克群"
+          "id": "91606",
+          "name": "汤姆·希德勒斯顿"
         }
       ]
     },
@@ -291,7 +292,7 @@
       "id": "38992310",
       "type": "douban",
       "tmdbId": 340215,
-      "rank": 9,
+      "rank": 11,
       "title": "广济沧海",
       "originalTitle": "广济沧海",
       "description": "以广东千年外贸史为线索，上溯汉唐，下至当代，立足广东作为海上丝绸之路发源地和千年外贸窗口的独特地位，以“外贸”为切口，讲述中国开放包容、兼济天下的文明特质。开放的价值不仅在于获利，更在于文明自身的丰富与成长。",
@@ -311,58 +312,17 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.0345,
+      "popularity": 0.1223,
       "searchable": false,
       "searchSites": [],
       "directors": [],
       "actors": []
     },
     {
-      "id": "38508636",
-      "type": "douban",
-      "tmdbId": 277640,
-      "rank": 10,
-      "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
-      "originalTitle": "Pompeii: Out of Time with Tom Hiddleston",
-      "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？跟着汤姆·希德勒斯顿重返灾难前的最后一天。结合尖端考古学与历史推演，层层揭开尘封千年的真相。见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
-      "releaseDate": "2026",
-      "logoPath": "/x5OMugUeHZ1TvxXMu2yFz7sYSa3.png",
-      "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
-      "rating": 7.5,
-      "voteCount": 587,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 4.5736,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "91606",
-          "name": "汤姆·希德勒斯顿"
-        }
-      ]
-    },
-    {
       "id": "37090664",
       "type": "douban",
       "tmdbId": 242201,
-      "rank": 11,
+      "rank": 12,
       "title": "我的美食向导 第二季",
       "originalTitle": "我的美食向导",
       "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
@@ -371,7 +331,7 @@
       "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
       "rating": 7.7,
-      "voteCount": 1548,
+      "voteCount": 1556,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -382,7 +342,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 1.7838,
+      "popularity": 1.8403,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -395,6 +355,46 @@
         {
           "id": "1323172",
           "name": "陈晓卿"
+        }
+      ]
+    },
+    {
+      "id": "39051892",
+      "type": "douban",
+      "tmdbId": 342631,
+      "rank": 13,
+      "title": "请记得我",
+      "originalTitle": "请记得我",
+      "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
+      "releaseDate": "2026",
+      "logoPath": "/9l8DcFQp4NwGuTw1tmllvARIdP6.png",
+      "backdropPath": "",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9qZEG2RpXwNzJPXJI11skLQbMnL.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.3939,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1206673",
+          "name": "吴克群"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1206673",
+          "name": "吴克群"
         }
       ]
     },
@@ -424,7 +424,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 3.8109,
+      "popularity": 3.3583,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -436,50 +436,6 @@
         {
           "id": "2311832",
           "name": "陈龙"
-        }
-      ]
-    },
-    {
-      "id": "38639602",
-      "type": "douban",
-      "tmdbId": 333533,
-      "rank": 16,
-      "title": "马修·派瑞：老友最后的传记",
-      "originalTitle": "The One About Matthew Perry",
-      "description": "这部纪录片剧集通过圈内亲友的讲述，记录了这位备受喜爱的《老友记》演员在好莱坞取得的成功、其直言不讳的倡议，以及令人痛心的离世。",
-      "releaseDate": "2026",
-      "logoPath": "/wNjfHLNJH9BS8mQeboxKCHIg3Wk.png",
-      "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
-      "rating": 7.8,
-      "voteCount": 579,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 4.9221,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "14408",
-          "name": "马修·派瑞"
-        }
-      ],
-      "actors": [
-        {
-          "id": "14408",
-          "name": "马修·派瑞"
         }
       ]
     },
@@ -507,7 +463,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.3611,
+      "popularity": 0.2464,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -516,19 +472,19 @@
       "actors": []
     },
     {
-      "id": "38586438",
+      "id": "37090476",
       "type": "douban",
-      "tmdbId": 331946,
+      "tmdbId": 257765,
       "rank": 18,
-      "title": "美丽的执念",
-      "originalTitle": "A Beautiful Obsession",
-      "description": "这是一部深入记录曼城足球俱乐部横跨两个定义时代赛季的纪实影片。凭借前所未有的独家镜头，影片全程记录了他们遭遇数十年来最大的低谷，并一路绝地反击、重铸辉煌的历程。",
+      "title": "前浪 第二季",
+      "originalTitle": "前浪",
+      "description": "　　《前浪》是上海广播电视台真实传媒与腾讯视频联合打造的系列人文纪录片，总导演范士广（《人间世》团队核心），把镜头对准中国老年群体——用真实的老年人生故事，回应“老龄化”这个时代命题。\n\n1963 年是中国人口学意义上第一次“婴儿潮”（当年出生近三千万人），如今这批人正陆续退休，中国加速进入老龄化社会：60 岁以上人口超 3.2 亿，65 岁以上占 15.87%；创作理念：“无预设故事、无预设人物、无预设结果”——不做宏大答案，沉入具体的人与细节；第一季的终极母题是“我们如何看待老年”，第二季的精神内核是“前浪，也无风雨也无晴”（取自苏轼《定风波》），即历经岁月沉淀后的通透豁达——生命前行的脚步永不停歇。\n\n　　内容覆盖的老年议题：黄昏恋与相亲（不老爱神/爱神普拉斯）、阿尔茨海默症照护（爱人/一次远行）、意定监护（监护人/我在天堂等你）、老年自我实现（明天会更好/母亲写作计划/永不停歇）、独居（根福的心事）、失能照护（洗澡）、家庭债务与代际和解（李源救母记）等。\n\n　　第一季获第 33 届中国电视金鹰奖最佳电视纪录片提名、第 29 届中国电视文艺星光奖提名；其中《明天会更好》获第 29 届亚洲电视大奖最佳摄影奖；第二季开播三集即拿下腾讯视频飙升榜、纪录片热播榜、热搜榜第一。",
       "releaseDate": "2026",
-      "logoPath": "/2wyBGLKcPROI8EXpfUm1lrCgrlI.png",
-      "backdropPath": "/kqaqrGjVthqrK2kcjQEIeDYAAdH.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/sMGr6FeYhA799ZU50r4wjt5HVdV.jpg",
-      "rating": 8.3,
-      "voteCount": 1169,
+      "logoPath": "",
+      "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/deIP8RZEibDJ2iQ6eVIZEW2xT4B.jpg",
+      "rating": 8.6,
+      "voteCount": 1613,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -537,95 +493,99 @@
           "title": "纪录"
         }
       ],
-      "language": "en",
+      "language": "zh",
       "originCountries": [],
-      "popularity": 1.7845,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "17350",
-          "name": "凯文·麦克唐纳"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2013564",
-          "name": "何塞普·瓜迪奥拉"
-        },
-        {
-          "id": "2910734",
-          "name": "埃尔林·哈兰德"
-        },
-        {
-          "id": "3672400",
-          "name": "Phil Foden"
-        },
-        {
-          "id": "3212446",
-          "name": "Kevin de Bruyne"
-        }
-      ]
+      "popularity": 0.41,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": []
     },
     {
-      "id": "38613967",
+      "id": "38639602",
       "type": "douban",
-      "tmdbId": 331616,
-      "rank": 20,
-      "title": "牧师妻之死",
-      "originalTitle": "Death of the Pastor's Wife",
-      "description": "米卡·米勒身上发生了什么？这部纪录片回顾了她前途一片光明的人生、与牧师的有毒婚姻及其死亡的可疑之处。",
+      "tmdbId": 333533,
+      "rank": 19,
+      "title": "马修·派瑞：老友最后的传记",
+      "originalTitle": "The One About Matthew Perry",
+      "description": "这部纪录片剧集通过圈内亲友的讲述，记录了这位备受喜爱的《老友记》演员在好莱坞取得的成功、其直言不讳的倡议，以及令人痛心的离世。",
       "releaseDate": "2026",
-      "logoPath": "/epczGJA42T8Yg7P5f0nQZjMdOET.png",
-      "backdropPath": "/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/5S8gaSgbFnNe3u8DuplqLCvmIux.jpg",
-      "rating": 7.2,
-      "voteCount": 612,
+      "logoPath": "/wNjfHLNJH9BS8mQeboxKCHIg3Wk.png",
+      "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
+      "rating": 7.8,
+      "voteCount": 580,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
         {
           "id": "99",
           "title": "纪录"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 2.1116,
+      "popularity": 5.3173,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1001797",
-          "name": "Julia Willoughby Nason"
+          "id": "14408",
+          "name": "马修·派瑞"
         }
       ],
       "actors": [
         {
-          "id": "6409171",
-          "name": "Mica Miller"
-        },
+          "id": "14408",
+          "name": "马修·派瑞"
+        }
+      ]
+    },
+    {
+      "id": "38553480",
+      "type": "douban",
+      "tmdbId": 329274,
+      "rank": 20,
+      "title": "若泽·穆里尼奥：特立之道",
+      "originalTitle": "MOURINHO",
+      "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
+      "releaseDate": "2026",
+      "logoPath": "/jJO6NfWZsSEe6jZlcPDaj87Hrvg.png",
+      "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
+      "rating": 8.3,
+      "voteCount": 1915,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
         {
-          "id": "6409172",
-          "name": "John-Paul Miller"
-        },
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 4.9988,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
         {
-          "id": "6478838",
-          "name": "Charlotte Korn"
-        },
+          "id": "2880535",
+          "name": "Joe Perlman"
+        }
+      ],
+      "actors": [
         {
-          "id": "6478839",
-          "name": "Bruna Pabon"
+          "id": "1150526",
+          "name": "若泽·穆里尼奥"
         }
       ]
     }

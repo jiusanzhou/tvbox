@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:56:56.709Z",
+  "generatedAt": "2026-12-20T05:55:58.329Z",
   "window": {
-    "start": "2026-12-19",
-    "end": "2026-12-19"
+    "start": "2026-12-20",
+    "end": "2026-12-20"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-19T05:56:56.709Z",
+    "sourceUpdatedAt": "2026-12-20T05:55:58.329Z",
     "requested": 20,
     "matched": 10,
     "unmatched": 0,
@@ -43,11 +43,11 @@
       "originalTitle": "En nombre de otro",
       "description": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
       "releaseDate": "2026",
-      "logoPath": "/bYCqiTIp4580mKkYCZgrdTiDYeD.png",
+      "logoPath": "/mnwKbSfoC8l1ARg0lQ6dAjfiQvX.png",
       "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
       "rating": 8.5,
-      "voteCount": 18235,
+      "voteCount": 22813,
       "mediaType": "movie",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -68,7 +68,7 @@
       "originCountries": [
         "Spain"
       ],
-      "popularity": 168.873,
+      "popularity": 175.2142,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -111,7 +111,7 @@
       "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
       "rating": 8.4,
-      "voteCount": 51428,
+      "voteCount": 52487,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -124,7 +124,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 64.3918,
+      "popularity": 60.968,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -165,7 +165,7 @@
       "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
       "rating": 8.5,
-      "voteCount": 2028,
+      "voteCount": 2141,
       "mediaType": "movie",
       "genreTitle": "奇幻",
       "genreItems": [
@@ -182,7 +182,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 11.4909,
+      "popularity": 11.4926,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -225,7 +225,7 @@
       "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 26484,
+      "voteCount": 27354,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -287,7 +287,7 @@
       "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
       "rating": 8.4,
-      "voteCount": 4491,
+      "voteCount": 4603,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -301,7 +301,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 15.4902,
+      "popularity": 14.1657,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -344,7 +344,7 @@
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "rating": 7.5,
-      "voteCount": 117695,
+      "voteCount": 120334,
       "mediaType": "movie",
       "genreTitle": "恐怖",
       "genreItems": [
@@ -365,7 +365,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 143.6291,
+      "popularity": 134.7982,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -407,8 +407,8 @@
       "logoPath": "/2aymtMFmAIE5ANUM3j7OIY559YQ.png",
       "backdropPath": "/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3FSnVdoKOEI09RoJ4MN6CTWO87F.jpg",
-      "rating": 7.7,
-      "voteCount": 673,
+      "rating": 7.8,
+      "voteCount": 777,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -425,7 +425,7 @@
       "originCountries": [
         "France"
       ],
-      "popularity": 7.5608,
+      "popularity": 6.9992,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -462,11 +462,11 @@
       "originalTitle": "Fatherland",
       "description": "改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。",
       "releaseDate": "2026",
-      "logoPath": "/2aKW3o4GYRjn2W6hXDxHYSpNFzA.png",
+      "logoPath": "/iGBerfd25aglIGBZLK8eNDJlgaC.png",
       "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
       "rating": 7.6,
-      "voteCount": 11317,
+      "voteCount": 11617,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -530,7 +530,7 @@
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "rating": 7.4,
-      "voteCount": 11984,
+      "voteCount": 12294,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -559,8 +559,8 @@
       ],
       "directors": [
         {
-          "id": "566414",
-          "name": "Eleanor Wilson"
+          "id": "1786006",
+          "name": "Alex Huston Fischer"
         }
       ],
       "actors": [
@@ -594,8 +594,8 @@
       "logoPath": "/9ZdLfWtOBf0FIQE6oNv3YRzAxt.png",
       "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
-      "rating": 7.7,
-      "voteCount": 1030,
+      "rating": 7.8,
+      "voteCount": 1252,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -613,7 +613,7 @@
         "United States",
         "Australia"
       ],
-      "popularity": 92.5933,
+      "popularity": 96.2025,
       "searchable": true,
       "searchSites": [
         "guangsu"

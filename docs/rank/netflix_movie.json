@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:56:59.722Z",
+  "generatedAt": "2026-12-20T05:56:02.005Z",
   "window": {
-    "start": "2026-12-19",
-    "end": "2026-12-19"
+    "start": "2026-12-20",
+    "end": "2026-12-20"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-19T05:56:59.722Z",
+    "sourceUpdatedAt": "2026-12-20T05:56:02.005Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -44,8 +44,8 @@
       "logoPath": "/bUPjnsMS64FKVRT0YBJUw0bY4Hm.png",
       "backdropPath": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
-      "rating": 6.14,
-      "voteCount": 182,
+      "rating": 6.165,
+      "voteCount": 197,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -58,7 +58,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 141.2734,
+      "popularity": 116.535,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-13",
@@ -106,7 +106,7 @@
       "backdropPath": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/grYU7HnQYeeVo4XLKqwvrNOAE4S.jpg",
       "rating": 6.784,
-      "voteCount": 8702,
+      "voteCount": 8704,
       "mediaType": "movie",
       "genreTitle": "家庭",
       "genreItems": [
@@ -128,7 +128,7 @@
         "United States",
         "Germany"
       ],
-      "popularity": 39.7321,
+      "popularity": 39.1271,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-13",
@@ -175,8 +175,8 @@
       "logoPath": "/diUllfoka8pXNEHVwDGN5bxw9h5.png",
       "backdropPath": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/tUlyr4AKewH4TCW9afjeYgJXpZl.jpg",
-      "rating": 6.1,
-      "voteCount": 144,
+      "rating": 6.088,
+      "voteCount": 154,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -197,7 +197,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 19.5044,
+      "popularity": 19.4694,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-13",
@@ -244,8 +244,8 @@
       "logoPath": "/ve52FL6sxnHBktOydOZ2UiBL9YV.png",
       "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-      "rating": 7.416,
-      "voteCount": 251,
+      "rating": 7.419,
+      "voteCount": 254,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -321,8 +321,8 @@
       "logoPath": "/hJhsNenJredk8LtU8BtYpDYiW26.png",
       "backdropPath": "/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/iy79rkno03OqpguM7TWUkTupUSA.jpg",
-      "rating": 7.843,
-      "voteCount": 9057,
+      "rating": 7.842,
+      "voteCount": 9063,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -339,7 +339,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 15.775,
+      "popularity": 14.9815,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-13",
@@ -387,7 +387,7 @@
       "backdropPath": "/aH63TQfTFgAT8tYZs0CjDsqfMo2.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ncwNRnd4OmOBMn3ura1olw0bDEI.jpg",
       "rating": 7.978,
-      "voteCount": 6197,
+      "voteCount": 6200,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -405,7 +405,7 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 13.5677,
+      "popularity": 12.8269,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-13",
@@ -452,8 +452,8 @@
       "logoPath": "/cGi48apOp8WolnidaqBhjdpN5pE.png",
       "backdropPath": "/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/kyjjzPqMVlGo2BggtyetZgGBRkw.jpg",
-      "rating": 6.659,
-      "voteCount": 308,
+      "rating": 6.6,
+      "voteCount": 316,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -518,7 +518,7 @@
       "backdropPath": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/40bL9rf34UsinhmlyuiG7OjqPO6.jpg",
       "rating": 7.782,
-      "voteCount": 19773,
+      "voteCount": 19778,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -616,7 +616,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 6.6203,
+      "popularity": 6.4849,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-13",
@@ -664,7 +664,7 @@
       "backdropPath": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7tLVCMnGg0Q3rWlkoBjdKA0S57R.jpg",
       "rating": 8.1,
-      "voteCount": 4082,
+      "voteCount": 4084,
       "mediaType": "movie",
       "genreTitle": "家庭",
       "genreItems": [
@@ -694,7 +694,7 @@
         "Japan",
         "United States"
       ],
-      "popularity": 23.433,
+      "popularity": 23.6747,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-13",
@@ -763,7 +763,7 @@
       "originCountries": [
         "Denmark"
       ],
-      "popularity": 1.8683,
+      "popularity": 2.1097,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
@@ -814,7 +814,7 @@
       ],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.3538,
+      "popularity": 0.3606,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
@@ -861,8 +861,8 @@
       "logoPath": "/x8Bh0O8emaOnQOWFC5HIq8vySFq.png",
       "backdropPath": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-      "rating": 6.587,
-      "voteCount": 46,
+      "rating": 6.563,
+      "voteCount": 48,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -879,7 +879,7 @@
       "originCountries": [
         "Sweden"
       ],
-      "popularity": 28.9273,
+      "popularity": 22.596,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
@@ -926,8 +926,8 @@
       "logoPath": "/eLhHd8KikXip4j56OOZi7aLiy7F.png",
       "backdropPath": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aynC9gZOtwoyZx05l00wYmSxpqc.jpg",
-      "rating": 6.654,
-      "voteCount": 201,
+      "rating": 6.652,
+      "voteCount": 204,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -940,7 +940,7 @@
       "originCountries": [
         "France"
       ],
-      "popularity": 20.0788,
+      "popularity": 16.7017,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
@@ -1005,7 +1005,7 @@
       "originCountries": [
         "Indonesia"
       ],
-      "popularity": 10.063,
+      "popularity": 9.3387,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
@@ -1074,7 +1074,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 2.9856,
+      "popularity": 2.7802,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
@@ -1164,7 +1164,7 @@
         },
         {
           "id": "110498",
-          "name": "Cedric Smith"
+          "name": "塞德里克·史密斯"
         },
         {
           "id": "43257",
@@ -1202,7 +1202,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 11.322,
+      "popularity": 8.3798,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
@@ -1302,8 +1302,8 @@
       "logoPath": "/xnUMCHAUZ8BLoQqjVeR2vZVfijR.png",
       "backdropPath": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "rating": 7.794,
-      "voteCount": 34,
+      "rating": 7.8,
+      "voteCount": 35,
       "mediaType": "movie",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -1324,7 +1324,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 12.632,
+      "popularity": 12.8741,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-13",
