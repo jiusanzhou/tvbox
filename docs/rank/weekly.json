@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:55:58.329Z",
+  "generatedAt": "2026-12-21T06:56:39.311Z",
   "window": {
-    "start": "2026-12-20",
-    "end": "2026-12-20"
+    "start": "2026-12-21",
+    "end": "2026-12-21"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-20T05:55:58.329Z",
+    "sourceUpdatedAt": "2026-12-21T06:56:39.311Z",
     "requested": 20,
     "matched": 10,
     "unmatched": 0,
@@ -47,7 +47,7 @@
       "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
       "rating": 8.5,
-      "voteCount": 22813,
+      "voteCount": 27613,
       "mediaType": "movie",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -82,7 +82,7 @@
       "actors": [
         {
           "id": "87015",
-          "name": "Eduard Fernández"
+          "name": "爱德华·费尔南德斯"
         },
         {
           "id": "82700",
@@ -111,7 +111,7 @@
       "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
       "rating": 8.4,
-      "voteCount": 52487,
+      "voteCount": 53544,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -165,7 +165,7 @@
       "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
       "rating": 8.5,
-      "voteCount": 2141,
+      "voteCount": 2259,
       "mediaType": "movie",
       "genreTitle": "奇幻",
       "genreItems": [
@@ -182,7 +182,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 11.4926,
+      "popularity": 13.2804,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -225,7 +225,7 @@
       "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 27354,
+      "voteCount": 28202,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -244,7 +244,7 @@
         "Sweden",
         "United States"
       ],
-      "popularity": 20.763,
+      "popularity": 23.7475,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -287,7 +287,7 @@
       "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
       "rating": 8.4,
-      "voteCount": 4603,
+      "voteCount": 4696,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -301,7 +301,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 14.1657,
+      "popularity": 13.3082,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -344,7 +344,7 @@
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "rating": 7.5,
-      "voteCount": 120334,
+      "voteCount": 122676,
       "mediaType": "movie",
       "genreTitle": "恐怖",
       "genreItems": [
@@ -365,7 +365,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 134.7982,
+      "popularity": 111.1632,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -408,7 +408,7 @@
       "backdropPath": "/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3FSnVdoKOEI09RoJ4MN6CTWO87F.jpg",
       "rating": 7.8,
-      "voteCount": 777,
+      "voteCount": 865,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -425,7 +425,7 @@
       "originCountries": [
         "France"
       ],
-      "popularity": 6.9992,
+      "popularity": 6.0139,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -466,7 +466,7 @@
       "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
       "rating": 7.6,
-      "voteCount": 11617,
+      "voteCount": 11940,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -487,7 +487,7 @@
         "Italy",
         "United Kingdom"
       ],
-      "popularity": 14.2926,
+      "popularity": 13.8454,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -530,7 +530,7 @@
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "rating": 7.4,
-      "voteCount": 12294,
+      "voteCount": 12562,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -552,15 +552,15 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 26.1691,
+      "popularity": 23.1203,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1786006",
-          "name": "Alex Huston Fischer"
+          "id": "566414",
+          "name": "Eleanor Wilson"
         }
       ],
       "actors": [
@@ -595,7 +595,7 @@
       "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
       "rating": 7.8,
-      "voteCount": 1252,
+      "voteCount": 1462,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -613,7 +613,7 @@
         "United States",
         "Australia"
       ],
-      "popularity": 96.2025,
+      "popularity": 97.8415,
       "searchable": true,
       "searchSites": [
         "guangsu"

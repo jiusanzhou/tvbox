@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:55:38.770Z",
+  "generatedAt": "2026-12-21T06:56:18.310Z",
   "window": {
-    "start": "2026-12-20",
-    "end": "2026-12-20"
+    "start": "2026-12-21",
+    "end": "2026-12-21"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-20T05:55:38.770Z",
+    "sourceUpdatedAt": "2026-12-21T06:56:18.310Z",
     "requested": 20,
     "matched": 18,
     "unmatched": 2,
@@ -47,7 +47,7 @@
       "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
       "rating": 8.5,
-      "voteCount": 25747,
+      "voteCount": 26004,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -64,7 +64,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 53.6387,
+      "popularity": 57.2374,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -107,7 +107,7 @@
       "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
       "rating": 7.5,
-      "voteCount": 16960,
+      "voteCount": 17169,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -124,7 +124,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 54.9979,
+      "popularity": 55.6595,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -186,7 +186,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 73.1905,
+      "popularity": 77.3492,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -229,7 +229,7 @@
       "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
       "rating": 7.8,
-      "voteCount": 949,
+      "voteCount": 1077,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -250,7 +250,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 226.511,
+      "popularity": 213.3336,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -293,7 +293,7 @@
       "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
       "rating": 7.1,
-      "voteCount": 26831,
+      "voteCount": 26921,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -318,7 +318,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 13.1046,
+      "popularity": 12.2143,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -354,7 +354,7 @@
       "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
       "rating": 6.7,
-      "voteCount": 3339,
+      "voteCount": 3425,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -367,7 +367,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 22.947,
+      "popularity": 21.9793,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -398,10 +398,64 @@
       ]
     },
     {
+      "id": "37017952",
+      "type": "douban",
+      "tmdbId": 303630,
+      "rank": 7,
+      "title": "库比蒂诺 第一季",
+      "originalTitle": "Cupertino",
+      "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
+      "releaseDate": "2026",
+      "logoPath": "/hpwW4R8DImgOam8fRb39BoAoBfn.png",
+      "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
+      "rating": 8.6,
+      "voteCount": 1622,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 14.889,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1224549",
+          "name": "Robert King"
+        }
+      ],
+      "actors": [
+        {
+          "id": "450",
+          "name": "麦克·柯尔特"
+        },
+        {
+          "id": "1365769",
+          "name": "瑞秋·凯勒"
+        },
+        {
+          "id": "1454400",
+          "name": "Ella Stiller"
+        },
+        {
+          "id": "1466581",
+          "name": "尼克·多达尼"
+        }
+      ]
+    },
+    {
       "id": "37413245",
       "type": "douban",
       "tmdbId": 299939,
-      "rank": 8,
+      "rank": 9,
       "title": "怪物：丽兹·波顿的故事",
       "originalTitle": "Monster: The Lizzie Borden Story",
       "description": "本季将聚焦丽兹·波顿和一起著名的血腥杀人案，“鹅妈妈童谣”里《丽兹波顿拿起斧头》所渲染的：“丽兹波顿拿起斧头/砍了她爸爸四十下/当她意识到自己做了什么/她砍了她妈妈四十一下。”\n\n波顿居住在19世纪的美国马萨诸塞州，1892年，时年33岁的她被控在家中用斧头谋杀了父亲和继母，场面血腥，而最终她被陪审团认定没有施行此案的体力和头脑，被宣判无罪。这起杀人案件和其判定引发了极大关注，在美国流行文化中也有重要地位，已多次被改编影视。",
@@ -410,7 +464,7 @@
       "backdropPath": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4Uk0MaEEx0bO418rhM7B8gqeFPy.jpg",
       "rating": 7.3,
-      "voteCount": 29010,
+      "voteCount": 29088,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -427,7 +481,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 21.9812,
+      "popularity": 22.8149,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -458,64 +512,10 @@
       ]
     },
     {
-      "id": "37017952",
-      "type": "douban",
-      "tmdbId": 303630,
-      "rank": 9,
-      "title": "库比蒂诺 第一季",
-      "originalTitle": "Cupertino",
-      "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
-      "releaseDate": "2026",
-      "logoPath": "/hpwW4R8DImgOam8fRb39BoAoBfn.png",
-      "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-      "rating": 8.6,
-      "voteCount": 1552,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 14.5105,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1224549",
-          "name": "Robert King"
-        }
-      ],
-      "actors": [
-        {
-          "id": "450",
-          "name": "麦克·柯尔特"
-        },
-        {
-          "id": "1365769",
-          "name": "瑞秋·凯勒"
-        },
-        {
-          "id": "1454400",
-          "name": "Ella Stiller"
-        },
-        {
-          "id": "1466581",
-          "name": "尼克·多达尼"
-        }
-      ]
-    },
-    {
       "id": "35857367",
       "type": "douban",
       "tmdbId": 287296,
-      "rank": 11,
+      "rank": 10,
       "title": "蜜谍",
       "originalTitle": "Honey",
       "description": "1982年，东柏林。24岁的Martha是英国军情六处的一名深度卧底特工。身处敌营，时刻面临身份暴露的威胁，她竭力躲避斯塔西柏林办公室反间谍部门新任负责人Friedrich的追查，而此人专门负责打击英国目标。Martha发现自己在Friedrich与鲁莽傲慢又极具魅力的中情局特工Aaron Neeland（伪装成Kurt Fischer）之间进退两难，她被这场冷战三人行中的欲望蒙蔽了双眼。",
@@ -524,7 +524,7 @@
       "backdropPath": "/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
       "rating": 7.3,
-      "voteCount": 1408,
+      "voteCount": 1475,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -541,7 +541,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 12.4896,
+      "popularity": 12.0009,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -584,7 +584,7 @@
       "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
       "rating": 9.1,
-      "voteCount": 7518,
+      "voteCount": 7581,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -601,7 +601,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 31.6762,
+      "popularity": 31.8598,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -628,68 +628,10 @@
       ]
     },
     {
-      "id": "37515496",
-      "type": "douban",
-      "tmdbId": 244447,
-      "rank": 13,
-      "title": "狩猎之妻 第二季",
-      "originalTitle": "The Hunting Wives",
-      "description": "改编自美国作家梅·科布的同名小说。苏菲和家人从波士顿搬到德克萨斯州，在那里结识了一位魅力十足的富有名媛。两人关系日渐亲密，苏菲逐渐沉迷于欲望、诱惑与谋杀交织的危险世界。",
-      "releaseDate": "2026",
-      "logoPath": "/z83UDjkm78Witbl3IYa5w2qcgD5.png",
-      "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
-      "rating": 7.9,
-      "voteCount": 1683,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 44.6867,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1100726",
-          "name": "Rebecca Perry Cutter"
-        }
-      ],
-      "actors": [
-        {
-          "id": "29221",
-          "name": "布列塔尼·斯诺"
-        },
-        {
-          "id": "50463",
-          "name": "玛琳·阿克曼"
-        },
-        {
-          "id": "109151",
-          "name": "杰米·雷·纽曼"
-        },
-        {
-          "id": "1284084",
-          "name": "伊万·乔尼凯特"
-        }
-      ]
-    },
-    {
       "id": "37344496",
       "type": "douban",
       "tmdbId": 81723,
-      "rank": 14,
+      "rank": 13,
       "title": "镀金时代 第四季",
       "originalTitle": "The Gilded Age",
       "description": "年轻的玛丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交争斗中。",
@@ -698,7 +640,7 @@
       "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
       "rating": 8.5,
-      "voteCount": 1127,
+      "voteCount": 1237,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -712,7 +654,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 85.1451,
+      "popularity": 79.3018,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -746,7 +688,7 @@
       "id": "38351748",
       "type": "douban",
       "tmdbId": 261317,
-      "rank": 15,
+      "rank": 14,
       "title": "槲寄生谋杀案 第三季",
       "originalTitle": "Mistletoe Murders",
       "description": "《槲寄生谋杀案》是由Hallmark+制作的惊悚犯罪剧集，讲述当圣诞礼品店老板艾米丽·莱恩调查当地一起树木农场的谋杀案时，她的侦探技能受到了考验。尽管山姆·威尔纳警探对艾米丽的感情越来越深，但一块有毒的饼干却将她与犯罪联系起来，而艾米莉神秘的过去也让人怀疑她调查谋杀案的真正动机。",
@@ -755,7 +697,7 @@
       "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
       "rating": 7.5,
-      "voteCount": 851,
+      "voteCount": 899,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -773,7 +715,7 @@
         "Canada",
         "United States"
       ],
-      "popularity": 18.2339,
+      "popularity": 19.0592,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -802,123 +744,60 @@
       ]
     },
     {
-      "id": "37141950",
+      "id": "37515496",
       "type": "douban",
-      "tmdbId": 218347,
-      "rank": 16,
-      "title": "甜豌豆 第二季",
-      "originalTitle": "Sweetpea",
-      "description": "改编自英国作家 C.J.斯库斯的同名小说。瑞安农·刘易斯是一个不起眼的职场女性，长期遭受忽视与欺凌。父亲去世、昔日校园霸凌者重返生活后，她终于突破忍耐的极限，开始以暴力宣泄积压已久的愤怒，人生也逐渐失控。",
+      "tmdbId": 244447,
+      "rank": 15,
+      "title": "狩猎之妻 第二季",
+      "originalTitle": "The Hunting Wives",
+      "description": "改编自美国作家梅·科布的同名小说。苏菲和家人从波士顿搬到德克萨斯州，在那里结识了一位魅力十足的富有名媛。两人关系日渐亲密，苏菲逐渐沉迷于欲望、诱惑与谋杀交织的危险世界。",
       "releaseDate": "2026",
-      "logoPath": "/ONiZkBmX9EpHVUQEIMDI21Dx5c.png",
-      "backdropPath": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8yH87Z3BVToXldt7hSFnnJVu6Fv.jpg",
-      "rating": 7.4,
-      "voteCount": 1351,
+      "logoPath": "/z83UDjkm78Witbl3IYa5w2qcgD5.png",
+      "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
+      "rating": 7.9,
+      "voteCount": 1735,
       "mediaType": "tv",
-      "genreTitle": "喜剧",
+      "genreTitle": "剧情",
       "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
         {
           "id": "18",
           "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom"
-      ],
-      "popularity": 20.4101,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2243955",
-          "name": "Kirstie Swain"
-        }
-      ],
-      "actors": [
-        {
-          "id": "989325",
-          "name": "艾拉·珀内尔"
         },
-        {
-          "id": "2021396",
-          "name": "Jon Pointing"
-        },
-        {
-          "id": "1826549",
-          "name": "Calam Lynch"
-        },
-        {
-          "id": "3555",
-          "name": "Jeremy Swift"
-        }
-      ]
-    },
-    {
-      "id": "37083974",
-      "type": "douban",
-      "tmdbId": 288673,
-      "rank": 17,
-      "title": "魔女嘉莉 第一季",
-      "originalTitle": "Carrie",
-      "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
-      "releaseDate": "2026",
-      "logoPath": "/usZ7hfwVvWMYKqt2PDWXJecgsU5.png",
-      "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
-      "rating": 7.8,
-      "voteCount": 18133,
-      "mediaType": "tv",
-      "genreTitle": "悬疑",
-      "genreItems": [
         {
           "id": "9648",
           "title": "悬疑"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
         }
       ],
       "language": "en",
       "originCountries": [
-        "United States",
-        "Canada"
+        "United States"
       ],
-      "popularity": 18.8308,
+      "popularity": 43.9201,
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "551463",
-          "name": "迈克·弗拉纳根"
+          "id": "1100726",
+          "name": "Rebecca Perry Cutter"
         }
       ],
       "actors": [
         {
-          "id": "1524215",
-          "name": "莎莫·H·豪威尔"
+          "id": "29221",
+          "name": "布列塔尼·斯诺"
         },
         {
-          "id": "1331981",
-          "name": "萨曼莎·斯洛扬"
+          "id": "50463",
+          "name": "玛琳·阿克曼"
         },
         {
-          "id": "1537084",
-          "name": "斯艾娜·阿古顿"
+          "id": "109151",
+          "name": "杰米·雷·纽曼"
         },
         {
-          "id": "1442054",
-          "name": "Alison Thornton"
+          "id": "1284084",
+          "name": "伊万·乔尼凯特"
         }
       ]
     },
@@ -926,7 +805,7 @@
       "id": "35674172",
       "type": "douban",
       "tmdbId": 171802,
-      "rank": 18,
+      "rank": 16,
       "title": "银翼杀手2099",
       "originalTitle": "Blade Runner 2099",
       "description": "科拉曾是一名逃亡者，后成为\"银翼杀手\"；她与命不久矣的复制人奥尔文联手，在重获新生的洛杉矶城中追捕一名逃亡者。在此过程中，她们揭开了一个足以摧毁这座脆弱城市的真相。",
@@ -934,8 +813,8 @@
       "logoPath": "/42Z9N5UrcqnbhpZuKD9TmDD0Z7C.png",
       "backdropPath": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/q3n6nEjq433I1OE64ZYkAvCqlKO.jpg",
-      "rating": 6.5,
-      "voteCount": 3333,
+      "rating": 6.6,
+      "voteCount": 3380,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -952,7 +831,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 39.2804,
+      "popularity": 37.4486,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -986,7 +865,7 @@
       "id": "36283032",
       "type": "douban",
       "tmdbId": 208929,
-      "rank": 19,
+      "rank": 17,
       "title": "蓝色星球 第三季",
       "originalTitle": "Blue Planet III",
       "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
@@ -995,7 +874,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2351,
+      "voteCount": 2390,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -1010,7 +889,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 4.0952,
+      "popularity": 4.0806,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -1018,6 +897,127 @@
         {
           "id": "86543",
           "name": "大卫·爱登堡"
+        }
+      ]
+    },
+    {
+      "id": "37141950",
+      "type": "douban",
+      "tmdbId": 218347,
+      "rank": 18,
+      "title": "甜豌豆 第二季",
+      "originalTitle": "Sweetpea",
+      "description": "改编自英国作家 C.J.斯库斯的同名小说。瑞安农·刘易斯是一个不起眼的职场女性，长期遭受忽视与欺凌。父亲去世、昔日校园霸凌者重返生活后，她终于突破忍耐的极限，开始以暴力宣泄积压已久的愤怒，人生也逐渐失控。",
+      "releaseDate": "2026",
+      "logoPath": "/ONiZkBmX9EpHVUQEIMDI21Dx5c.png",
+      "backdropPath": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8yH87Z3BVToXldt7hSFnnJVu6Fv.jpg",
+      "rating": 7.4,
+      "voteCount": 1381,
+      "mediaType": "tv",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 20.0161,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "2243955",
+          "name": "Kirstie Swain"
+        }
+      ],
+      "actors": [
+        {
+          "id": "989325",
+          "name": "艾拉·珀内尔"
+        },
+        {
+          "id": "2021396",
+          "name": "Jon Pointing"
+        },
+        {
+          "id": "1826549",
+          "name": "Calam Lynch"
+        },
+        {
+          "id": "3555",
+          "name": "Jeremy Swift"
+        }
+      ]
+    },
+    {
+      "id": "37083974",
+      "type": "douban",
+      "tmdbId": 288673,
+      "rank": 19,
+      "title": "魔女嘉莉 第一季",
+      "originalTitle": "Carrie",
+      "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
+      "releaseDate": "2026",
+      "logoPath": "/usZ7hfwVvWMYKqt2PDWXJecgsU5.png",
+      "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
+      "rating": 7.8,
+      "voteCount": 18173,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Canada"
+      ],
+      "popularity": 19.8728,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "551463",
+          "name": "迈克·弗拉纳根"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1524215",
+          "name": "莎莫·H·豪威尔"
+        },
+        {
+          "id": "1331981",
+          "name": "萨曼莎·斯洛扬"
+        },
+        {
+          "id": "1537084",
+          "name": "斯艾娜·阿古顿"
+        },
+        {
+          "id": "1442054",
+          "name": "Alison Thornton"
         }
       ]
     },
@@ -1034,7 +1034,7 @@
       "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
       "rating": 9.1,
-      "voteCount": 1274,
+      "voteCount": 1301,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -1055,11 +1055,9 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 117.6374,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
+      "popularity": 129.8036,
+      "searchable": false,
+      "searchSites": [],
       "directors": [
         {
           "id": "1212409",
