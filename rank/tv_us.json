@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T06:56:18.310Z",
+  "generatedAt": "2026-12-22T07:21:02.291Z",
   "window": {
-    "start": "2026-12-21",
-    "end": "2026-12-21"
+    "start": "2026-12-22",
+    "end": "2026-12-22"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-21T06:56:18.310Z",
+    "sourceUpdatedAt": "2026-12-22T07:21:02.291Z",
     "requested": 20,
     "matched": 18,
     "unmatched": 2,
@@ -47,7 +47,7 @@
       "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
       "rating": 8.5,
-      "voteCount": 26004,
+      "voteCount": 26185,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -64,7 +64,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 57.2374,
+      "popularity": 54.3049,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -107,7 +107,7 @@
       "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
       "rating": 7.5,
-      "voteCount": 17169,
+      "voteCount": 17341,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -124,7 +124,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 55.6595,
+      "popularity": 53.405,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -186,7 +186,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 77.3492,
+      "popularity": 86.005,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -217,10 +217,67 @@
       ]
     },
     {
+      "id": "37344496",
+      "type": "douban",
+      "tmdbId": 81723,
+      "rank": 4,
+      "title": "镀金时代 第四季",
+      "originalTitle": "The Gilded Age",
+      "description": "年轻的玛丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交争斗中。",
+      "releaseDate": "2026",
+      "logoPath": "/587nfTtVtNQynuc2HJNS9NdHq70.png",
+      "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
+      "rating": 8.4,
+      "voteCount": 1834,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "United Kingdom"
+      ],
+      "popularity": 128.1521,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "10747",
+          "name": "朱利安·费罗斯"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1308445",
+          "name": "凯莉·库恩"
+        },
+        {
+          "id": "937913",
+          "name": "摩根·斯佩克特"
+        },
+        {
+          "id": "2527631",
+          "name": "Louisa Jacobson"
+        },
+        {
+          "id": "1631771",
+          "name": "Denée Benton"
+        }
+      ]
+    },
+    {
       "id": "37292996",
       "type": "douban",
       "tmdbId": 153312,
-      "rank": 4,
+      "rank": 5,
       "title": "塔尔萨之王 第四季",
       "originalTitle": "Tulsa King",
       "description": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
@@ -229,7 +286,7 @@
       "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
       "rating": 7.8,
-      "voteCount": 1077,
+      "voteCount": 1176,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -250,7 +307,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 213.3336,
+      "popularity": 205.1588,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -284,7 +341,7 @@
       "id": "36689816",
       "type": "douban",
       "tmdbId": 313346,
-      "rank": 5,
+      "rank": 6,
       "title": "流人 第六季",
       "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
       "description": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、被作为杀人机器培养长大的暗杀者——全都是些背负着无法轻易抹去创伤的人。即便如此，雷恩也毫不否定她们的过去和伤痛，坦率而开朗地接纳了她们。故事的舞台，是一个连乌兹冲锋枪、弹珠机甚至黑道都存在的另类奇幻世界。然而在这个世界里，越是依赖便利的科学技术，魔力就会越低，冒险者也会变得越弱。拥有智慧的凶恶怪物横行霸道，在地下社会，法外狂徒们赤裸裸地展现出欲望与野心，各种阴谋与策略交织。在这个理想与正义被轻易践踏的世界中，冒险者们仅以自己的魔力和信念为武器奋战到底。这是一个失去归宿的人们，自己去抓住生存方式的故事。雷恩和同伴们破天荒且随心所欲的第二人生，现在开始了！！",
@@ -293,7 +350,7 @@
       "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
       "rating": 7.1,
-      "voteCount": 26921,
+      "voteCount": 26992,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -318,7 +375,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 12.2143,
+      "popularity": 12.2139,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -345,7 +402,7 @@
       "id": "37070173",
       "type": "douban",
       "tmdbId": 288672,
-      "rank": 6,
+      "rank": 7,
       "title": "傲慢与偏见",
       "originalTitle": "Pride and Prejudice",
       "description": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
@@ -354,7 +411,7 @@
       "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
       "rating": 6.7,
-      "voteCount": 3425,
+      "voteCount": 3483,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -367,7 +424,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 21.9793,
+      "popularity": 21.1121,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -401,7 +458,7 @@
       "id": "37017952",
       "type": "douban",
       "tmdbId": 303630,
-      "rank": 7,
+      "rank": 8,
       "title": "库比蒂诺 第一季",
       "originalTitle": "Cupertino",
       "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
@@ -410,7 +467,7 @@
       "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
       "rating": 8.6,
-      "voteCount": 1622,
+      "voteCount": 1688,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -423,7 +480,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 14.889,
+      "popularity": 14.956,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -464,7 +521,7 @@
       "backdropPath": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4Uk0MaEEx0bO418rhM7B8gqeFPy.jpg",
       "rating": 7.3,
-      "voteCount": 29088,
+      "voteCount": 29149,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -481,7 +538,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 22.8149,
+      "popularity": 21.3602,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -515,7 +572,7 @@
       "id": "35857367",
       "type": "douban",
       "tmdbId": 287296,
-      "rank": 10,
+      "rank": 11,
       "title": "蜜谍",
       "originalTitle": "Honey",
       "description": "1982年，东柏林。24岁的Martha是英国军情六处的一名深度卧底特工。身处敌营，时刻面临身份暴露的威胁，她竭力躲避斯塔西柏林办公室反间谍部门新任负责人Friedrich的追查，而此人专门负责打击英国目标。Martha发现自己在Friedrich与鲁莽傲慢又极具魅力的中情局特工Aaron Neeland（伪装成Kurt Fischer）之间进退两难，她被这场冷战三人行中的欲望蒙蔽了双眼。",
@@ -524,7 +581,7 @@
       "backdropPath": "/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
       "rating": 7.3,
-      "voteCount": 1475,
+      "voteCount": 1518,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -541,7 +598,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 12.0009,
+      "popularity": 11.8043,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -584,7 +641,7 @@
       "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
       "rating": 9.1,
-      "voteCount": 7581,
+      "voteCount": 7636,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -601,7 +658,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 31.8598,
+      "popularity": 29.7015,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -628,63 +685,6 @@
       ]
     },
     {
-      "id": "37344496",
-      "type": "douban",
-      "tmdbId": 81723,
-      "rank": 13,
-      "title": "镀金时代 第四季",
-      "originalTitle": "The Gilded Age",
-      "description": "年轻的玛丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交争斗中。",
-      "releaseDate": "2026",
-      "logoPath": "/587nfTtVtNQynuc2HJNS9NdHq70.png",
-      "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
-      "rating": 8.5,
-      "voteCount": 1237,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States",
-        "United Kingdom"
-      ],
-      "popularity": 79.3018,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "10747",
-          "name": "朱利安·费罗斯"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1308445",
-          "name": "凯莉·库恩"
-        },
-        {
-          "id": "937913",
-          "name": "摩根·斯佩克特"
-        },
-        {
-          "id": "2527631",
-          "name": "Louisa Jacobson"
-        },
-        {
-          "id": "1631771",
-          "name": "Denée Benton"
-        }
-      ]
-    },
-    {
       "id": "38351748",
       "type": "douban",
       "tmdbId": 261317,
@@ -697,7 +697,7 @@
       "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
       "rating": 7.5,
-      "voteCount": 899,
+      "voteCount": 939,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -715,7 +715,7 @@
         "Canada",
         "United States"
       ],
-      "popularity": 19.0592,
+      "popularity": 17.9307,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -756,7 +756,7 @@
       "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
       "rating": 7.9,
-      "voteCount": 1735,
+      "voteCount": 1782,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -773,7 +773,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 43.9201,
+      "popularity": 41.8816,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -802,10 +802,112 @@
       ]
     },
     {
+      "id": "36283032",
+      "type": "douban",
+      "tmdbId": 208929,
+      "rank": 16,
+      "title": "蓝色星球 第三季",
+      "originalTitle": "Blue Planet III",
+      "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
+      "releaseDate": "2026",
+      "logoPath": "/fSbIr0GOzs5dCJPOSm22z0fDq1E.png",
+      "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
+      "rating": 9.5,
+      "voteCount": 2426,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "Germany",
+        "France"
+      ],
+      "popularity": 3.8096,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "86543",
+          "name": "大卫·爱登堡"
+        }
+      ]
+    },
+    {
+      "id": "37083974",
+      "type": "douban",
+      "tmdbId": 288673,
+      "rank": 17,
+      "title": "魔女嘉莉 第一季",
+      "originalTitle": "Carrie",
+      "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
+      "releaseDate": "2026",
+      "logoPath": "/usZ7hfwVvWMYKqt2PDWXJecgsU5.png",
+      "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
+      "rating": 7.8,
+      "voteCount": 18203,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Canada"
+      ],
+      "popularity": 18.6678,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "551463",
+          "name": "迈克·弗拉纳根"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1524215",
+          "name": "莎莫·H·豪威尔"
+        },
+        {
+          "id": "1331981",
+          "name": "萨曼莎·斯洛扬"
+        },
+        {
+          "id": "1537084",
+          "name": "斯艾娜·阿古顿"
+        },
+        {
+          "id": "1442054",
+          "name": "Alison Thornton"
+        }
+      ]
+    },
+    {
       "id": "35674172",
       "type": "douban",
       "tmdbId": 171802,
-      "rank": 16,
+      "rank": 18,
       "title": "银翼杀手2099",
       "originalTitle": "Blade Runner 2099",
       "description": "科拉曾是一名逃亡者，后成为\"银翼杀手\"；她与命不久矣的复制人奥尔文联手，在重获新生的洛杉矶城中追捕一名逃亡者。在此过程中，她们揭开了一个足以摧毁这座脆弱城市的真相。",
@@ -814,7 +916,7 @@
       "backdropPath": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/q3n6nEjq433I1OE64ZYkAvCqlKO.jpg",
       "rating": 6.6,
-      "voteCount": 3380,
+      "voteCount": 3410,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -831,7 +933,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 37.4486,
+      "popularity": 36.7997,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -862,41 +964,60 @@
       ]
     },
     {
-      "id": "36283032",
+      "id": "36801678",
       "type": "douban",
-      "tmdbId": 208929,
-      "rank": 17,
-      "title": "蓝色星球 第三季",
-      "originalTitle": "Blue Planet III",
-      "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
+      "tmdbId": 84773,
+      "rank": 19,
+      "title": "指环王：力量之戒 第三季",
+      "originalTitle": "The Lord of the Rings: The Rings of Power",
+      "description": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到地图的最边缘，这些领土和角色将联手创造传奇，即使他们不在人世后仍流芳百世。\n\n本剧设定在托尔金的《霍比特人》和《指环王》事件前的数千年，将带领观众回到那个年代。",
       "releaseDate": "2026",
-      "logoPath": "/fSbIr0GOzs5dCJPOSm22z0fDq1E.png",
-      "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
-      "rating": 9.5,
-      "voteCount": 2390,
+      "logoPath": "/oELDFkdAgU0rHmRHprAMBnBTddD.png",
+      "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
+      "rating": 7.4,
+      "voteCount": 2989,
       "mediaType": "tv",
-      "genreTitle": "纪录",
+      "genreTitle": "动作冒险",
       "genreItems": [
         {
-          "id": "99",
-          "title": "纪录"
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
         }
       ],
       "language": "en",
       "originCountries": [
-        "United Kingdom",
-        "Germany",
-        "France"
+        "United States"
       ],
-      "popularity": 4.0806,
+      "popularity": 103.4288,
       "searchable": false,
       "searchSites": [],
-      "directors": [],
+      "directors": [
+        {
+          "id": "1276960",
+          "name": "帕特里克·麦凯"
+        }
+      ],
       "actors": [
         {
-          "id": "86543",
-          "name": "大卫·爱登堡"
+          "id": "2309879",
+          "name": "查理·维克斯"
+        },
+        {
+          "id": "1321628",
+          "name": "莫菲德·克拉克"
+        },
+        {
+          "id": "1648346",
+          "name": "罗伯特·阿拉马约"
+        },
+        {
+          "id": "1274938",
+          "name": "欧文·亚瑟"
         }
       ]
     },
@@ -904,7 +1025,7 @@
       "id": "37141950",
       "type": "douban",
       "tmdbId": 218347,
-      "rank": 18,
+      "rank": 20,
       "title": "甜豌豆 第二季",
       "originalTitle": "Sweetpea",
       "description": "改编自英国作家 C.J.斯库斯的同名小说。瑞安农·刘易斯是一个不起眼的职场女性，长期遭受忽视与欺凌。父亲去世、昔日校园霸凌者重返生活后，她终于突破忍耐的极限，开始以暴力宣泄积压已久的愤怒，人生也逐渐失控。",
@@ -913,7 +1034,7 @@
       "backdropPath": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8yH87Z3BVToXldt7hSFnnJVu6Fv.jpg",
       "rating": 7.4,
-      "voteCount": 1381,
+      "voteCount": 1403,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -930,7 +1051,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 20.0161,
+      "popularity": 19.5652,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -955,131 +1076,6 @@
         {
           "id": "3555",
           "name": "Jeremy Swift"
-        }
-      ]
-    },
-    {
-      "id": "37083974",
-      "type": "douban",
-      "tmdbId": 288673,
-      "rank": 19,
-      "title": "魔女嘉莉 第一季",
-      "originalTitle": "Carrie",
-      "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
-      "releaseDate": "2026",
-      "logoPath": "/usZ7hfwVvWMYKqt2PDWXJecgsU5.png",
-      "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
-      "rating": 7.8,
-      "voteCount": 18173,
-      "mediaType": "tv",
-      "genreTitle": "悬疑",
-      "genreItems": [
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States",
-        "Canada"
-      ],
-      "popularity": 19.8728,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "551463",
-          "name": "迈克·弗拉纳根"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1524215",
-          "name": "莎莫·H·豪威尔"
-        },
-        {
-          "id": "1331981",
-          "name": "萨曼莎·斯洛扬"
-        },
-        {
-          "id": "1537084",
-          "name": "斯艾娜·阿古顿"
-        },
-        {
-          "id": "1442054",
-          "name": "Alison Thornton"
-        }
-      ]
-    },
-    {
-      "id": "37412992",
-      "type": "douban",
-      "tmdbId": 259909,
-      "rank": 20,
-      "title": "嗜血法医：杀魔复生 第二季",
-      "originalTitle": "Dexter: Resurrection",
-      "description": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
-      "releaseDate": "2026",
-      "logoPath": "/jmtXzZeiJwzJsmW4UvCNcZvDEPp.png",
-      "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
-      "rating": 9.1,
-      "voteCount": 1301,
-      "mediaType": "tv",
-      "genreTitle": "犯罪",
-      "genreItems": [
-        {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 129.8036,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1212409",
-          "name": "克莱德·菲利普斯"
-        }
-      ],
-      "actors": [
-        {
-          "id": "53820",
-          "name": "迈克尔·C·豪尔"
-        },
-        {
-          "id": "139",
-          "name": "乌玛·瑟曼"
-        },
-        {
-          "id": "2638213",
-          "name": "Jack Alcott"
-        },
-        {
-          "id": "221018",
-          "name": "丹·史蒂文斯"
         }
       ]
     }

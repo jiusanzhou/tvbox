@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T06:56:34.314Z",
+  "generatedAt": "2026-12-22T07:21:30.439Z",
   "window": {
-    "start": "2026-12-21",
-    "end": "2026-12-21"
+    "start": "2026-12-22",
+    "end": "2026-12-22"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-21T06:56:34.314Z",
+    "sourceUpdatedAt": "2026-12-22T07:21:30.439Z",
     "requested": 20,
     "matched": 14,
     "unmatched": 6,
@@ -38,7 +38,7 @@
       "id": "36283032",
       "type": "douban",
       "tmdbId": 208929,
-      "rank": 2,
+      "rank": 1,
       "title": "蓝色星球 第三季",
       "originalTitle": "Blue Planet III",
       "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
@@ -47,7 +47,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2390,
+      "voteCount": 2426,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -62,7 +62,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 4.0806,
+      "popularity": 3.8096,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -86,65 +86,23 @@
       "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
       "rating": 9.5,
-      "voteCount": 4469,
+      "voteCount": 4486,
       "mediaType": "tv",
       "genreTitle": "",
       "genreItems": [],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.206,
+      "popularity": 0.2792,
       "searchable": false,
       "searchSites": [],
       "directors": [],
       "actors": []
     },
     {
-      "id": "36559386",
-      "type": "douban",
-      "tmdbId": 81139,
-      "rank": 5,
-      "title": "人生一串 第四季",
-      "originalTitle": "人生一串",
-      "description": "展现全国各地独具特色的烧烤文化为主题，涉及近30个城市的500多家传奇烧烤摊。与以往的烧烤节目不同，《人生一串》极具市井气息，把镜头从庙堂拉至寻常摊铺，真实地去展现烧烤的乐天内涵与江湖风味。",
-      "releaseDate": "2026",
-      "logoPath": "/sSuE5UTqNioCEt9WdH4d5ZgGJbu.png",
-      "backdropPath": "/FXmuQIFSyyjJ9pg7827RvJ2wH2.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/sxTIGMnQ4YFxp9FGAQfcnNi9Cm0.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 5.3512,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2415604",
-          "name": "陈英杰"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2415604",
-          "name": "陈英杰"
-        }
-      ]
-    },
-    {
       "id": "39110075",
       "type": "douban",
       "tmdbId": 345397,
-      "rank": 6,
+      "rank": 5,
       "title": "一支叫西班牙的球队：世界冠军",
       "originalTitle": "Un equipo llamado España: Campeones del mundo 2026",
       "description": "西班牙队出征2026年世界杯，目标只有一个：夺取队史第二座世界杯冠军奖杯。在一个多月的时间里，我们深入幕后，全程跟拍路易斯·德拉富恩特及其麾下的26名球员；我们得以进入更衣室，捕捉那些不为人知的关键瞬间——正是这些时刻，将决定他们本届世界杯的征程。这是一段充满紧张感、压力与重大抉择的旅程，最终指向一场梦寐以求的决赛：对阵阿根廷队。",
@@ -153,7 +111,7 @@
       "backdropPath": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
       "rating": 9,
-      "voteCount": 203,
+      "voteCount": 219,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -166,7 +124,7 @@
       "originCountries": [
         "Spain"
       ],
-      "popularity": 5.3648,
+      "popularity": 5.1555,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -195,6 +153,48 @@
       ]
     },
     {
+      "id": "36559386",
+      "type": "douban",
+      "tmdbId": 81139,
+      "rank": 6,
+      "title": "人生一串 第四季",
+      "originalTitle": "人生一串",
+      "description": "展现全国各地独具特色的烧烤文化为主题，涉及近30个城市的500多家传奇烧烤摊。与以往的烧烤节目不同，《人生一串》极具市井气息，把镜头从庙堂拉至寻常摊铺，真实地去展现烧烤的乐天内涵与江湖风味。",
+      "releaseDate": "2026",
+      "logoPath": "/sSuE5UTqNioCEt9WdH4d5ZgGJbu.png",
+      "backdropPath": "/FXmuQIFSyyjJ9pg7827RvJ2wH2.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/sxTIGMnQ4YFxp9FGAQfcnNi9Cm0.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 5.186,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "2415604",
+          "name": "陈英杰"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2415604",
+          "name": "陈英杰"
+        }
+      ]
+    },
+    {
       "id": "37090664",
       "type": "douban",
       "tmdbId": 242201,
@@ -207,7 +207,7 @@
       "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
       "rating": 7.7,
-      "voteCount": 1569,
+      "voteCount": 1581,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -218,7 +218,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 1.8403,
+      "popularity": 1.6679,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -260,7 +260,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 3.5729,
+      "popularity": 3.4492,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -279,7 +279,7 @@
       "id": "38508636",
       "type": "douban",
       "tmdbId": 277640,
-      "rank": 11,
+      "rank": 12,
       "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
       "originalTitle": "Pompeii: Out of Time with Tom Hiddleston",
       "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？跟着汤姆·希德勒斯顿重返灾难前的最后一天。结合尖端考古学与历史推演，层层揭开尘封千年的真相。见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
@@ -288,7 +288,7 @@
       "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
       "rating": 7.5,
-      "voteCount": 595,
+      "voteCount": 598,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -305,7 +305,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 4.4723,
+      "popularity": 4.244,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -340,7 +340,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.1151,
+      "popularity": 0.1041,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -370,7 +370,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.3558,
+      "popularity": 0.2854,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -399,7 +399,7 @@
       "backdropPath": "/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/bHyUKbN8My4burTpJkls5IPNKYK.jpg",
       "rating": 8.4,
-      "voteCount": 294,
+      "voteCount": 296,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -412,7 +412,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 4.586,
+      "popularity": 4.5811,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -441,7 +441,7 @@
       "id": "38553480",
       "type": "douban",
       "tmdbId": 329274,
-      "rank": 16,
+      "rank": 17,
       "title": "若泽·穆里尼奥：特立之道",
       "originalTitle": "MOURINHO",
       "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
@@ -450,7 +450,7 @@
       "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
       "rating": 8.3,
-      "voteCount": 1916,
+      "voteCount": 1917,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -463,7 +463,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 5.6064,
+      "popularity": 5.3124,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -494,7 +494,7 @@
       "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/deIP8RZEibDJ2iQ6eVIZEW2xT4B.jpg",
       "rating": 8.6,
-      "voteCount": 1613,
+      "voteCount": 1616,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -505,7 +505,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.3339,
+      "popularity": 0.3837,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -537,7 +537,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 3.9653,
+      "popularity": 4.2697,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -549,46 +549,62 @@
       ]
     },
     {
-      "id": "38639602",
+      "id": "38613967",
       "type": "douban",
-      "tmdbId": 333533,
+      "tmdbId": 331616,
       "rank": 20,
-      "title": "马修·派瑞：老友最后的传记",
-      "originalTitle": "The One About Matthew Perry",
-      "description": "这部纪录片剧集通过圈内亲友的讲述，记录了这位备受喜爱的《老友记》演员在好莱坞取得的成功、其直言不讳的倡议，以及令人痛心的离世。",
+      "title": "牧师妻之死",
+      "originalTitle": "Death of the Pastor's Wife",
+      "description": "米卡·米勒身上发生了什么？这部纪录片回顾了她前途一片光明的人生、与牧师的有毒婚姻及其死亡的可疑之处。",
       "releaseDate": "2026",
-      "logoPath": "/wNjfHLNJH9BS8mQeboxKCHIg3Wk.png",
-      "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
-      "rating": 7.8,
-      "voteCount": 581,
+      "logoPath": "/epczGJA42T8Yg7P5f0nQZjMdOET.png",
+      "backdropPath": "/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/5S8gaSgbFnNe3u8DuplqLCvmIux.jpg",
+      "rating": 7.2,
+      "voteCount": 616,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
         {
           "id": "99",
           "title": "纪录"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 5.3292,
+      "popularity": 2.4311,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "14408",
-          "name": "马修·派瑞"
+          "id": "1001797",
+          "name": "Julia Willoughby Nason"
         }
       ],
       "actors": [
         {
-          "id": "14408",
-          "name": "马修·派瑞"
+          "id": "6409171",
+          "name": "Mica Miller"
+        },
+        {
+          "id": "6409172",
+          "name": "John-Paul Miller"
+        },
+        {
+          "id": "6478838",
+          "name": "Charlotte Korn"
+        },
+        {
+          "id": "6478839",
+          "name": "Bruna Pabon"
         }
       ]
     }
