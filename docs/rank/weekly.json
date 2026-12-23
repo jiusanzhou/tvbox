@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:21:37.361Z",
+  "generatedAt": "2026-12-23T06:56:01.945Z",
   "window": {
-    "start": "2026-12-22",
-    "end": "2026-12-22"
+    "start": "2026-12-23",
+    "end": "2026-12-23"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-22T07:21:37.361Z",
+    "sourceUpdatedAt": "2026-12-23T06:56:01.945Z",
     "requested": 20,
     "matched": 10,
     "unmatched": 0,
@@ -46,8 +46,8 @@
       "logoPath": "/mnwKbSfoC8l1ARg0lQ6dAjfiQvX.png",
       "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
-      "rating": 8.5,
-      "voteCount": 30157,
+      "rating": 8.4,
+      "voteCount": 32576,
       "mediaType": "movie",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -68,7 +68,7 @@
       "originCountries": [
         "Spain"
       ],
-      "popularity": 200.1639,
+      "popularity": 198.3524,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -111,7 +111,7 @@
       "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
       "rating": 8.4,
-      "voteCount": 54204,
+      "voteCount": 54777,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -124,7 +124,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 60.0669,
+      "popularity": 59.487,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -164,8 +164,8 @@
       "logoPath": "/29vKBAhtyxxwFw1yWSGb1hU3DaZ.png",
       "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
-      "rating": 8.5,
-      "voteCount": 2341,
+      "rating": 8.4,
+      "voteCount": 2405,
       "mediaType": "movie",
       "genreTitle": "奇幻",
       "genreItems": [
@@ -182,7 +182,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 13.2524,
+      "popularity": 11.7644,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -225,7 +225,7 @@
       "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 28716,
+      "voteCount": 29185,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -244,7 +244,7 @@
         "Sweden",
         "United States"
       ],
-      "popularity": 24.9551,
+      "popularity": 25.5745,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -287,7 +287,7 @@
       "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
       "rating": 8.4,
-      "voteCount": 4775,
+      "voteCount": 4861,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -344,7 +344,7 @@
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "rating": 7.5,
-      "voteCount": 124197,
+      "voteCount": 125492,
       "mediaType": "movie",
       "genreTitle": "恐怖",
       "genreItems": [
@@ -365,7 +365,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 111.1632,
+      "popularity": 90.7802,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -402,13 +402,13 @@
       "rank": 7,
       "title": "错觉而已",
       "originalTitle": "Juste une illusion",
-      "description": "1985年，13岁左右的文森特与家人住在巴黎郊区。他的哥哥对他漠不关心，父母则经常争吵不停。他既不再是个孩子，但也还未真正成为成年人，正处于人生的十字路口，面临着许多重要的问题：自我认同、友谊、家庭关系，以及初次心中的悸动……同时他也在疑惑：为什么大人似乎也始终无法真正弄明白这些事情的真相呢？",
+      "description": "1985年，近13岁的文森特生活在巴黎郊区的一个中产家庭，夹在疏远的哥哥与争吵不断的父母之间。正处于童年与成年过渡期的他，开始思考身份、友谊、家庭、宗教与欲望，也迎来人生最初的心动时刻。",
       "releaseDate": "2026",
-      "logoPath": "/2aymtMFmAIE5ANUM3j7OIY559YQ.png",
+      "logoPath": "/9zrm5CGmujK66V941A1b85jO8lP.png",
       "backdropPath": "/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3FSnVdoKOEI09RoJ4MN6CTWO87F.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/iHQeRBSXPzMBw7J2y395TwvzERv.jpg",
       "rating": 7.8,
-      "voteCount": 933,
+      "voteCount": 993,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -425,7 +425,7 @@
       "originCountries": [
         "France"
       ],
-      "popularity": 4.6939,
+      "popularity": 4.6251,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -466,7 +466,7 @@
       "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
       "rating": 7.6,
-      "voteCount": 12174,
+      "voteCount": 12375,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -487,7 +487,7 @@
         "Italy",
         "United Kingdom"
       ],
-      "popularity": 13.4162,
+      "popularity": 13.7715,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -530,7 +530,7 @@
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "rating": 7.4,
-      "voteCount": 12755,
+      "voteCount": 12929,
       "mediaType": "movie",
       "genreTitle": "爱情",
       "genreItems": [
@@ -552,7 +552,7 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 21.6109,
+      "popularity": 23.1754,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -595,7 +595,7 @@
       "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
       "rating": 7.8,
-      "voteCount": 1618,
+      "voteCount": 1761,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -613,7 +613,7 @@
         "United States",
         "Australia"
       ],
-      "popularity": 94.1827,
+      "popularity": 83.5426,
       "searchable": true,
       "searchSites": [
         "guangsu"

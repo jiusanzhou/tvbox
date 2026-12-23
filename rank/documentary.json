@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:21:30.439Z",
+  "generatedAt": "2026-12-23T06:55:54.547Z",
   "window": {
-    "start": "2026-12-22",
-    "end": "2026-12-22"
+    "start": "2026-12-23",
+    "end": "2026-12-23"
   },
   "region": {
     "id": "chinese",
@@ -26,11 +26,11 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-22T07:21:30.439Z",
+    "sourceUpdatedAt": "2026-12-23T06:55:54.547Z",
     "requested": 20,
     "matched": 14,
     "unmatched": 6,
-    "fallbackQueries": 29,
+    "fallbackQueries": 28,
     "sourcesFailed": []
   },
   "items": [
@@ -47,7 +47,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2426,
+      "voteCount": 2460,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -62,7 +62,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 3.8096,
+      "popularity": 4.1647,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -74,35 +74,10 @@
       ]
     },
     {
-      "id": "38456015",
-      "type": "douban",
-      "tmdbId": 335326,
-      "rank": 4,
-      "title": "人生七年10",
-      "originalTitle": "70 Up",
-      "description": "阿西夫·卡帕迪亚将为 ITV 长篇纪录片系列《人生七年》画上句号，最后一集将于今年播出。\n\n该系列节目始于 1964 年，并在 2024 年被评为过去 50 年中最具影响力的英国电视节目。该节目每隔七年跟踪拍摄一群人从童年到成年的生活，现在又开始关注他们步入老年后的生活。\n\n该系列的长期导演迈克尔·艾普特于 2021 年去世。卡帕迪亚以其关于艾米·怀恩豪斯、艾尔顿·塞纳和迭戈·马拉多纳的纪录片而闻名，现在他接手了该系列，并称这项任命是“莫大的荣幸和特权”。\n\n卡帕迪亚表示，这部纪录片是他最喜欢的，他认为原版系列是“对人类生活的终极刻画”。\n\nITV 纪实节目主管兼《70 Up》节目委托人乔·克林顿-戴维斯称该系列节目是电影制作的里程碑之作，“已成为我们文化结构的一部分”，并表示最后一集是对艾普特的致敬。\n\n她说：“阿西夫·卡帕迪亚是一位杰出的导演，他将以他的热情、创造力和非凡的才华，在守护《人生七年》珍贵遗产的同时，为影片注入新的活力。最终，这要归功于所有被拍摄者的勇气，他们继续与我们分享他们的生活，让我们能够从他们身上看到自己的影子。”",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
-      "rating": 9.5,
-      "voteCount": 4486,
-      "mediaType": "tv",
-      "genreTitle": "",
-      "genreItems": [],
-      "language": "en",
-      "originCountries": [],
-      "popularity": 0.2792,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": []
-    },
-    {
       "id": "39110075",
       "type": "douban",
       "tmdbId": 345397,
-      "rank": 5,
+      "rank": 4,
       "title": "一支叫西班牙的球队：世界冠军",
       "originalTitle": "Un equipo llamado España: Campeones del mundo 2026",
       "description": "西班牙队出征2026年世界杯，目标只有一个：夺取队史第二座世界杯冠军奖杯。在一个多月的时间里，我们深入幕后，全程跟拍路易斯·德拉富恩特及其麾下的26名球员；我们得以进入更衣室，捕捉那些不为人知的关键瞬间——正是这些时刻，将决定他们本届世界杯的征程。这是一段充满紧张感、压力与重大抉择的旅程，最终指向一场梦寐以求的决赛：对阵阿根廷队。",
@@ -111,7 +86,7 @@
       "backdropPath": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
       "rating": 9,
-      "voteCount": 219,
+      "voteCount": 237,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -124,7 +99,7 @@
       "originCountries": [
         "Spain"
       ],
-      "popularity": 5.1555,
+      "popularity": 5.2864,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -153,10 +128,75 @@
       ]
     },
     {
+      "id": "38456015",
+      "type": "douban",
+      "tmdbId": 335326,
+      "rank": 5,
+      "title": "人生七年10",
+      "originalTitle": "70 Up",
+      "description": "阿西夫·卡帕迪亚将为 ITV 长篇纪录片系列《人生七年》画上句号，最后一集将于今年播出。\n\n该系列节目始于 1964 年，并在 2024 年被评为过去 50 年中最具影响力的英国电视节目。该节目每隔七年跟踪拍摄一群人从童年到成年的生活，现在又开始关注他们步入老年后的生活。\n\n该系列的长期导演迈克尔·艾普特于 2021 年去世。卡帕迪亚以其关于艾米·怀恩豪斯、艾尔顿·塞纳和迭戈·马拉多纳的纪录片而闻名，现在他接手了该系列，并称这项任命是“莫大的荣幸和特权”。\n\n卡帕迪亚表示，这部纪录片是他最喜欢的，他认为原版系列是“对人类生活的终极刻画”。\n\nITV 纪实节目主管兼《70 Up》节目委托人乔·克林顿-戴维斯称该系列节目是电影制作的里程碑之作，“已成为我们文化结构的一部分”，并表示最后一集是对艾普特的致敬。\n\n她说：“阿西夫·卡帕迪亚是一位杰出的导演，他将以他的热情、创造力和非凡的才华，在守护《人生七年》珍贵遗产的同时，为影片注入新的活力。最终，这要归功于所有被拍摄者的勇气，他们继续与我们分享他们的生活，让我们能够从他们身上看到自己的影子。”",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
+      "rating": 9.5,
+      "voteCount": 4502,
+      "mediaType": "tv",
+      "genreTitle": "",
+      "genreItems": [],
+      "language": "en",
+      "originCountries": [],
+      "popularity": 0.2521,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": []
+    },
+    {
+      "id": "37090664",
+      "type": "douban",
+      "tmdbId": 242201,
+      "rank": 6,
+      "title": "我的美食向导 第二季",
+      "originalTitle": "我的美食向导",
+      "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
+      "releaseDate": "2026",
+      "logoPath": "/8AMeq1Tbn7pIl0TtPwzvLK3JB6G.png",
+      "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
+      "rating": 7.7,
+      "voteCount": 1594,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 1.8369,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1323172",
+          "name": "陈晓卿"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1323172",
+          "name": "陈晓卿"
+        }
+      ]
+    },
+    {
       "id": "36559386",
       "type": "douban",
       "tmdbId": 81139,
-      "rank": 6,
+      "rank": 7,
       "title": "人生一串 第四季",
       "originalTitle": "人生一串",
       "description": "展现全国各地独具特色的烧烤文化为主题，涉及近30个城市的500多家传奇烧烤摊。与以往的烧烤节目不同，《人生一串》极具市井气息，把镜头从庙堂拉至寻常摊铺，真实地去展现烧烤的乐天内涵与江湖风味。",
@@ -178,7 +218,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 5.186,
+      "popularity": 5.1719,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -191,46 +231,6 @@
         {
           "id": "2415604",
           "name": "陈英杰"
-        }
-      ]
-    },
-    {
-      "id": "37090664",
-      "type": "douban",
-      "tmdbId": 242201,
-      "rank": 7,
-      "title": "我的美食向导 第二季",
-      "originalTitle": "我的美食向导",
-      "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
-      "releaseDate": "2026",
-      "logoPath": "/8AMeq1Tbn7pIl0TtPwzvLK3JB6G.png",
-      "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
-      "rating": 7.7,
-      "voteCount": 1581,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 1.6679,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1323172",
-          "name": "陈晓卿"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1323172",
-          "name": "陈晓卿"
         }
       ]
     },
@@ -260,7 +260,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 3.4492,
+      "popularity": 4.156,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -276,51 +276,10 @@
       ]
     },
     {
-      "id": "38508636",
-      "type": "douban",
-      "tmdbId": 277640,
-      "rank": 12,
-      "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
-      "originalTitle": "Pompeii: Out of Time with Tom Hiddleston",
-      "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？跟着汤姆·希德勒斯顿重返灾难前的最后一天。结合尖端考古学与历史推演，层层揭开尘封千年的真相。见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
-      "releaseDate": "2026",
-      "logoPath": "/x5OMugUeHZ1TvxXMu2yFz7sYSa3.png",
-      "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
-      "rating": 7.5,
-      "voteCount": 598,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 4.244,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "91606",
-          "name": "汤姆·希德勒斯顿"
-        }
-      ]
-    },
-    {
       "id": "38992310",
       "type": "douban",
       "tmdbId": 340215,
-      "rank": 13,
+      "rank": 11,
       "title": "广济沧海",
       "originalTitle": "广济沧海",
       "description": "以广东千年外贸史为线索，上溯汉唐，下至当代，立足广东作为海上丝绸之路发源地和千年外贸窗口的独特地位，以“外贸”为切口，讲述中国开放包容、兼济天下的文明特质。开放的价值不仅在于获利，更在于文明自身的丰富与成长。",
@@ -340,7 +299,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.1041,
+      "popularity": 0.1064,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -350,7 +309,7 @@
       "id": "39051892",
       "type": "douban",
       "tmdbId": 342631,
-      "rank": 14,
+      "rank": 12,
       "title": "请记得我",
       "originalTitle": "请记得我",
       "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
@@ -370,7 +329,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.2854,
+      "popularity": 0.3633,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -387,10 +346,95 @@
       ]
     },
     {
+      "id": "38508636",
+      "type": "douban",
+      "tmdbId": 277640,
+      "rank": 13,
+      "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
+      "originalTitle": "Pompeii: Out of Time with Tom Hiddleston",
+      "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？跟着汤姆·希德勒斯顿重返灾难前的最后一天。结合尖端考古学与历史推演，层层揭开尘封千年的真相。见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
+      "releaseDate": "2026",
+      "logoPath": "/x5OMugUeHZ1TvxXMu2yFz7sYSa3.png",
+      "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
+      "rating": 7.5,
+      "voteCount": 603,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 4.0868,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "91606",
+          "name": "汤姆·希德勒斯顿"
+        }
+      ]
+    },
+    {
+      "id": "38553480",
+      "type": "douban",
+      "tmdbId": 329274,
+      "rank": 15,
+      "title": "若泽·穆里尼奥：特立之道",
+      "originalTitle": "MOURINHO",
+      "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
+      "releaseDate": "2026",
+      "logoPath": "/jJO6NfWZsSEe6jZlcPDaj87Hrvg.png",
+      "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
+      "rating": 8.3,
+      "voteCount": 1920,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 5.1788,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2880535",
+          "name": "Joe Perlman"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1150526",
+          "name": "若泽·穆里尼奥"
+        }
+      ]
+    },
+    {
       "id": "37163614",
       "type": "douban",
       "tmdbId": 335536,
-      "rank": 15,
+      "rank": 16,
       "title": "泰森",
       "originalTitle": "TYSON",
       "description": "这部扣人心弦的四集纪录片剧集聚焦迈克·泰森这位体育史上最令人敬畏和迷人的人物之一，探寻了他的劲爆人生。",
@@ -412,7 +456,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 4.5811,
+      "popularity": 4.5298,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -438,50 +482,6 @@
       ]
     },
     {
-      "id": "38553480",
-      "type": "douban",
-      "tmdbId": 329274,
-      "rank": 17,
-      "title": "若泽·穆里尼奥：特立之道",
-      "originalTitle": "MOURINHO",
-      "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
-      "releaseDate": "2026",
-      "logoPath": "/jJO6NfWZsSEe6jZlcPDaj87Hrvg.png",
-      "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
-      "rating": 8.3,
-      "voteCount": 1917,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 5.3124,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2880535",
-          "name": "Joe Perlman"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1150526",
-          "name": "若泽·穆里尼奥"
-        }
-      ]
-    },
-    {
       "id": "37090476",
       "type": "douban",
       "tmdbId": 257765,
@@ -494,7 +494,7 @@
       "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/deIP8RZEibDJ2iQ6eVIZEW2xT4B.jpg",
       "rating": 8.6,
-      "voteCount": 1616,
+      "voteCount": 1617,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -505,26 +505,26 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.3837,
+      "popularity": 0.2738,
       "searchable": false,
       "searchSites": [],
       "directors": [],
       "actors": []
     },
     {
-      "id": "38542888",
+      "id": "38639602",
       "type": "douban",
-      "tmdbId": 258899,
+      "tmdbId": 333533,
       "rank": 19,
-      "title": "进化 第一季",
-      "originalTitle": "Evolution",
-      "description": "一场极具冲击力、直击人心的视觉之旅，讲述地球长达40亿年的生命史诗。影片选取五种极具标志性的生物作为叙事主线，每种生物背后，都承载着凝练厚重、引人深思的核心命题。本片以我们熟知的现代动物为切入点，铺展震撼人心的远古图景，带领观众穿梭亿万年地质时光，踏上恢弘探险，探寻驱动生命演化的根本力量，见证这颗生机盎然的星球如何诞生。",
+      "title": "马修·派瑞：老友最后的传记",
+      "originalTitle": "The One About Matthew Perry",
+      "description": "这部纪录片剧集通过圈内亲友的讲述，记录了这位备受喜爱的《老友记》演员在好莱坞取得的成功、其直言不讳的倡议，以及令人痛心的离世。",
       "releaseDate": "2026",
-      "logoPath": "/eqpOiuvPZkIym3X62oSM1y49Whs.png",
-      "backdropPath": "/7t86NTgEu82yVM8fef1J9BAlrAe.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ioar0bFoR9dgzvuIkCzlON5G2EY.jpg",
-      "rating": 8.4,
-      "voteCount": 319,
+      "logoPath": "/wNjfHLNJH9BS8mQeboxKCHIg3Wk.png",
+      "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
+      "rating": 7.7,
+      "voteCount": 584,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -535,33 +535,40 @@
       ],
       "language": "en",
       "originCountries": [
-        "United Kingdom"
+        "United States"
       ],
-      "popularity": 4.2697,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
+      "popularity": 4.5885,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "14408",
+          "name": "马修·派瑞"
+        }
+      ],
       "actors": [
         {
-          "id": "1363651",
-          "name": "克里斯·帕卡姆"
+          "id": "14408",
+          "name": "马修·派瑞"
         }
       ]
     },
     {
-      "id": "38613967",
+      "id": "38557432",
       "type": "douban",
-      "tmdbId": 331616,
+      "tmdbId": 328735,
       "rank": 20,
-      "title": "牧师妻之死",
-      "originalTitle": "Death of the Pastor's Wife",
-      "description": "米卡·米勒身上发生了什么？这部纪录片回顾了她前途一片光明的人生、与牧师的有毒婚姻及其死亡的可疑之处。",
+      "title": "爱达荷州血案：大学梦魇",
+      "originalTitle": "The Idaho Murders: College Nightmare",
+      "description": "通过执法记录仪拍下的画面、短信以及亲友采访，这部纪录片对爱达荷大学四名学生惨遭谋杀的骇人事件进行了探究。",
       "releaseDate": "2026",
-      "logoPath": "/epczGJA42T8Yg7P5f0nQZjMdOET.png",
-      "backdropPath": "/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/5S8gaSgbFnNe3u8DuplqLCvmIux.jpg",
-      "rating": 7.2,
-      "voteCount": 616,
+      "logoPath": "/sqHUijE8uI3JfZx39r0MYKEpH2p.png",
+      "backdropPath": "/1BosXOwTUudCrE77ayEJSROW8sL.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/72hhJQKejnwpK0UP2QpFDRdpFd0.jpg",
+      "rating": 6.6,
+      "voteCount": 621,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -578,35 +585,18 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 2.4311,
+      "popularity": 2.2854,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1001797",
-          "name": "Julia Willoughby Nason"
+          "id": "1410007",
+          "name": "Skye Borgman"
         }
       ],
-      "actors": [
-        {
-          "id": "6409171",
-          "name": "Mica Miller"
-        },
-        {
-          "id": "6409172",
-          "name": "John-Paul Miller"
-        },
-        {
-          "id": "6478838",
-          "name": "Charlotte Korn"
-        },
-        {
-          "id": "6478839",
-          "name": "Bruna Pabon"
-        }
-      ]
+      "actors": []
     }
   ]
 }
