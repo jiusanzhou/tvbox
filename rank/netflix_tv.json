@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:56:11.555Z",
+  "generatedAt": "2026-12-24T07:06:05.729Z",
   "window": {
-    "start": "2026-12-23",
-    "end": "2026-12-23"
+    "start": "2026-12-24",
+    "end": "2026-12-24"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-23T06:56:11.555Z",
+    "sourceUpdatedAt": "2026-12-24T07:06:05.729Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -44,8 +44,8 @@
       "logoPath": "/3utdzfGY2B6peA7ytyR3juxhrn8.png",
       "backdropPath": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
-      "rating": 7.067,
-      "voteCount": 30,
+      "rating": 7.1,
+      "voteCount": 31,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -62,7 +62,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 20.5718,
+      "popularity": 18.8178,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -109,8 +109,8 @@
       "logoPath": "/9qMQpOYwsmpF25T0u5Mp6DpciMP.png",
       "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/57HDehyGb3HDLah0infmvT8padS.jpg",
-      "rating": 6.045,
-      "voteCount": 89,
+      "rating": 6.033,
+      "voteCount": 91,
       "mediaType": "tv",
       "genreTitle": "War & Politics",
       "genreItems": [
@@ -132,7 +132,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 25.7228,
+      "popularity": 23.9991,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -179,8 +179,8 @@
       "logoPath": "/u5OjhMouqCTE2VCBaLC6bCxO0SL.png",
       "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-      "rating": 8.483,
-      "voteCount": 4561,
+      "rating": 8.482,
+      "voteCount": 4564,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -201,7 +201,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 147.4395,
+      "popularity": 152.3719,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -248,8 +248,8 @@
       "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
       "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
-      "rating": 6.204,
-      "voteCount": 54,
+      "rating": 6.2,
+      "voteCount": 55,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -262,7 +262,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 19.8712,
+      "popularity": 19.1009,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -272,12 +272,7 @@
       },
       "searchable": false,
       "searchSites": [],
-      "directors": [
-        {
-          "id": "3557876",
-          "name": "Dolly Alderton"
-        }
-      ],
+      "directors": [],
       "actors": [
         {
           "id": "2324569",
@@ -304,7 +299,7 @@
       "rank": 5,
       "title": "Raising The Cannons",
       "originalTitle": "Raising the Cannons",
-      "description": "尼克·卡农数十年以来一直为全球观众带去欢乐。如今，镜头将聚焦于他心中最重要的身份：父亲。\n\n这部纪录剧集，将带观众近距离窥见他极具颠覆性的非常规生活：他要抚养 12 名孩子，和六位不同的母亲共同育儿。你将见到一个前所未见的尼克・卡农：内心柔软、处境复杂，并且真心实意地陪伴在所爱之人身边 —— 当然，也少不了他标志性的幽默风格。\n\n从百万级商务会议，到半夜起来给孩子换尿布，这位全球知名艺人在独一无二的复合大家庭带来的繁杂琐事里摸索前行，同时还要兼顾蒸蒸日上的事业，以及不断登上新闻头条的各种风波。\n\n三十多年来，卡农一直是娱乐圈辨识度极高的面孔：早年在尼克儿童频道以青少年演员身份出道，之后转型单口喜剧演员，接连主持多档竞赛真人秀，还出版过数本儿童读物。",
+      "description": "在这档真人秀节目中，看超级巨星尼克·卡农如何与6位女子共同养育12个儿女，一揭他新闻话题背后的戏剧化日常。",
       "releaseDate": "2026",
       "logoPath": "/mV2TA67xkhYKTUvZiP75rCdWlJB.png",
       "backdropPath": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
@@ -321,7 +316,7 @@
       ],
       "language": "en",
       "originCountries": [],
-      "popularity": 7.6679,
+      "popularity": 7.9275,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -381,7 +376,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 38.9843,
+      "popularity": 39.3256,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -428,8 +423,8 @@
       "logoPath": "/oX9TIZJ764CvMhgEpuQX4wvdYfP.png",
       "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-      "rating": 8.021,
-      "voteCount": 256,
+      "rating": 8,
+      "voteCount": 257,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -511,7 +506,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 38.9843,
+      "popularity": 39.3256,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -572,7 +567,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 2.2079,
+      "popularity": 2.3637,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -619,7 +614,7 @@
       "logoPath": "/6BwNeaEes8Fvd3XHxNqZRzPtsou.png",
       "backdropPath": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-      "rating": 6.669,
+      "rating": 6.7,
       "voteCount": 394,
       "mediaType": "tv",
       "genreTitle": "真人秀",
@@ -633,7 +628,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 261.444,
+      "popularity": 193.2263,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -664,7 +659,7 @@
       "backdropPath": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pAl63daEmh67C66aXSQMMGWt93E.jpg",
       "rating": 6.8,
-      "voteCount": 20,
+      "voteCount": 21,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -681,7 +676,7 @@
       "originCountries": [
         "Brazil"
       ],
-      "popularity": 42.1768,
+      "popularity": 40.4391,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -742,7 +737,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 63.2144,
+      "popularity": 66.4344,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -784,7 +779,7 @@
       "rank": 3,
       "title": "Hide and See!",
       "originalTitle": "Sonra Gözler Görür",
-      "description": "知名女记者Ezgi Sezgin多年后回到自己成长的北爱琴海小镇Yenibelde。一名年轻女性神秘死亡，打破了小镇表面的平静。随着Ezgi深入调查，她逐渐揭开当地居民长期隐瞒的秘密，也发现这起案件与自己尘封的过去有着千丝万缕的联系。在寻找真相与凶手的过程中，小镇隐藏多年的权力关系、人际纠葛和旧日恩怨接连浮出水面。",
+      "description": "无畏的记者调查一桩谋杀案，让宁静小镇里错综复杂的人际纠葛与深埋的秘密逐一曝光，惊人真相也接连浮现。",
       "releaseDate": "2026",
       "logoPath": "/fHw37GHJmRyluBnvz4m58kgwmMm.png",
       "backdropPath": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
@@ -811,7 +806,7 @@
       "originCountries": [
         "Turkey"
       ],
-      "popularity": 32.5076,
+      "popularity": 32.1855,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -870,7 +865,7 @@
       ],
       "language": "es",
       "originCountries": [],
-      "popularity": 7.8896,
+      "popularity": 8.1147,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -919,7 +914,7 @@
         "Ireland",
         "United Kingdom"
       ],
-      "popularity": 4.7765,
+      "popularity": 4.7262,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -966,8 +961,8 @@
       "logoPath": "/tjyXOAdgSKQqZxQYf6ZrHIO29mn.png",
       "backdropPath": "/lLe33xZHo18XofkJqyBtJbsypXO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wYIvIX9JNKoJ4x178GvqeBB62KK.jpg",
-      "rating": 6.9,
-      "voteCount": 18,
+      "rating": 6.763,
+      "voteCount": 19,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -981,7 +976,7 @@
         "Mexico",
         "United States"
       ],
-      "popularity": 13.1885,
+      "popularity": 12.9728,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -1023,7 +1018,7 @@
       "logoPath": "/pq5fJ6gn6nt5TBThsvyTmWylu8w.png",
       "backdropPath": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "rating": 7.429,
+      "rating": 7.4,
       "voteCount": 21,
       "mediaType": "tv",
       "genreTitle": "剧情",
@@ -1037,7 +1032,7 @@
       "originCountries": [
         "Poland"
       ],
-      "popularity": 10.2038,
+      "popularity": 10.0714,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -1098,7 +1093,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 7.2526,
+      "popularity": 7.0487,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -1215,7 +1210,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 4.162,
+      "popularity": 3.7675,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",

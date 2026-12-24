@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:55:32.694Z",
+  "generatedAt": "2026-12-24T07:05:35.668Z",
   "window": {
-    "start": "2026-12-23",
-    "end": "2026-12-23"
+    "start": "2026-12-24",
+    "end": "2026-12-24"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-23T06:55:32.694Z",
+    "sourceUpdatedAt": "2026-12-24T07:05:35.668Z",
     "requested": 20,
     "matched": 20,
     "unmatched": 0,
@@ -47,7 +47,7 @@
       "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
       "rating": 9.1,
-      "voteCount": 9692,
+      "voteCount": 10353,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -60,7 +60,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 63.2144,
+      "popularity": 66.4344,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -102,8 +102,8 @@
       "logoPath": "/u11nI1v5ZhLY47hiNjGjU5XWIa8.png",
       "backdropPath": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
-      "rating": 9.2,
-      "voteCount": 12554,
+      "rating": 9.1,
+      "voteCount": 13467,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -128,7 +128,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 35.9043,
+      "popularity": 36.4384,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -170,8 +170,8 @@
       "logoPath": "/ppJAgnsib3mXG0WVoYgWPL1NOsF.png",
       "backdropPath": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/bcQ1FqHOS4XO8WjuNg9zEUxDHcW.jpg",
-      "rating": 0,
-      "voteCount": 0,
+      "rating": 7.1,
+      "voteCount": 202,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -196,7 +196,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 24.4357,
+      "popularity": 26.6178,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -237,7 +237,7 @@
       "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
       "rating": 8.4,
-      "voteCount": 96748,
+      "voteCount": 97374,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -289,70 +289,10 @@
       ]
     },
     {
-      "id": "37069670",
-      "type": "douban",
-      "tmdbId": 293607,
-      "rank": 5,
-      "title": "百日谎言",
-      "originalTitle": "100일의 거짓말",
-      "description": "天才扒手佳景在朝鲜总督府伪装就业100天，作为假密探活跃在朝鲜，最后成为真正的密探的过程以及与朝鲜翻译官泰雄展开浪漫爱情故事的谍报罗曼史电视剧。",
-      "releaseDate": "2026",
-      "logoPath": "/71FT8avj7EM8IjPgsO8y1xmAJze.png",
-      "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-      "rating": 8,
-      "voteCount": 14560,
-      "mediaType": "tv",
-      "genreTitle": "动作冒险",
-      "genreItems": [
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 25.1116,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1920791",
-          "name": "刘仁植"
-        }
-      ],
-      "actors": [
-        {
-          "id": "140335",
-          "name": "金裕贞"
-        },
-        {
-          "id": "1473841",
-          "name": "朴珍荣"
-        },
-        {
-          "id": "232599",
-          "name": "金贤珠"
-        },
-        {
-          "id": "1346897",
-          "name": "李茂生"
-        }
-      ]
-    },
-    {
       "id": "37441663",
       "type": "douban",
       "tmdbId": 303552,
-      "rank": 6,
+      "rank": 5,
       "title": "代考风暴",
       "originalTitle": "대리수능",
       "description": "一名领奖学金的学生为了隐瞒一个可能会毁了自己的秘密，被迫为恐吓他的人参加大学入学考试。随着危机接连出现，这场代考交易逐渐演变成失控的犯罪风暴。",
@@ -360,8 +300,8 @@
       "logoPath": "/nCQE2LE6977fVsX8sCrC8DksNmX.png",
       "backdropPath": "/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/c775zg0vCuRUkwcHbJXoxT9kMtu.jpg",
-      "rating": 7.4,
-      "voteCount": 1494,
+      "rating": 7.3,
+      "voteCount": 1705,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -382,7 +322,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 12.3847,
+      "popularity": 12.7278,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -413,6 +353,66 @@
       ]
     },
     {
+      "id": "37069670",
+      "type": "douban",
+      "tmdbId": 293607,
+      "rank": 6,
+      "title": "百日谎言",
+      "originalTitle": "100일의 거짓말",
+      "description": "天才扒手佳景在朝鲜总督府伪装就业100天，作为假密探活跃在朝鲜，最后成为真正的密探的过程以及与朝鲜翻译官泰雄展开浪漫爱情故事的谍报罗曼史电视剧。",
+      "releaseDate": "2026",
+      "logoPath": "/71FT8avj7EM8IjPgsO8y1xmAJze.png",
+      "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
+      "rating": 8,
+      "voteCount": 14711,
+      "mediaType": "tv",
+      "genreTitle": "动作冒险",
+      "genreItems": [
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ko",
+      "originCountries": [
+        "South Korea"
+      ],
+      "popularity": 25.6518,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1920791",
+          "name": "刘仁植"
+        }
+      ],
+      "actors": [
+        {
+          "id": "140335",
+          "name": "金裕贞"
+        },
+        {
+          "id": "1473841",
+          "name": "朴珍荣"
+        },
+        {
+          "id": "232599",
+          "name": "金贤珠"
+        },
+        {
+          "id": "1346897",
+          "name": "李茂生"
+        }
+      ]
+    },
+    {
       "id": "37235560",
       "type": "douban",
       "tmdbId": 293610,
@@ -425,7 +425,7 @@
       "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
       "rating": 7.9,
-      "voteCount": 28891,
+      "voteCount": 29047,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -446,7 +446,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 17.0062,
+      "popularity": 16.6426,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -489,7 +489,7 @@
       "backdropPath": "/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/34Z1vlsow72njbGBNYCaxqFFGjP.jpg",
       "rating": 6.5,
-      "voteCount": 23838,
+      "voteCount": 23889,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -506,7 +506,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 13.4115,
+      "popularity": 14.903,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -537,70 +537,10 @@
       ]
     },
     {
-      "id": "37172392",
-      "type": "douban",
-      "tmdbId": 243761,
-      "rank": 9,
-      "title": "好搭档2",
-      "originalTitle": "굿파트너",
-      "description": "讲述明星律师车恩京和新人律师之间冰冷而炽热的法庭办公室电视剧。描述了面对人生计划中没有的意外离别的人们、在解散家庭的瞬间发生的两难境地。在冷酷的人生平衡游戏中，想要选最好的离婚律师们的故事。",
-      "releaseDate": "2026",
-      "logoPath": "/ggjecCXN50evHdBnzXP8vcTmz7C.png",
-      "backdropPath": "/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1buOeSPDofPXbcohhcbyB6IRge1.jpg",
-      "rating": 7.8,
-      "voteCount": 1295,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 15.4111,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2260701",
-          "name": "김가람"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1234280",
-          "name": "张娜拉"
-        },
-        {
-          "id": "2214888",
-          "name": "金惠奫"
-        },
-        {
-          "id": "1244834",
-          "name": "朴海镇"
-        },
-        {
-          "id": "1878886",
-          "name": "表志勋"
-        }
-      ]
-    },
-    {
       "id": "37071110",
       "type": "douban",
       "tmdbId": 279246,
-      "rank": 10,
+      "rank": 9,
       "title": "再婚皇后",
       "originalTitle": "재혼 황후",
       "description": "深受爱戴的皇后娜菲尔，与皇帝索本修一同治理着东大帝国。当索本修爱上逃亡奴隶菈丝塔，并要求与娜菲尔离婚时，娜菲尔答应了，但提出一个条件，她必须获得再婚许可，嫁给西王国王子海因里。",
@@ -609,7 +549,7 @@
       "backdropPath": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nWuOUzOHrn4VB7zRrrcZQHcB5Vx.jpg",
       "rating": 6,
-      "voteCount": 6775,
+      "voteCount": 6826,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -627,7 +567,7 @@
         "South Korea",
         "Pakistan"
       ],
-      "popularity": 31.4778,
+      "popularity": 32.0628,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -658,6 +598,66 @@
       ]
     },
     {
+      "id": "37172392",
+      "type": "douban",
+      "tmdbId": 243761,
+      "rank": 10,
+      "title": "好搭档2",
+      "originalTitle": "굿파트너",
+      "description": "讲述明星律师车恩京和新人律师之间冰冷而炽热的法庭办公室电视剧。描述了面对人生计划中没有的意外离别的人们、在解散家庭的瞬间发生的两难境地。在冷酷的人生平衡游戏中，想要选最好的离婚律师们的故事。",
+      "releaseDate": "2026",
+      "logoPath": "/ggjecCXN50evHdBnzXP8vcTmz7C.png",
+      "backdropPath": "/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1buOeSPDofPXbcohhcbyB6IRge1.jpg",
+      "rating": 7.8,
+      "voteCount": 1326,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "ko",
+      "originCountries": [
+        "South Korea"
+      ],
+      "popularity": 15.5581,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2260701",
+          "name": "김가람"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1234280",
+          "name": "张娜拉"
+        },
+        {
+          "id": "2214888",
+          "name": "金惠奫"
+        },
+        {
+          "id": "1244834",
+          "name": "朴海镇"
+        },
+        {
+          "id": "1878886",
+          "name": "表志勋"
+        }
+      ]
+    },
+    {
       "id": "37469806",
       "type": "douban",
       "tmdbId": 302987,
@@ -670,7 +670,7 @@
       "backdropPath": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mLt9ra3NoSgF1zEwEbsQa7m2eGa.jpg",
       "rating": 6.6,
-      "voteCount": 777,
+      "voteCount": 796,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -683,7 +683,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 20.0485,
+      "popularity": 19.7121,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -726,7 +726,7 @@
       "backdropPath": "/wwSoLQrLyiXXUbRnZq1eWBbHaRR.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mi6MY0MHWSGulv9mjn5kTn0Kocf.jpg",
       "rating": 7.5,
-      "voteCount": 9132,
+      "voteCount": 9166,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -773,7 +773,7 @@
       "backdropPath": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cQ8pU9IimyWiLqP0e0qZqtktbma.jpg",
       "rating": 6.4,
-      "voteCount": 4460,
+      "voteCount": 4495,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -813,63 +813,64 @@
       ]
     },
     {
-      "id": "38230782",
+      "id": "36996291",
       "type": "douban",
-      "tmdbId": 320513,
+      "tmdbId": 226102,
       "rank": 14,
-      "title": "绑架游戏",
-      "originalTitle": "kiDnap GAME",
-      "description": "本剧是一部惊悚剧，讲述了一起史无前例的绑架案同时发生在包括首尔、东京、台北、新加坡、曼谷、马尼拉和那霸在内的七个亚洲城市。",
+      "title": "碰撞搜查线 第二季",
+      "originalTitle": "크래시",
+      "description": "无人在意的交通犯罪调查组追查道路犯罪，并克服重重阻碍。随着交通犯罪的手法日益演进且更加多元，一个特殊调查小组顺应而生，那就是交通犯罪调查组（TCI）。民众每天经过且从未多加注意的马路竟变成犯罪现场，并述说了新的故事。",
       "releaseDate": "2026",
-      "logoPath": "/fdjXjEznyN42US8aIVBgY8fpYA3.png",
-      "backdropPath": "/f2XoQ4503j04kyPFIA6qqweZaRE.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg",
-      "rating": 5,
-      "voteCount": 1125,
+      "logoPath": "/f1j8DT435sIGMEEUKg31W4KLKM0.png",
+      "backdropPath": "/4wZZ8CGEsjXaKt5TosiFqbaPymD.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg",
+      "rating": 6.8,
+      "voteCount": 323,
       "mediaType": "tv",
-      "genreTitle": "犯罪",
+      "genreTitle": "动作冒险",
       "genreItems": [
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
         {
           "id": "80",
           "title": "犯罪"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
         }
       ],
-      "language": "ja",
+      "language": "ko",
       "originCountries": [
-        "Japan",
         "South Korea"
       ],
-      "popularity": 21.3365,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
+      "popularity": 14.273,
+      "searchable": false,
+      "searchSites": [],
       "directors": [
         {
-          "id": "2126260",
-          "name": "加藤裕将"
+          "id": "2338438",
+          "name": "朴俊宇"
         }
       ],
       "actors": [
         {
-          "id": "1470127",
-          "name": "坂口健太郎"
+          "id": "1299351",
+          "name": "李民基"
         },
         {
-          "id": "122408",
-          "name": "李准基"
+          "id": "2087239",
+          "name": "郭善英"
         },
         {
-          "id": "1356718",
-          "name": "柯佳嬿"
+          "id": "1388365",
+          "name": "许成泰"
         },
         {
-          "id": "2987810",
-          "name": "Carrie Wong"
+          "id": "2252328",
+          "name": "李浩哲"
         }
       ]
     },
@@ -886,7 +887,7 @@
       "backdropPath": "/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ixROi1nI3FRahoXe8L4PDOB86uI.jpg",
       "rating": 7.1,
-      "voteCount": 1550,
+      "voteCount": 1566,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -907,7 +908,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 10.3214,
+      "popularity": 10.4656,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -950,7 +951,7 @@
       "backdropPath": "/4vqJTCRzckYrsqqaXCiN1ObJBNL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cMP8A1sjqICttLHpzoN5eizV7U0.jpg",
       "rating": 7.4,
-      "voteCount": 4271,
+      "voteCount": 4293,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -990,10 +991,71 @@
       ]
     },
     {
+      "id": "38230782",
+      "type": "douban",
+      "tmdbId": 320513,
+      "rank": 17,
+      "title": "绑架游戏",
+      "originalTitle": "kiDnap GAME",
+      "description": "本剧是一部惊悚剧，讲述了一起史无前例的绑架案同时发生在包括首尔、东京、台北、新加坡、曼谷、马尼拉和那霸在内的七个亚洲城市。",
+      "releaseDate": "2026",
+      "logoPath": "/fdjXjEznyN42US8aIVBgY8fpYA3.png",
+      "backdropPath": "/f2XoQ4503j04kyPFIA6qqweZaRE.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg",
+      "rating": 5,
+      "voteCount": 1136,
+      "mediaType": "tv",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan",
+        "South Korea"
+      ],
+      "popularity": 16.6797,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2126260",
+          "name": "加藤裕将"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1470127",
+          "name": "坂口健太郎"
+        },
+        {
+          "id": "122408",
+          "name": "李准基"
+        },
+        {
+          "id": "1356718",
+          "name": "柯佳嬿"
+        },
+        {
+          "id": "2987810",
+          "name": "Carrie Wong"
+        }
+      ]
+    },
+    {
       "id": "37317490",
       "type": "douban",
       "tmdbId": 289423,
-      "rank": 17,
+      "rank": 18,
       "title": "恋爱充电中",
       "originalTitle": "나를 충전해줘",
       "description": "白虎狼（金英光 饰）是冷峻的财阀三代。他依赖人工心脏存活，却面临电池即将耗尽的危机，而电视剧编剧罗宝培（蔡秀彬 饰）在小时候遭雷击后身体充满了电流，更因此获得了能让别人触电的超能力。她无法与人亲近，却发现自己的超能力对白浩朗不起作用。白浩朗面临电池耗尽时，意外发现只要待在罗宝贝身边，人工心脏就能自动充电。最终，俩人签订了为期三个月的“身体接触契约”，奇幻的浪漫故事就此展开。",
@@ -1002,7 +1064,7 @@
       "backdropPath": "/cnb3SelfQKewpo0bw4HCNRHjwY4.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gcFiVo7LHh0uk2Z4mH74ifgTe3r.jpg",
       "rating": 7,
-      "voteCount": 5265,
+      "voteCount": 5276,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -1023,7 +1085,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 13.3469,
+      "popularity": 13.0942,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1050,70 +1112,6 @@
       ]
     },
     {
-      "id": "36996291",
-      "type": "douban",
-      "tmdbId": 226102,
-      "rank": 18,
-      "title": "碰撞搜查线 第二季",
-      "originalTitle": "크래시",
-      "description": "无人在意的交通犯罪调查组追查道路犯罪，并克服重重阻碍。随着交通犯罪的手法日益演进且更加多元，一个特殊调查小组顺应而生，那就是交通犯罪调查组（TCI）。民众每天经过且从未多加注意的马路竟变成犯罪现场，并述说了新的故事。",
-      "releaseDate": "2026",
-      "logoPath": "/f1j8DT435sIGMEEUKg31W4KLKM0.png",
-      "backdropPath": "/4wZZ8CGEsjXaKt5TosiFqbaPymD.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg",
-      "rating": 6.8,
-      "voteCount": 282,
-      "mediaType": "tv",
-      "genreTitle": "动作冒险",
-      "genreItems": [
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 12.2898,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2338438",
-          "name": "朴俊宇"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1299351",
-          "name": "李民基"
-        },
-        {
-          "id": "2087239",
-          "name": "郭善英"
-        },
-        {
-          "id": "1388365",
-          "name": "许成泰"
-        },
-        {
-          "id": "2252328",
-          "name": "李浩哲"
-        }
-      ]
-    },
-    {
       "id": "36833253",
       "type": "douban",
       "tmdbId": 258862,
@@ -1126,7 +1124,7 @@
       "backdropPath": "/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg",
       "rating": 6.5,
-      "voteCount": 220,
+      "voteCount": 227,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1143,7 +1141,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 40.035,
+      "popularity": 38.3535,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1186,7 +1184,7 @@
       "backdropPath": "/uc1p1PEbEMpdIHqnU9TESNC6Jhp.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/bmFpjo1M4bb7k3tjbpxCTHGOhb.jpg",
       "rating": 5.5,
-      "voteCount": 9450,
+      "voteCount": 9460,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1199,7 +1197,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 8.1937,
+      "popularity": 9.3934,
       "searchable": true,
       "searchSites": [
         "guangsu"

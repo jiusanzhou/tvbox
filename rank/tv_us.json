@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:55:26.534Z",
+  "generatedAt": "2026-12-24T07:05:30.948Z",
   "window": {
-    "start": "2026-12-23",
-    "end": "2026-12-23"
+    "start": "2026-12-24",
+    "end": "2026-12-24"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-23T06:55:26.534Z",
+    "sourceUpdatedAt": "2026-12-24T07:05:30.948Z",
     "requested": 20,
     "matched": 18,
     "unmatched": 2,
@@ -47,7 +47,7 @@
       "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
       "rating": 8.3,
-      "voteCount": 2147,
+      "voteCount": 2386,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -61,7 +61,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 112.9384,
+      "popularity": 105.8768,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -104,7 +104,7 @@
       "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
       "rating": 8.5,
-      "voteCount": 26377,
+      "voteCount": 26562,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -121,7 +121,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 54.0573,
+      "popularity": 51.938,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -185,7 +185,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 82.5003,
+      "popularity": 81.8743,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -228,7 +228,7 @@
       "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
       "rating": 7.5,
-      "voteCount": 17522,
+      "voteCount": 17702,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -286,7 +286,7 @@
       "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
       "rating": 7.8,
-      "voteCount": 1251,
+      "voteCount": 1343,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -307,7 +307,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 197.3454,
+      "popularity": 191.7413,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -350,7 +350,7 @@
       "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
       "rating": 8.6,
-      "voteCount": 1748,
+      "voteCount": 1828,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -363,7 +363,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 13.9392,
+      "popularity": 13.5903,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -404,7 +404,7 @@
       "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
       "rating": 7.1,
-      "voteCount": 27082,
+      "voteCount": 27167,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -429,7 +429,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 16.7086,
+      "popularity": 18.762,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -465,7 +465,7 @@
       "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
       "rating": 6.7,
-      "voteCount": 3546,
+      "voteCount": 3618,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -478,17 +478,12 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 19.8712,
+      "popularity": 19.1009,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
-      "directors": [
-        {
-          "id": "3557876",
-          "name": "Dolly Alderton"
-        }
-      ],
+      "directors": [],
       "actors": [
         {
           "id": "2324569",
@@ -512,7 +507,7 @@
       "id": "37413245",
       "type": "douban",
       "tmdbId": 299939,
-      "rank": 9,
+      "rank": 10,
       "title": "怪物：丽兹·波顿的故事",
       "originalTitle": "Monster: The Lizzie Borden Story",
       "description": "本季将聚焦丽兹·波顿和一起著名的血腥杀人案，“鹅妈妈童谣”里《丽兹波顿拿起斧头》所渲染的：“丽兹波顿拿起斧头/砍了她爸爸四十下/当她意识到自己做了什么/她砍了她妈妈四十一下。”\n\n波顿居住在19世纪的美国马萨诸塞州，1892年，时年33岁的她被控在家中用斧头谋杀了父亲和继母，场面血腥，而最终她被陪审团认定没有施行此案的体力和头脑，被宣判无罪。这起杀人案件和其判定引发了极大关注，在美国流行文化中也有重要地位，已多次被改编影视。",
@@ -521,7 +516,7 @@
       "backdropPath": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4Uk0MaEEx0bO418rhM7B8gqeFPy.jpg",
       "rating": 7.3,
-      "voteCount": 29208,
+      "voteCount": 29282,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -538,7 +533,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 21.0806,
+      "popularity": 21.5844,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -569,10 +564,66 @@
       ]
     },
     {
+      "id": "37433948",
+      "type": "douban",
+      "tmdbId": 108255,
+      "rank": 11,
+      "title": "万物生灵 第七季",
+      "originalTitle": "All Creatures Great & Small",
+      "description": "改编自英国兽医、作家詹姆斯·赫里奥特的系列作品，故事从1937年开始，随着时间推进至二战结束。1930年代的约克郡，年轻兽医詹姆斯·赫里奥特来到乡间，在法农兄弟经营的兽医诊所工作。他与同事、农户及各种动物共同经历生活、爱情、战争与离别。",
+      "releaseDate": "2026",
+      "logoPath": "/pgi9k0i2FUbMdcaG5FhICV0BK9l.png",
+      "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
+      "rating": 9.1,
+      "voteCount": 7745,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 27.2472,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1239412",
+          "name": "Colin Callender"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2693053",
+          "name": "尼古拉斯·拉尔夫"
+        },
+        {
+          "id": "54447",
+          "name": "塞缪尔·韦斯特"
+        },
+        {
+          "id": "72857",
+          "name": "安娜·梅德利"
+        }
+      ]
+    },
+    {
       "id": "35857367",
       "type": "douban",
       "tmdbId": 287296,
-      "rank": 12,
+      "rank": 13,
       "title": "蜜谍",
       "originalTitle": "Honey",
       "description": "1982年，东柏林。24岁的Martha是英国军情六处的一名深度卧底特工。身处敌营，时刻面临身份暴露的威胁，她竭力躲避斯塔西柏林办公室反间谍部门新任负责人Friedrich的追查，而此人专门负责打击英国目标。Martha发现自己在Friedrich与鲁莽傲慢又极具魅力的中情局特工Aaron Neeland（伪装成Kurt Fischer）之间进退两难，她被这场冷战三人行中的欲望蒙蔽了双眼。",
@@ -581,7 +632,7 @@
       "backdropPath": "/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
       "rating": 7.3,
-      "voteCount": 1564,
+      "voteCount": 1603,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -629,62 +680,6 @@
       ]
     },
     {
-      "id": "37433948",
-      "type": "douban",
-      "tmdbId": 108255,
-      "rank": 13,
-      "title": "万物生灵 第七季",
-      "originalTitle": "All Creatures Great & Small",
-      "description": "改编自英国兽医、作家詹姆斯·赫里奥特的系列作品，故事从1937年开始，随着时间推进至二战结束。1930年代的约克郡，年轻兽医詹姆斯·赫里奥特来到乡间，在法农兄弟经营的兽医诊所工作。他与同事、农户及各种动物共同经历生活、爱情、战争与离别。",
-      "releaseDate": "2026",
-      "logoPath": "/pgi9k0i2FUbMdcaG5FhICV0BK9l.png",
-      "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
-      "rating": 9.1,
-      "voteCount": 7684,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom"
-      ],
-      "popularity": 28.2823,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1239412",
-          "name": "Colin Callender"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2693053",
-          "name": "尼古拉斯·拉尔夫"
-        },
-        {
-          "id": "54447",
-          "name": "塞缪尔·韦斯特"
-        },
-        {
-          "id": "72857",
-          "name": "安娜·梅德利"
-        }
-      ]
-    },
-    {
       "id": "38351748",
       "type": "douban",
       "tmdbId": 261317,
@@ -697,7 +692,7 @@
       "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
       "rating": 7.5,
-      "voteCount": 974,
+      "voteCount": 1007,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -715,7 +710,7 @@
         "Canada",
         "United States"
       ],
-      "popularity": 17.2682,
+      "popularity": 17.0398,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -756,7 +751,7 @@
       "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
       "rating": 7.9,
-      "voteCount": 1807,
+      "voteCount": 1852,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -773,7 +768,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 38.9843,
+      "popularity": 39.3256,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -814,7 +809,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2460,
+      "voteCount": 2504,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -829,7 +824,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 4.1647,
+      "popularity": 4.3001,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -841,68 +836,10 @@
       ]
     },
     {
-      "id": "36801678",
-      "type": "douban",
-      "tmdbId": 84773,
-      "rank": 17,
-      "title": "指环王：力量之戒 第三季",
-      "originalTitle": "The Lord of the Rings: The Rings of Power",
-      "description": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到地图的最边缘，这些领土和角色将联手创造传奇，即使他们不在人世后仍流芳百世。\n\n本剧设定在托尔金的《霍比特人》和《指环王》事件前的数千年，将带领观众回到那个年代。",
-      "releaseDate": "2026",
-      "logoPath": "/oELDFkdAgU0rHmRHprAMBnBTddD.png",
-      "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-      "rating": 7.4,
-      "voteCount": 3019,
-      "mediaType": "tv",
-      "genreTitle": "动作冒险",
-      "genreItems": [
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 101.1309,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1276960",
-          "name": "帕特里克·麦凯"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2309879",
-          "name": "查理·维克斯"
-        },
-        {
-          "id": "1321628",
-          "name": "莫菲德·克拉克"
-        },
-        {
-          "id": "1648346",
-          "name": "罗伯特·阿拉马约"
-        },
-        {
-          "id": "1274938",
-          "name": "欧文·亚瑟"
-        }
-      ]
-    },
-    {
       "id": "37083974",
       "type": "douban",
       "tmdbId": 288673,
-      "rank": 18,
+      "rank": 17,
       "title": "魔女嘉莉 第一季",
       "originalTitle": "Carrie",
       "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
@@ -911,7 +848,7 @@
       "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
       "rating": 7.8,
-      "voteCount": 18234,
+      "voteCount": 18285,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -933,7 +870,7 @@
         "United States",
         "Canada"
       ],
-      "popularity": 20.4514,
+      "popularity": 20.5011,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -962,6 +899,70 @@
       ]
     },
     {
+      "id": "36894893",
+      "type": "douban",
+      "tmdbId": 254630,
+      "rank": 18,
+      "title": "12 12 12",
+      "originalTitle": "12 12 12",
+      "description": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
+      "releaseDate": "2026",
+      "logoPath": "/bDPtxezOg0q4BdiwYSn5q79laoT.png",
+      "backdropPath": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "rating": 6.4,
+      "voteCount": 614,
+      "mediaType": "tv",
+      "genreTitle": "动作冒险",
+      "genreItems": [
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "popularity": 48.6692,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1484102",
+          "name": "Dudi Appleton"
+        }
+      ],
+      "actors": [
+        {
+          "id": "53650",
+          "name": "安东尼·麦凯"
+        },
+        {
+          "id": "1254583",
+          "name": "詹姆斯·多南"
+        },
+        {
+          "id": "1292258",
+          "name": "杰克·凯西"
+        },
+        {
+          "id": "2418333",
+          "name": "Agathe Rousselle"
+        }
+      ]
+    },
+    {
       "id": "35674172",
       "type": "douban",
       "tmdbId": 171802,
@@ -974,7 +975,7 @@
       "backdropPath": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/q3n6nEjq433I1OE64ZYkAvCqlKO.jpg",
       "rating": 6.6,
-      "voteCount": 3439,
+      "voteCount": 3475,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -991,7 +992,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 36.4252,
+      "popularity": 35.7913,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1022,54 +1023,60 @@
       ]
     },
     {
-      "id": "35936742",
+      "id": "36801678",
       "type": "douban",
-      "tmdbId": 258165,
+      "tmdbId": 84773,
       "rank": 20,
-      "title": "伊甸园之东",
-      "originalTitle": "East of Eden",
-      "description": "这部剧集对史坦贝克的经典之作进行了全新诠释，讲述特拉斯克家族跨越数代的传奇故事，特别聚焦于那个难以磨灭的反英雄人物——凯茜·埃姆斯。",
+      "title": "指环王：力量之戒 第三季",
+      "originalTitle": "The Lord of the Rings: The Rings of Power",
+      "description": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到地图的最边缘，这些领土和角色将联手创造传奇，即使他们不在人世后仍流芳百世。\n\n本剧设定在托尔金的《霍比特人》和《指环王》事件前的数千年，将带领观众回到那个年代。",
       "releaseDate": "2026",
-      "logoPath": "/9up5ZTwIIss6iZnym6YimWUmaQk.png",
-      "backdropPath": "/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/slYjlpkFnaCSZJICqj2G158Eoqg.jpg",
-      "rating": 7.8,
-      "voteCount": 3451,
+      "logoPath": "/oELDFkdAgU0rHmRHprAMBnBTddD.png",
+      "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
+      "rating": 7.4,
+      "voteCount": 3049,
       "mediaType": "tv",
-      "genreTitle": "剧情",
+      "genreTitle": "动作冒险",
       "genreItems": [
         {
-          "id": "18",
-          "title": "剧情"
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 16.7118,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
+      "popularity": 96.1457,
+      "searchable": false,
+      "searchSites": [],
       "directors": [
         {
-          "id": "35028",
-          "name": "佐伊·卡赞"
+          "id": "1276960",
+          "name": "帕特里克·麦凯"
         }
       ],
       "actors": [
         {
-          "id": "1373737",
-          "name": "弗洛伦丝·皮尤"
+          "id": "2309879",
+          "name": "查理·维克斯"
         },
         {
-          "id": "984629",
-          "name": "克里斯托弗·阿波特"
+          "id": "1321628",
+          "name": "莫菲德·克拉克"
         },
         {
-          "id": "1423520",
-          "name": "迈克·费斯特"
+          "id": "1648346",
+          "name": "罗伯特·阿拉马约"
+        },
+        {
+          "id": "1274938",
+          "name": "欧文·亚瑟"
         }
       ]
     }
