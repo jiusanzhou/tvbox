@@ -401,6 +401,70 @@ button:disabled { cursor: wait; opacity: .55; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
+/* ---------- 直播频道播放（直连版） ---------- */
+.live-tabs { display: inline-flex; gap: 4px; margin: 26px 0 22px; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.055); }
+.live-tab { min-height: 40px; display: inline-flex; align-items: center; gap: 7px; padding: 8px 16px; border-radius: 999px; color: var(--dim); font-size: 14px; font-weight: 550; white-space: nowrap; transition: color .2s, background .2s; }
+.live-tab svg { width: 16px; height: 16px; }
+.live-tab:hover { color: white; }
+.live-tab.active { color: #111114; background: #f5f5f7; }
+
+.live-sources { display: flex; gap: 8px; margin-bottom: 14px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
+.chip { flex: 0 0 auto; min-height: 34px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border-radius: 999px; background: rgba(255,255,255,.07); color: var(--dim); font-size: 12.5px; font-weight: 550; white-space: nowrap; transition: color .2s, background .2s; }
+.chip svg { width: 14px; height: 14px; }
+.chip:hover { color: white; background: rgba(255,255,255,.13); }
+.chip.active { color: #111114; background: #f5f5f7; font-weight: 650; }
+
+.live-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.live-toolbar .chips { display: flex; gap: 8px; overflow-x: auto; max-width: 100%; padding-bottom: 4px; scrollbar-width: thin; }
+.live-search { flex: 0 0 200px; }
+.live-note { display: flex; align-items: center; gap: 8px; margin: 0 0 16px; color: var(--muted); font-size: 12px; }
+.live-note svg { flex: 0 0 auto; width: 15px; height: 15px; }
+
+.channel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; }
+.channel-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 10px 16px; border-radius: 14px; background: var(--surface); cursor: pointer; transition: transform .2s var(--ease), background .2s; }
+.channel-card:hover { background: var(--surface-raised); transform: translateY(-2px); }
+.channel-card.is-blocked { opacity: .5; }
+.channel-card.is-blocked:hover { opacity: .75; }
+.channel-logo { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 13px; background: rgba(255,255,255,.07); font-size: 20px; font-weight: 600; overflow: hidden; }
+.channel-logo img { width: 100%; height: 100%; object-fit: contain; }
+.channel-name { margin: 0; max-width: 100%; overflow: hidden; color: var(--text); font-size: 12.5px; font-weight: 550; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.channel-fav { position: absolute; top: 6px; right: 6px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; color: var(--muted); }
+.channel-fav:hover { color: var(--amber); background: rgba(255,255,255,.08); }
+.channel-fav svg { width: 15px; height: 15px; }
+.channel-dot { position: absolute; right: 9px; bottom: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
+.channel-dot.ok { background: var(--green); box-shadow: 0 0 0 4px rgba(101,214,158,.1); }
+.channel-dot.blocked { background: #6b6b73; }
+
+svg.is-fav, .channel-fav:hover svg { fill: var(--amber); stroke: var(--amber); }
+
+.live-player { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; padding: 22px; background: rgba(4,4,6,.78); backdrop-filter: saturate(160%) blur(24px); -webkit-backdrop-filter: saturate(160%) blur(24px); }
+.live-player-body { width: min(980px, 100%); padding: 20px; border-radius: 20px; background: var(--surface-raised); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+.live-player-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 14px; }
+.live-player-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.live-player-title img { width: 44px; height: 44px; border-radius: 11px; object-fit: contain; background: rgba(255,255,255,.07); }
+.live-player-title h2 { margin: 0; font-size: 19px; font-weight: 650; line-height: 1.2; }
+.live-player-title span { display: block; overflow: hidden; color: var(--muted); font-size: 11.5px; text-overflow: ellipsis; white-space: nowrap; }
+.live-player-video { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; background: black; overflow: hidden; }
+.live-player-video video { width: 100%; height: 100%; object-fit: contain; }
+.live-player-status { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 24px; color: var(--dim); font-size: 13.5px; text-align: center; background: rgba(0,0,0,.55); }
+.live-player-status svg { width: 30px; height: 30px; animation: player-pulse 1.6s infinite; }
+.live-player-status.is-error { color: var(--red); }
+.live-player-status small { color: var(--muted); font-size: 11.5px; }
+.unmute-hint { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); min-height: 40px; display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 999px; background: #f5f5f7; color: #111114; font-size: 13.5px; font-weight: 600; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
+.unmute-hint svg { width: 16px; height: 16px; }
+.live-player-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; }
+.flip-x { transform: scaleX(-1); }
+@keyframes player-pulse { 50% { opacity: .4; } }
+
+@media (max-width: 760px) {
+  .live-player { padding: 0; }
+  .live-player-body { width: 100%; max-width: none; min-height: 100%; border-radius: 0; padding: 14px; }
+  .live-toolbar { flex-direction: column; align-items: stretch; }
+  .live-search { flex: 1 1 auto; }
+  .channel-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+  .live-player-controls .button { flex: 1 1 40%; }
+}
+
 /* iOS Safari 内存防护: 移动端关毛玻璃, 首页分区离屏不渲染 */
 .home-section { content-visibility: auto; contain-intrinsic-size: auto 420px; }
 @media (max-width: 760px) {

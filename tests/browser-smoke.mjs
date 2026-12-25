@@ -133,6 +133,11 @@ try {
 
   await step('built-in live source is fetched and parsed in the browser', async () => {
     await page.locator('[data-nav="live"]').click();
+    // 频道播放是默认页签：第一个仓库源渲染频道墙，HTTP/组播源带灰点标记。
+    await page.waitForSelector('.channel-card');
+    assert.ok((await page.locator('.channel-card').count()) > 100);
+    assert.ok((await page.locator('.channel-card.is-blocked').count()) > 0);
+    await page.locator('.live-tab', { hasText: '源管理' }).click();
     await page.waitForSelector('.live-card');
     assert.equal(await page.locator('.live-card').count(), config.lives.length);
     await page.locator('.live-card').first().locator('[data-action="check-live"]').click();
