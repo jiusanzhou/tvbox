@@ -32,7 +32,7 @@ function ChannelCard({ channel, favourite, onPlay, onFav }) {
   >
     <button className="channel-fav" data-action="toggle-fav" aria-label={favourite ? '取消收藏' : '收藏'} onClick={event => { event.stopPropagation(); onFav(channel); }}><Icon name="star" className={favourite ? 'is-fav' : ''} /></button>
     <span className="channel-logo">{channel.logo
-      ? <img src={channel.logo} alt="" loading="lazy" onError={event => { event.currentTarget.replaceWith(document.createTextNode(channel.name.slice(0, 1))); }} />
+      ? <img src={channel.logo} alt="" loading="lazy" decoding="async" onError={event => { event.currentTarget.replaceWith(document.createTextNode(channel.name.slice(0, 1))); }} />
       : channel.name.slice(0, 1)}</span>
     <p className="channel-name">{channel.name}</p>
     <span className={`channel-dot${playable ? ' ok' : ' blocked'}`} aria-label={playable ? '浏览器可播' : cls.reason} />
