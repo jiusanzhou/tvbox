@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T07:05:56.128Z",
+  "generatedAt": "2026-12-25T07:27:14.773Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2026-12-24"
+    "start": "2026-12-25",
+    "end": "2026-12-25"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-24T07:05:56.128Z",
+    "sourceUpdatedAt": "2026-12-25T07:27:14.773Z",
     "requested": 20,
     "matched": 20,
     "unmatched": 0,
@@ -47,7 +47,7 @@
       "backdropPath": "/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aAdnwqwkKX5PPcr8EdtaiA8AZVl.jpg",
       "rating": 9.7,
-      "voteCount": 3375399,
+      "voteCount": 3375626,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -64,7 +64,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 57.141,
+      "popularity": 59.2137,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -107,7 +107,7 @@
       "backdropPath": "/bBiZN1epQTu3F8iFLBuMhc4TRzr.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/5AFb0onaTd0Pbo5Q2uAVTFL8XTX.jpg",
       "rating": 9.6,
-      "voteCount": 2473775,
+      "voteCount": 2473952,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -121,7 +121,7 @@
         "China",
         "Hong Kong SAR China"
       ],
-      "popularity": 15.7569,
+      "popularity": 16.2125,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -164,7 +164,7 @@
       "backdropPath": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/lFYUkUPcFXDzZzSfkiCDsvHIJxj.jpg",
       "rating": 9.5,
-      "voteCount": 2551176,
+      "voteCount": 2551340,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -181,7 +181,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 39.6451,
+      "popularity": 40.8361,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -224,7 +224,7 @@
       "backdropPath": "/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pplybKImR7LKzSVzRylK6Cl4dzm.jpg",
       "rating": 9.5,
-      "voteCount": 2475776,
+      "voteCount": 2475937,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -245,7 +245,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 35.7642,
+      "popularity": 36.6027,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -288,7 +288,7 @@
       "backdropPath": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/dnwMqbndJpOEhoVqjlMU9U7LFle.jpg",
       "rating": 9.4,
-      "voteCount": 2589855,
+      "voteCount": 2590033,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -313,7 +313,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 47.1551,
+      "popularity": 49.0486,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -356,7 +356,7 @@
       "backdropPath": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/spQm5r317XPNHK1941ChWmqzkZs.jpg",
       "rating": 9.4,
-      "voteCount": 2250118,
+      "voteCount": 2250346,
       "mediaType": "movie",
       "genreTitle": "冒险",
       "genreItems": [
@@ -378,7 +378,7 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 79.925,
+      "popularity": 81.4127,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -421,7 +421,7 @@
       "backdropPath": "/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/84PPFpTTMO83bPy19v7JgdNklDp.jpg",
       "rating": 9.5,
-      "voteCount": 1509802,
+      "voteCount": 1509912,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -438,7 +438,7 @@
       "originCountries": [
         "Italy"
       ],
-      "popularity": 15.9182,
+      "popularity": 16.4326,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -481,7 +481,7 @@
       "backdropPath": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wT9bYGpoFnJGiRaRF9DErVjZ7qo.jpg",
       "rating": 9.4,
-      "voteCount": 2593423,
+      "voteCount": 2593549,
       "mediaType": "movie",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -545,7 +545,7 @@
       "backdropPath": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/89W962aAnPS3N3BdKgy2BvUhnCh.jpg",
       "rating": 9.4,
-      "voteCount": 2375685,
+      "voteCount": 2375865,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -567,7 +567,7 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 74.1987,
+      "popularity": 75.278,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -610,7 +610,7 @@
       "backdropPath": "/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nAnzFcqORitpwvRQPceIt4mcm8G.jpg",
       "rating": 9.4,
-      "voteCount": 2071619,
+      "voteCount": 2071817,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -627,7 +627,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 24.5337,
+      "popularity": 26.2547,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -670,7 +670,7 @@
       "backdropPath": "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7VR9AXYa3VYF20jDWfI7w9sSJ2D.jpg",
       "rating": 9.5,
-      "voteCount": 1269389,
+      "voteCount": 1269478,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -691,7 +691,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 23.7351,
+      "popularity": 23.8736,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -734,7 +734,7 @@
       "backdropPath": "/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fCRj02jAyqzDvPEUceFYEA7WmWM.jpg",
       "rating": 9.4,
-      "voteCount": 1568924,
+      "voteCount": 1569025,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -752,7 +752,7 @@
         "United Kingdom",
         "United States"
       ],
-      "popularity": 9.0963,
+      "popularity": 9.8675,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -795,7 +795,7 @@
       "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
       "rating": 9.3,
-      "voteCount": 1919914,
+      "voteCount": 1920041,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -812,7 +812,7 @@
       "originCountries": [
         "Italy"
       ],
-      "popularity": 6.2166,
+      "popularity": 6.059,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -855,7 +855,7 @@
       "backdropPath": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/6L0nYQqqEYPaSMjmsWH8dr8I4Sk.jpg",
       "rating": 9.3,
-      "voteCount": 2378597,
+      "voteCount": 2378827,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -880,7 +880,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 27.6668,
+      "popularity": 27.5068,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -923,7 +923,7 @@
       "backdropPath": "/u7kuUaySqXBVAtqEl9vkTkAzHV9.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3Kdkci7FE36fWcsuoeGFYApBBE1.jpg",
       "rating": 9.2,
-      "voteCount": 2117437,
+      "voteCount": 2117574,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -940,7 +940,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 10.0091,
+      "popularity": 10.0887,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -983,7 +983,7 @@
       "backdropPath": "/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/u4g3ZOWaxwObKPEh59qWJJjRdXu.jpg",
       "rating": 9.3,
-      "voteCount": 1536852,
+      "voteCount": 1536953,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -1004,7 +1004,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 25.9485,
+      "popularity": 28.0068,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1047,7 +1047,7 @@
       "backdropPath": "/12HJzHKv1mP9bHDSMmwxgy89ACK.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/d623rdQLxw7QhdP7ECsz1UkJrHl.jpg",
       "rating": 9.3,
-      "voteCount": 1502321,
+      "voteCount": 1502410,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1069,7 +1069,7 @@
         "France",
         "Switzerland"
       ],
-      "popularity": 5.8633,
+      "popularity": 6.7458,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1112,7 +1112,7 @@
       "backdropPath": "/evUB9YKE5IPPtQOchcEF6hS90BO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eooywjyO0xC2vpSmbaockc83bhI.jpg",
       "rating": 9.6,
-      "voteCount": 774343,
+      "voteCount": 774455,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1133,7 +1133,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 8.9915,
+      "popularity": 7.6598,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1176,7 +1176,7 @@
       "backdropPath": "/4Mm5l3TcKGynSNto0eyRJgBrkJ7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/Apy624adTXc4prITxtcVbEdUPUm.jpg",
       "rating": 9.3,
-      "voteCount": 1600761,
+      "voteCount": 1600878,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1197,7 +1197,7 @@
       "originCountries": [
         "Hong Kong SAR China"
       ],
-      "popularity": 7.869,
+      "popularity": 8.9147,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1240,7 +1240,7 @@
       "backdropPath": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/vtgPOrShQFkDm1PWY3TKrPmlS5i.jpg",
       "rating": 9.1,
-      "voteCount": 2048243,
+      "voteCount": 2048436,
       "mediaType": "movie",
       "genreTitle": "家庭",
       "genreItems": [
@@ -1265,7 +1265,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 27.65,
+      "popularity": 30.6204,
       "searchable": true,
       "searchSites": [
         "guangsu"
