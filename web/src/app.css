@@ -437,7 +437,8 @@ button:disabled { cursor: wait; opacity: .55; }
 
 svg.is-fav, .channel-fav:hover svg { fill: var(--amber); stroke: var(--amber); }
 
-.live-player { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; padding: 22px; background: rgba(4,4,6,.78); backdrop-filter: saturate(160%) blur(24px); -webkit-backdrop-filter: saturate(160%) blur(24px); }
+.live-player { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; padding: 22px; background: rgba(4,4,6,.94); } /* iOS Safari 全屏毛玻璃是内存崩源，改实色 */
+.channel-card { content-visibility: auto; contain-intrinsic-size: auto 104px; } /* 544 卡离屏不渲染不解码，同 .home-section 修法 */
 .live-player-body { width: min(980px, 100%); padding: 20px; border-radius: 20px; background: var(--surface-raised); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
 .live-player-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 14px; }
 .live-player-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
