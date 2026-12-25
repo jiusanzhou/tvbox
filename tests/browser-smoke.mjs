@@ -63,7 +63,7 @@ try {
     assert.match(await page.title(), /客厅控制台/);
     assert.equal(await page.locator('.hero-fact').nth(0).locator('strong').textContent(), String(config.sites.length));
     assert.equal(await page.locator('.hero-fact').nth(1).locator('strong').textContent(), String(config.lives.length));
-    const expectedPosters = rankEntries.reduce((sum, [, category]) => sum + Math.min(12, category.items.length), 0);
+    const expectedPosters = rankEntries.reduce((sum, [, category]) => sum + Math.min(8, category.items.length), 0); // Home 每列 slice(0, 8)
     assert.equal(await page.locator('.poster-card').count(), expectedPosters);
     const size = await page.locator('.poster-art').first().boundingBox();
     assert.ok(Math.abs(size.height / size.width - 1.5) < 0.02, JSON.stringify(size));

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { classifyStream } from '../lib/livestream.js';
 import { hostOf } from '../lib/format.js';
 import { Icon } from './Icon.jsx';
@@ -105,8 +106,9 @@ export function LivePlayer({ channel, favourite, onToggleFav, onClose, onPrev, o
     else shellRef.current?.requestFullscreen?.().catch(() => {});
   };
 
-  return <div className="live-player" ref={shellRef} role="dialog" aria-modal="true" aria-label={`正在播放 ${channel.name}`}>
-    <div className="live-player-body" onClick={event => { if (event.target === event.currentTarget) onClose(); }}>
+  // .view 的入场动画会创建 stacking context，覆盖层必须挂到 body 才能压过固定顶栏
+  return createPortal(<div className="live-player" ref={shellRef} role="dialog" aria-modal="true" aria-label={`正在播放 ${channel.name}`} onClick={event => { if (event.target === event.currentTarget) onClose(); }}>
+    <div className="live-player-body">
       <header className="live-player-head">
         <div className="live-player-title">
           {channel.logo ? <img src={channel.logo} alt="" loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; }} /> : null}
@@ -124,12 +126,16 @@ export function LivePlayer({ channel, favourite, onToggleFav, onClose, onPrev, o
         {status === 'playing' && muted ? <button className="unmute-hint" data-action="unmute" onClick={toggleMute}><Icon name="volume" />点击开启声音</button> : null}
       </div>
       <footer className="live-player-controls">
-        <button className="button button-secondary" data-action="prev-channel" onClick={onPrev || undefined} disabled={!onPrev}><Icon name="chevron" className="flip-x" />上一台</button>
-        <button className="button button-ghost" data-action="mute" onClick={toggleMute}><Icon name="volume" />{muted ? '已静音' : '有声音'}</button>
-        <button className="button button-ghost" data-action="fav-player" onClick={() => onToggleFav(channel)}><Icon name="star" className={favourite ? 'is-fav' : ''} />{favourite ? '已收藏' : '收藏'}</button>
-        <button className="button button-ghost" data-action="fullscreen" onClick={fullscreen}><Icon name="expand" />全屏</button>
-        <button className="button button-secondary" data-action="next-channel" onClick={onNext || undefined} disabled={!onNext}>下一台<Icon name="chevron" /></button>
+        <div className="channel-switch">
+          <button className="button button-secondary" data-action="prev-channel" onClick={onPrev || undefined} disabled={!onPrev}><Icon name="chevron" className="flip-x" />上一台</button>
+          <button className="button button-secondary" data-action="next-channel" onClick={onNext || undefined} disabled={!onNext}>下一台<Icon name="chevron" /></button>
+        </div>
+        <div className="utility-switch">
+          <button className="button button-ghost" data-action="mute" onClick={toggleMute}><Icon name="volume" />{muted ? '已静音' : '有声音'}</button>
+          <button className="button button-ghost" data-action="fav-player" onClick={() => onToggleFav(channel)}><Icon name="star" className={favourite ? 'is-fav' : ''} />{favourite ? '已收藏' : '收藏'}</button>
+          <button className="button button-ghost" data-action="fullscreen" onClick={fullscreen}><Icon name="expand" />全屏</button>
+        </div>
       </footer>
     </div>
-  </div>;
+  </div>, document.body);
 }

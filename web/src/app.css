@@ -452,7 +452,10 @@ svg.is-fav, .channel-fav:hover svg { fill: var(--amber); stroke: var(--amber); }
 .live-player-status small { color: var(--muted); font-size: 11.5px; }
 .unmute-hint { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); min-height: 40px; display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 999px; background: #f5f5f7; color: #111114; font-size: 13.5px; font-weight: 600; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
 .unmute-hint svg { width: 16px; height: 16px; }
-.live-player-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; }
+.live-player-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; margin-top: 16px; }
+.channel-switch { display: flex; gap: 10px; justify-content: center; }
+.channel-switch .button { flex: 1 1 0; }
+.utility-switch { display: flex; gap: 10px; justify-content: center; }
 .flip-x { transform: scaleX(-1); }
 @keyframes player-pulse { 50% { opacity: .4; } }
 
@@ -462,7 +465,8 @@ svg.is-fav, .channel-fav:hover svg { fill: var(--amber); stroke: var(--amber); }
   .live-toolbar { flex-direction: column; align-items: stretch; }
   .live-search { flex: 1 1 auto; }
   .channel-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
-  .live-player-controls .button { flex: 1 1 40%; }
+  .live-player-controls { flex-direction: column; align-items: stretch; }
+  .channel-switch .button, .utility-switch .button { flex: 1 1 0; }
 }
 
 /* iOS Safari 内存防护: 移动端关毛玻璃, 首页分区离屏不渲染 */
