@@ -9,8 +9,8 @@ function Hero({ item, category, rank, config, onDetail, onCopyDefault }) {
   const [backdropLoaded, setBackdropLoaded] = useState(false);
   const [backdropFailed, setBackdropFailed] = useState(false);
   const [logoFailed, setLogoFailed] = useState(false);
-  const backdrop = mediaUrl(item.backdropPath, 'original');
-  const logo = mediaUrl(item.logoPath, 'w500');
+  const backdrop = mediaUrl(item.backdropPath, 'w1280');
+  const logo = mediaUrl(item.logoPath, 'w342');
   const categories = getRankCategories(rank);
 
   return <section className="hero" aria-labelledby="hero-title">
@@ -35,7 +35,7 @@ export function Home({ rank, config, sites, onDetail, onCopyDefault }) {
   return <div className="view home-view">
     <Hero key={`${featuredCategory}:${featured.id}`} item={featured} category={featuredCategory} rank={rank} config={config} onDetail={onDetail} onCopyDefault={onCopyDefault} />
     {categories.map(({ key, label, count }) => {
-      const items = filterRankItems(rank, key).slice(0, 12);
+      const items = filterRankItems(rank, key).slice(0, 8);
       if (!items.length) return null;
       return <section className="home-section" data-category={key} key={key}>
         <div className="section-heading"><div><h2>{label}</h2><p>{count} 部作品 · {rank.date} · 支持方向键浏览</p></div><a className="section-link" href={`#rank/${encodeURIComponent(key)}`}>查看全部<Icon name="chevron" /></a></div>

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:07:44.703Z",
+  "generatedAt": "2026-12-25T07:27:20.442Z",
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-16"
+    "start": "2026-12-25",
+    "end": "2026-12-25"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-16T12:07:44.703Z",
+    "sourceUpdatedAt": "2026-12-25T07:27:20.442Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -33,141 +33,10 @@
   },
   "items": [
     {
-      "id": "294607",
-      "type": "tmdb",
-      "tmdbId": 294607,
-      "rank": 1,
-      "title": "Trinity",
-      "originalTitle": "Trinity",
-      "description": "一位英勇的女海军军官与外表魅力十足的国防部长产生了感情，却渐渐发现他可能是一场危险阴谋的核心人物。",
-      "releaseDate": "2026",
-      "logoPath": "/9qMQpOYwsmpF25T0u5Mp6DpciMP.png",
-      "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/57HDehyGb3HDLah0infmvT8padS.jpg",
-      "rating": 6.093,
-      "voteCount": 81,
-      "mediaType": "tv",
-      "genreTitle": "War & Politics",
-      "genreItems": [
-        {
-          "id": "10768",
-          "title": "War & Politics"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States",
-        "United Kingdom"
-      ],
-      "popularity": 36.6311,
-      "netflix": {
-        "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 1,
-        "weeklyViews": 8500000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "30076",
-          "name": "杰德·默丘里奥"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1216606",
-          "name": "古古·姆巴塔-劳"
-        },
-        {
-          "id": "512991",
-          "name": "理查德·麦登"
-        },
-        {
-          "id": "81391",
-          "name": "豪尔赫·丹尼尔·帕尔多"
-        },
-        {
-          "id": "4726",
-          "name": "马西娅·盖伊·哈登"
-        }
-      ]
-    },
-    {
-      "id": "288672",
-      "type": "tmdb",
-      "tmdbId": 288672,
-      "rank": 2,
-      "title": "Pride and Prejudice",
-      "originalTitle": "Pride and Prejudice",
-      "description": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
-      "releaseDate": "2026",
-      "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
-      "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
-      "rating": 5.778,
-      "voteCount": 45,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom"
-      ],
-      "popularity": 25.9929,
-      "netflix": {
-        "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 2,
-        "weeklyViews": 8100000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "3557876",
-          "name": "Dolly Alderton"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2324569",
-          "name": "艾玛·科林"
-        },
-        {
-          "id": "1334638",
-          "name": "杰克·劳登"
-        },
-        {
-          "id": "17328",
-          "name": "卢夫斯·塞维尔"
-        },
-        {
-          "id": "39187",
-          "name": "奥利维娅·科尔曼"
-        }
-      ]
-    },
-    {
       "id": "270596",
       "type": "tmdb",
       "tmdbId": 270596,
-      "rank": 3,
+      "rank": 1,
       "title": "The Murder of JonBenét Ramsey",
       "originalTitle": "The Murder of JonBenét Ramsey",
       "description": "女儿遇害后，佩茜和约翰·拉姆齐在悲痛中承受着外界的审视与质疑，而一场漏洞百出的调查也在各方冲突和媒体狂热的裹挟下逐渐失控。",
@@ -175,8 +44,8 @@
       "logoPath": "/3utdzfGY2B6peA7ytyR3juxhrn8.png",
       "backdropPath": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
-      "rating": 7.2,
-      "voteCount": 20,
+      "rating": 7.061,
+      "voteCount": 33,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -193,13 +62,13 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 38.2796,
+      "popularity": 17.6767,
       "netflix": {
         "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 3,
-        "weeklyViews": 7900000,
-        "weeksInTop10": 1
+        "week": "2026-12-20",
+        "weeklyRank": 1,
+        "weeklyViews": 12000000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -229,179 +98,259 @@
       ]
     },
     {
-      "id": "244447",
+      "id": "294607",
       "type": "tmdb",
-      "tmdbId": 244447,
-      "rank": 4,
-      "title": "The Hunting Wives",
-      "originalTitle": "The Hunting Wives",
-      "description": "改编自美国作家梅·科布的同名小说。苏菲和家人从波士顿搬到德克萨斯州，在那里结识了一位魅力十足的富有名媛。两人关系日渐亲密，苏菲逐渐沉迷于欲望、诱惑与谋杀交织的危险世界。",
-      "releaseDate": "2025",
-      "logoPath": "/z83UDjkm78Witbl3IYa5w2qcgD5.png",
-      "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
-      "rating": 6.913,
-      "voteCount": 138,
+      "tmdbId": 294607,
+      "rank": 2,
+      "title": "Trinity",
+      "originalTitle": "Trinity",
+      "description": "一位英勇的女海军军官与外表魅力十足的国防部长产生了感情，却渐渐发现他可能是一场危险阴谋的核心人物。",
+      "releaseDate": "2026",
+      "logoPath": "/9qMQpOYwsmpF25T0u5Mp6DpciMP.png",
+      "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/57HDehyGb3HDLah0infmvT8padS.jpg",
+      "rating": 6,
+      "voteCount": 91,
       "mediaType": "tv",
-      "genreTitle": "剧情",
+      "genreTitle": "War & Politics",
       "genreItems": [
+        {
+          "id": "10768",
+          "title": "War & Politics"
+        },
         {
           "id": "18",
           "title": "剧情"
         },
         {
-          "id": "9648",
-          "title": "悬疑"
+          "id": "80",
+          "title": "犯罪"
         }
       ],
       "language": "en",
       "originCountries": [
-        "United States"
+        "United States",
+        "United Kingdom"
       ],
-      "popularity": 52.4584,
+      "popularity": 25.014,
       "netflix": {
         "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 4,
-        "weeklyViews": 3900000,
+        "week": "2026-12-20",
+        "weeklyRank": 2,
+        "weeklyViews": 3700000,
         "weeksInTop10": 3
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1100726",
-          "name": "Rebecca Perry Cutter"
+          "id": "30076",
+          "name": "杰德·默丘里奥"
         }
       ],
       "actors": [
         {
-          "id": "29221",
-          "name": "布列塔尼·斯诺"
+          "id": "1216606",
+          "name": "古古·姆巴塔-劳"
         },
         {
-          "id": "50463",
-          "name": "玛琳·阿克曼"
+          "id": "512991",
+          "name": "理查德·麦登"
         },
         {
-          "id": "109151",
-          "name": "杰米·雷·纽曼"
+          "id": "81391",
+          "name": "豪尔赫·丹尼尔·帕尔多"
         },
         {
-          "id": "1284084",
-          "name": "伊万·乔尼凯特"
+          "id": "4726",
+          "name": "马西娅·盖伊·哈登"
         }
       ]
     },
     {
-      "id": "87826",
+      "id": "124364",
       "type": "tmdb",
-      "tmdbId": 87826,
-      "rank": 5,
-      "title": "Selling Sunset",
-      "originalTitle": "Selling Sunset",
-      "description": "奥本海姆集团的精英经纪人致力于向洛杉矶的有钱买家推销奢华生活，因此人际关系决定一切，而这往往意味着各种明争暗斗。",
-      "releaseDate": "2019",
-      "logoPath": "/939qWxleh2t00WVIfRmQ32ufolY.png",
-      "backdropPath": "/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tncy23LyA3OXsVmyH1tlqjvL7eF.jpg",
-      "rating": 6.565,
-      "voteCount": 69,
+      "tmdbId": 124364,
+      "rank": 3,
+      "title": "From",
+      "originalTitle": "FROM",
+      "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+      "releaseDate": "2022",
+      "logoPath": "/u5OjhMouqCTE2VCBaLC6bCxO0SL.png",
+      "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+      "rating": 8.5,
+      "voteCount": 4566,
       "mediaType": "tv",
-      "genreTitle": "真人秀",
+      "genreTitle": "悬疑",
       "genreItems": [
         {
-          "id": "10764",
-          "title": "真人秀"
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 21.219,
+      "popularity": 149.8936,
       "netflix": {
         "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 5,
-        "weeklyViews": 3500000,
-        "weeksInTop10": 1
+        "week": "2026-12-20",
+        "weeklyRank": 3,
+        "weeklyViews": 3700000,
+        "weeksInTop10": 6
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1491139",
-          "name": "Adam DiVello"
+          "id": "2347147",
+          "name": "John Griffin"
         }
       ],
       "actors": [
         {
-          "id": "3902270",
-          "name": "Brett Oppenheim"
+          "id": "6195",
+          "name": "哈罗德·佩里诺"
         },
         {
-          "id": "3902271",
-          "name": "Jason Oppenheim"
+          "id": "5887",
+          "name": "卡塔琳娜·桑迪诺·莫雷诺"
         },
         {
-          "id": "938293",
-          "name": "Christine Quinn"
+          "id": "1927025",
+          "name": "里奇·何"
         },
         {
-          "id": "220013",
-          "name": "Heather Rae El Moussa"
+          "id": "60089",
+          "name": "大卫·阿尔裴"
         }
       ]
     },
     {
-      "id": "336605",
+      "id": "288672",
       "type": "tmdb",
-      "tmdbId": 336605,
-      "rank": 6,
-      "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
-      "originalTitle": "Gabby's Dollhouse: Makers and Bakers Holiday",
-      "description": "　　节目源自DreamWorks Animation的儿童动画品牌《Gabby's Dollhouse》。参赛者由年轻的烘焙爱好者与手工创作者组成搭档，参加以娃娃屋世界为灵感的烘焙和创意制作挑战，将想象力转化为实际作品。",
+      "tmdbId": 288672,
+      "rank": 4,
+      "title": "Pride and Prejudice",
+      "originalTitle": "Pride and Prejudice",
+      "description": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
       "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-      "rating": 0.5,
-      "voteCount": 1,
+      "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
+      "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
+      "rating": 6.205,
+      "voteCount": 56,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom"
+      ],
+      "popularity": 18.2967,
+      "netflix": {
+        "category": "TV (English)",
+        "week": "2026-12-20",
+        "weeklyRank": 4,
+        "weeklyViews": 3400000,
+        "weeksInTop10": 3
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "2324569",
+          "name": "艾玛·科林"
+        },
+        {
+          "id": "1334638",
+          "name": "杰克·劳登"
+        },
+        {
+          "id": "17328",
+          "name": "卢夫斯·塞维尔"
+        },
+        {
+          "id": "39187",
+          "name": "奥利维娅·科尔曼"
+        }
+      ]
+    },
+    {
+      "id": "342511",
+      "type": "tmdb",
+      "tmdbId": 342511,
+      "rank": 5,
+      "title": "Raising The Cannons",
+      "originalTitle": "Raising the Cannons",
+      "description": "在这档真人秀节目中，看超级巨星尼克·卡农如何与6位女子共同养育12个儿女，一揭他新闻话题背后的戏剧化日常。",
+      "releaseDate": "2026",
+      "logoPath": "/mV2TA67xkhYKTUvZiP75rCdWlJB.png",
+      "backdropPath": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+      "rating": 3,
+      "voteCount": 2,
       "mediaType": "tv",
       "genreTitle": "真人秀",
       "genreItems": [
         {
           "id": "10764",
           "title": "真人秀"
-        },
-        {
-          "id": "10762",
-          "title": "儿童"
         }
       ],
       "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 3.1415,
+      "originCountries": [],
+      "popularity": 7.9982,
       "netflix": {
         "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 6,
-        "weeklyViews": 3100000,
+        "week": "2026-12-20",
+        "weeklyRank": 5,
+        "weeklyViews": 3300000,
         "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [],
-      "actors": []
+      "actors": [
+        {
+          "id": "36811",
+          "name": "尼克·卡农"
+        },
+        {
+          "id": "6751841",
+          "name": "Abby De La Rosa"
+        },
+        {
+          "id": "6751843",
+          "name": "Alyssa Scott"
+        },
+        {
+          "id": "4158397",
+          "name": "Bre Tiesi"
+        }
+      ]
     },
     {
       "id": "244447",
       "type": "tmdb",
       "tmdbId": 244447,
-      "rank": 7,
+      "rank": 6,
       "title": "The Hunting Wives",
       "originalTitle": "The Hunting Wives",
       "description": "改编自美国作家梅·科布的同名小说。苏菲和家人从波士顿搬到德克萨斯州，在那里结识了一位魅力十足的富有名媛。两人关系日渐亲密，苏菲逐渐沉迷于欲望、诱惑与谋杀交织的危险世界。",
@@ -409,8 +358,8 @@
       "logoPath": "/z83UDjkm78Witbl3IYa5w2qcgD5.png",
       "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
-      "rating": 6.913,
-      "voteCount": 138,
+      "rating": 6.9,
+      "voteCount": 140,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -427,13 +376,13 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 52.4584,
+      "popularity": 37.1776,
       "netflix": {
         "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 7,
-        "weeklyViews": 3100000,
-        "weeksInTop10": 7
+        "week": "2026-12-20",
+        "weeklyRank": 6,
+        "weeklyViews": 2600000,
+        "weeksInTop10": 4
       },
       "searchable": false,
       "searchSites": [],
@@ -466,16 +415,16 @@
       "id": "291507",
       "type": "tmdb",
       "tmdbId": 291507,
-      "rank": 8,
+      "rank": 7,
       "title": "The Body",
       "originalTitle": "The Body",
       "description": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
       "releaseDate": "2026",
       "logoPath": "/oX9TIZJ764CvMhgEpuQX4wvdYfP.png",
-      "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+      "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-      "rating": 8.027,
-      "voteCount": 238,
+      "rating": 8,
+      "voteCount": 258,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -492,13 +441,13 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 66.0185,
+      "popularity": 51.021,
       "netflix": {
         "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 8,
-        "weeklyViews": 2900000,
-        "weeksInTop10": 5
+        "week": "2026-12-20",
+        "weeklyRank": 7,
+        "weeklyViews": 2200000,
+        "weeksInTop10": 6
       },
       "searchable": false,
       "searchSites": [],
@@ -528,10 +477,136 @@
       ]
     },
     {
+      "id": "244447",
+      "type": "tmdb",
+      "tmdbId": 244447,
+      "rank": 8,
+      "title": "The Hunting Wives",
+      "originalTitle": "The Hunting Wives",
+      "description": "改编自美国作家梅·科布的同名小说。苏菲和家人从波士顿搬到德克萨斯州，在那里结识了一位魅力十足的富有名媛。两人关系日渐亲密，苏菲逐渐沉迷于欲望、诱惑与谋杀交织的危险世界。",
+      "releaseDate": "2025",
+      "logoPath": "/z83UDjkm78Witbl3IYa5w2qcgD5.png",
+      "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
+      "rating": 6.9,
+      "voteCount": 140,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 37.1776,
+      "netflix": {
+        "category": "TV (English)",
+        "week": "2026-12-20",
+        "weeklyRank": 8,
+        "weeklyViews": 2100000,
+        "weeksInTop10": 8
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1100726",
+          "name": "Rebecca Perry Cutter"
+        }
+      ],
+      "actors": [
+        {
+          "id": "29221",
+          "name": "布列塔尼·斯诺"
+        },
+        {
+          "id": "50463",
+          "name": "玛琳·阿克曼"
+        },
+        {
+          "id": "109151",
+          "name": "杰米·雷·纽曼"
+        },
+        {
+          "id": "1284084",
+          "name": "伊万·乔尼凯特"
+        }
+      ]
+    },
+    {
+      "id": "258124",
+      "type": "tmdb",
+      "tmdbId": 258124,
+      "rank": 9,
+      "title": "Danny Go!",
+      "originalTitle": "Danny Go!",
+      "description": "谁准备好跳舞、唱歌和玩耍了？快来加入 Danny Go 和小伙伴们，一起体验户外冒险、放松身心的活动以及孩子们喜爱的互动学习游戏吧！",
+      "releaseDate": "2019",
+      "logoPath": "/zchJPiSX8b7N1af3GtZ3ER5E3kB.png",
+      "backdropPath": "/kdf8S6J2z4FfXKhlM5x8UUeJCjD.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg",
+      "rating": 8,
+      "voteCount": 1,
+      "mediaType": "tv",
+      "genreTitle": "儿童",
+      "genreItems": [
+        {
+          "id": "10762",
+          "title": "儿童"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 2.3242,
+      "netflix": {
+        "category": "TV (English)",
+        "week": "2026-12-20",
+        "weeklyRank": 9,
+        "weeklyViews": 2000000,
+        "weeksInTop10": 2
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "6009419",
+          "name": "Daniel Coleman"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6009419",
+          "name": "Daniel Coleman"
+        },
+        {
+          "id": "6118808",
+          "name": "Matthew Padgett"
+        },
+        {
+          "id": "6118809",
+          "name": "Michael Finster"
+        },
+        {
+          "id": "6118810",
+          "name": "Mindy Coleman"
+        }
+      ]
+    },
+    {
       "id": "4656",
       "type": "tmdb",
       "tmdbId": 4656,
-      "rank": 9,
+      "rank": 10,
       "title": "Raw",
       "originalTitle": "Raw",
       "description": "RAW是世界摔跤娱乐公司（World Wrestling Entertainment，简称：WWE）旗下历史最悠久的节目品牌。自1993年首播已已经播出了超过1000期，是北美职业体育历史上寿命最长的电视节目。“Raw is War”是Raw品牌最早的品牌含义。通俗地说，就是利用了War这样的一个单词来表现自己品牌节目的硬朗和激烈程度。由于顶尖选手的出色发挥，RAW这个品牌很快就深入人心，成为了WWE的标志。",
@@ -553,12 +628,12 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 303.5466,
+      "popularity": 168.9438,
       "netflix": {
         "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 9,
-        "weeklyViews": 2300000,
+        "week": "2026-12-20",
+        "weeklyRank": 10,
+        "weeklyViews": 1800000,
         "weeksInTop10": 1
       },
       "searchable": false,
@@ -572,75 +647,6 @@
       "actors": []
     },
     {
-      "id": "124364",
-      "type": "tmdb",
-      "tmdbId": 124364,
-      "rank": 10,
-      "title": "From",
-      "originalTitle": "FROM",
-      "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-      "releaseDate": "2022",
-      "logoPath": "/1DVpF549paG5JS38fzA8yMTB779.png",
-      "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-      "rating": 8.484,
-      "voteCount": 4534,
-      "mediaType": "tv",
-      "genreTitle": "悬疑",
-      "genreItems": [
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 168.0955,
-      "netflix": {
-        "category": "TV (English)",
-        "week": "2026-12-13",
-        "weeklyRank": 10,
-        "weeklyViews": 2200000,
-        "weeksInTop10": 5
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2347147",
-          "name": "John Griffin"
-        }
-      ],
-      "actors": [
-        {
-          "id": "6195",
-          "name": "哈罗德·佩里诺"
-        },
-        {
-          "id": "5887",
-          "name": "卡塔琳娜·桑迪诺·莫雷诺"
-        },
-        {
-          "id": "1927025",
-          "name": "里奇·何"
-        },
-        {
-          "id": "60089",
-          "name": "大卫·阿尔裴"
-        }
-      ]
-    },
-    {
       "id": "336108",
       "type": "tmdb",
       "tmdbId": 336108,
@@ -652,8 +658,8 @@
       "logoPath": "/uKs8DB0e9ifW6SoU8zCkLtUmxZX.png",
       "backdropPath": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pAl63daEmh67C66aXSQMMGWt93E.jpg",
-      "rating": 5.909,
-      "voteCount": 11,
+      "rating": 6.8,
+      "voteCount": 21,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -670,13 +676,13 @@
       "originCountries": [
         "Brazil"
       ],
-      "popularity": 65.9672,
+      "popularity": 36.9227,
       "netflix": {
         "category": "TV (Non-English)",
-        "week": "2026-12-13",
+        "week": "2026-12-20",
         "weeklyRank": 1,
-        "weeklyViews": 6000000,
-        "weeksInTop10": 1
+        "weeklyViews": 7500000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -706,19 +712,257 @@
       ]
     },
     {
-      "id": "340516",
+      "id": "256726",
       "type": "tmdb",
-      "tmdbId": 340516,
+      "tmdbId": 256726,
       "rank": 2,
-      "title": "The December Breeze",
-      "originalTitle": "En diciembre llegaban las brisas",
-      "description": "四位来自哥伦比亚上流社会的女子挑战传统规范，发现唯有正视欲望，才能主宰自己的命运。",
+      "title": "Tantara",
+      "originalTitle": "천천히 강렬하게",
+      "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
       "releaseDate": "2026",
-      "logoPath": "/9OkgNdtMV11aSXe5h5J9iP3A0Y9.png",
-      "backdropPath": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-      "rating": 9,
-      "voteCount": 2,
+      "logoPath": "/ioP6flwDFLD3eLYdscXSg6KKNIw.png",
+      "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
+      "rating": 7.8,
+      "voteCount": 20,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ko",
+      "originCountries": [
+        "South Korea"
+      ],
+      "popularity": 73.065,
+      "netflix": {
+        "category": "TV (Non-English)",
+        "week": "2026-12-20",
+        "weeklyRank": 2,
+        "weeklyViews": 3000000,
+        "weeksInTop10": 2
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1803427",
+          "name": "李允贞"
+        }
+      ],
+      "actors": [
+        {
+          "id": "74421",
+          "name": "宋慧乔"
+        },
+        {
+          "id": "150903",
+          "name": "孔刘"
+        },
+        {
+          "id": "1374514",
+          "name": "金雪炫"
+        },
+        {
+          "id": "1248450",
+          "name": "车胜元"
+        }
+      ]
+    },
+    {
+      "id": "320759",
+      "type": "tmdb",
+      "tmdbId": 320759,
+      "rank": 3,
+      "title": "Hide and See!",
+      "originalTitle": "Sonra Gözler Görür",
+      "description": "无畏的记者调查一桩谋杀案，让宁静小镇里错综复杂的人际纠葛与深埋的秘密逐一曝光，惊人真相也接连浮现。",
+      "releaseDate": "2026",
+      "logoPath": "/fHw37GHJmRyluBnvz4m58kgwmMm.png",
+      "backdropPath": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/iUvi21M0MDU4AQRWcAU6nwkZ7j4.jpg",
+      "rating": 6.1,
+      "voteCount": 7,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "tr",
+      "originCountries": [
+        "Turkey"
+      ],
+      "popularity": 27.4354,
+      "netflix": {
+        "category": "TV (Non-English)",
+        "week": "2026-12-20",
+        "weeklyRank": 3,
+        "weeklyViews": 2500000,
+        "weeksInTop10": 1
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1255442",
+          "name": "Ece Yörenç"
+        }
+      ],
+      "actors": [
+        {
+          "id": "238632",
+          "name": "Şevval Sam"
+        },
+        {
+          "id": "121426",
+          "name": "Okan Yalabık"
+        },
+        {
+          "id": "588715",
+          "name": "Fırat Çelik"
+        },
+        {
+          "id": "1829151",
+          "name": "Cem Yiğit Üzümoğlu"
+        }
+      ]
+    },
+    {
+      "id": "344510",
+      "type": "tmdb",
+      "tmdbId": 344510,
+      "rank": 4,
+      "title": "Million Dollar Secret: Mexico",
+      "originalTitle": "Secreto Millonario",
+      "description": "在这个竞争激烈的竞赛节目中，12 位嘉宾必须找到隐藏在他们中间的神秘百万富翁，并避免被淘汰，才能保住奖金并赢得比赛。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+      "rating": 7,
+      "voteCount": 1,
+      "mediaType": "tv",
+      "genreTitle": "真人秀",
+      "genreItems": [
+        {
+          "id": "10764",
+          "title": "真人秀"
+        }
+      ],
+      "language": "es",
+      "originCountries": [],
+      "popularity": 8.6637,
+      "netflix": {
+        "category": "TV (Non-English)",
+        "week": "2026-12-20",
+        "weeklyRank": 4,
+        "weeklyViews": 2200000,
+        "weeksInTop10": 1
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "6719952",
+          "name": "Adela Micha"
+        }
+      ]
+    },
+    {
+      "id": "287230",
+      "type": "tmdb",
+      "tmdbId": 287230,
+      "rank": 5,
+      "title": "The Cage",
+      "originalTitle": "The Cage",
+      "description": "",
+      "releaseDate": "2026",
+      "logoPath": "/mwkifDpZRLU6kyNiO33ZPpWeAqY.png",
+      "backdropPath": "/biL1DowUN0htUUnldrsFz828A7M.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/hAcICUwR1wuP4PzGaVWlMVhD50l.jpg",
+      "rating": 7.4,
+      "voteCount": 15,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "Ireland",
+        "United Kingdom"
+      ],
+      "popularity": 5.1979,
+      "netflix": {
+        "category": "TV (Non-English)",
+        "week": "2026-12-20",
+        "weeklyRank": 5,
+        "weeklyViews": 1800000,
+        "weeksInTop10": 1
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "3396626",
+          "name": "Tony Schumacher"
+        }
+      ],
+      "actors": [
+        {
+          "id": "110080",
+          "name": "谢里丹·史密斯"
+        },
+        {
+          "id": "126171",
+          "name": "迈克尔·索恰"
+        },
+        {
+          "id": "11855",
+          "name": "杰拉尔丁·詹姆斯"
+        },
+        {
+          "id": "183538",
+          "name": "Barry Sloane"
+        }
+      ]
+    },
+    {
+      "id": "338562",
+      "type": "tmdb",
+      "tmdbId": 338562,
+      "rank": 6,
+      "title": "Alicia's Law",
+      "originalTitle": "La ley de Alicia",
+      "description": "在苦心经营的生活分崩离析后，阿莉西亚重返律政行业，并发现重振事业也意味着重新定义自我。",
+      "releaseDate": "2026",
+      "logoPath": "/tjyXOAdgSKQqZxQYf6ZrHIO29mn.png",
+      "backdropPath": "/lLe33xZHo18XofkJqyBtJbsypXO.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wYIvIX9JNKoJ4x178GvqeBB62KK.jpg",
+      "rating": 6.763,
+      "voteCount": 19,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -729,40 +973,36 @@
       ],
       "language": "es",
       "originCountries": [
-        "Colombia"
+        "Mexico",
+        "United States"
       ],
-      "popularity": 13.2695,
+      "popularity": 12.5968,
       "netflix": {
         "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 2,
-        "weeklyViews": 3000000,
-        "weeksInTop10": 1
+        "week": "2026-12-20",
+        "weeklyRank": 6,
+        "weeklyViews": 1800000,
+        "weeksInTop10": 6
       },
       "searchable": false,
       "searchSites": [],
-      "directors": [
-        {
-          "id": "4800697",
-          "name": "Claudia Pedraza"
-        }
-      ],
+      "directors": [],
       "actors": [
         {
-          "id": "6479055",
-          "name": "Daniella Reyes"
+          "id": "1303064",
+          "name": "Fernanda Castillo"
         },
         {
-          "id": "2919104",
-          "name": "弗朗西斯卡·埃斯特维兹"
+          "id": "85560",
+          "name": "Michel Brown"
         },
         {
-          "id": "4709816",
-          "name": "Melanie Dell’Olmo"
+          "id": "3251596",
+          "name": "Claudio Roca"
         },
         {
-          "id": "4041219",
-          "name": "Valentina Duque"
+          "id": "112209",
+          "name": "Juan Manuel Bernal"
         }
       ]
     },
@@ -770,7 +1010,7 @@
       "id": "338215",
       "type": "tmdb",
       "tmdbId": 338215,
-      "rank": 3,
+      "rank": 7,
       "title": "The Riot",
       "originalTitle": "Bunt",
       "description": "时值1989年刚步入民主的波兰，老练囚犯与政坛新星必须分秒必争，在旧习根深蒂固的墨洛契监狱阻止一场血腥冲突。",
@@ -778,8 +1018,8 @@
       "logoPath": "/pq5fJ6gn6nt5TBThsvyTmWylu8w.png",
       "backdropPath": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "rating": 7.5,
-      "voteCount": 17,
+      "rating": 7.4,
+      "voteCount": 21,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -792,13 +1032,13 @@
       "originCountries": [
         "Poland"
       ],
-      "popularity": 22.0063,
+      "popularity": 10.0714,
       "netflix": {
         "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 3,
-        "weeklyViews": 2900000,
-        "weeksInTop10": 1
+        "week": "2026-12-20",
+        "weeklyRank": 7,
+        "weeklyViews": 1600000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -831,7 +1071,7 @@
       "id": "314647",
       "type": "tmdb",
       "tmdbId": 314647,
-      "rank": 4,
+      "rank": 8,
       "title": "Gift",
       "originalTitle": "GIFT",
       "description": "本剧以轮椅橄榄球为舞台，讲述性格孤僻的天才宇宙物理学家伍铁文人（堤真一 饰），意外接触到由表姐执教的弱旅“烈焰公牛”。球队长期无胜、矛盾重重，他却把“问题成堆”视为最有趣的难题，夸口要带队夺冠。从不懂规则到深入其中，他在为球队拆解战术与人心困局的过程中，逐渐与队员真心碰撞，也开 始直面自己封闭孤独的人生伤口。这是一段关于羁绊、理解与重生的热血物语。",
@@ -853,13 +1093,13 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 14.0442,
+      "popularity": 8.8968,
       "netflix": {
         "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 4,
-        "weeklyViews": 2000000,
-        "weeksInTop10": 1
+        "week": "2026-12-20",
+        "weeklyRank": 8,
+        "weeklyViews": 1400000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -884,202 +1124,19 @@
       ]
     },
     {
-      "id": "281722",
+      "id": "340516",
       "type": "tmdb",
-      "tmdbId": 281722,
-      "rank": 5,
-      "title": "O Saathi Re: The Shape of Desire",
-      "originalTitle": "ओ साथी रे",
-      "description": "卡兰发现妻子罗希妮出轨后，仍一心帮助她活出精彩人生，哪怕这意味着自己将深受煎熬。",
+      "tmdbId": 340516,
+      "rank": 9,
+      "title": "The December Breeze",
+      "originalTitle": "En diciembre llegaban las brisas",
+      "description": "四位来自哥伦比亚上流社会的女子挑战传统规范，发现唯有正视欲望，才能主宰自己的命运。",
       "releaseDate": "2026",
-      "logoPath": "/6bXv7YapIuR3woFadjnzBdKgjRz.png",
-      "backdropPath": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
-      "rating": 3.7,
-      "voteCount": 3,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "hi",
-      "originCountries": [
-        "India"
-      ],
-      "popularity": 6.0392,
-      "netflix": {
-        "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 5,
-        "weeklyViews": 2000000,
-        "weeksInTop10": 1
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1336525",
-          "name": "Arif Ali"
-        }
-      ],
-      "actors": [
-        {
-          "id": "88797",
-          "name": "阿娣提·拉奥·希达里"
-        },
-        {
-          "id": "1059474",
-          "name": "Avinash Tiwary"
-        },
-        {
-          "id": "52263",
-          "name": "अर्जुन रामपाल"
-        },
-        {
-          "id": "87305",
-          "name": "阿萨斯·钱纳"
-        }
-      ]
-    },
-    {
-      "id": "256726",
-      "type": "tmdb",
-      "tmdbId": 256726,
-      "rank": 6,
-      "title": "Tantara",
-      "originalTitle": "천천히 강렬하게",
-      "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
-      "releaseDate": "2026",
-      "logoPath": "/ioP6flwDFLD3eLYdscXSg6KKNIw.png",
-      "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/gkWetqp6No0ADqS8hHN4fTpgZul.jpg",
-      "rating": 7.8,
-      "voteCount": 15,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 69.3038,
-      "netflix": {
-        "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 6,
-        "weeklyViews": 1900000,
-        "weeksInTop10": 1
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1803427",
-          "name": "이윤정"
-        }
-      ],
-      "actors": [
-        {
-          "id": "74421",
-          "name": "宋慧乔"
-        },
-        {
-          "id": "150903",
-          "name": "孔刘"
-        },
-        {
-          "id": "1374514",
-          "name": "金雪炫"
-        },
-        {
-          "id": "1248450",
-          "name": "车胜元"
-        }
-      ]
-    },
-    {
-      "id": "294025",
-      "type": "tmdb",
-      "tmdbId": 294025,
-      "rank": 7,
-      "title": "HONEY TRAP",
-      "originalTitle": "Honey Trap",
-      "description": "从甜蜜诱惑到意外邂逅，恶作剧的目标人物在不知不觉中落入悄然出现在日常生活中的“陷阱”。\n\n　　参与者可能邂逅一位令自己觉得高攀不起的人，意外预感到爱情的到来，听见夜晚城市的甜蜜低语，或期待开启新生活；但也可能因一夜情陷入困境，或遭到心爱之人的背叛。多个甜蜜陷阱同时设下，牵动着目标人物的情绪，让他们濒临崩溃。\n\n　　当这些恶作剧的目标人物从天堂坠入地狱，从狂喜陷入绝望，他们真实而此前不为人知的一面也逐渐显露。而原本各自展开的故事最终交织在一起，事情的发展出现谁也没料到的转折。",
-      "releaseDate": "2025",
-      "logoPath": "/hBqBzogPOJPw3B9rA4vOFwmQxkk.png",
-      "backdropPath": "/cWapmPfCuokqTqYgP6ZcxAjjSK4.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ryyJvnMc3YQb27s1kIgHBqigCqR.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ms",
-      "originCountries": [
-        "Malaysia"
-      ],
-      "popularity": 3.0559,
-      "netflix": {
-        "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 7,
-        "weeklyViews": 1700000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2591228",
-          "name": "Imran Sheik"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2938228",
-          "name": "Nina Kho"
-        },
-        {
-          "id": "4036668",
-          "name": "Syarul Ezani"
-        },
-        {
-          "id": "2460349",
-          "name": "Irfan Zaini"
-        },
-        {
-          "id": "1738263",
-          "name": "Ungku Ismail Aziz"
-        }
-      ]
-    },
-    {
-      "id": "338562",
-      "type": "tmdb",
-      "tmdbId": 338562,
-      "rank": 8,
-      "title": "Alicia's Law",
-      "originalTitle": "La ley de Alicia",
-      "description": "在苦心经营的生活分崩离析后，阿莉西亚重返律政行业，并发现重振事业也意味着重新定义自我。",
-      "releaseDate": "2026",
-      "logoPath": "/tjyXOAdgSKQqZxQYf6ZrHIO29mn.png",
-      "backdropPath": "/lLe33xZHo18XofkJqyBtJbsypXO.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wYIvIX9JNKoJ4x178GvqeBB62KK.jpg",
-      "rating": 6.9,
-      "voteCount": 18,
+      "logoPath": "/9OkgNdtMV11aSXe5h5J9iP3A0Y9.png",
+      "backdropPath": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "rating": 9,
+      "voteCount": 2,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1090,169 +1147,84 @@
       ],
       "language": "es",
       "originCountries": [
-        "Mexico",
-        "United States"
+        "Colombia"
       ],
-      "popularity": 16.5918,
+      "popularity": 7.6816,
       "netflix": {
         "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 8,
-        "weeklyViews": 1400000,
-        "weeksInTop10": 5
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1303064",
-          "name": "Fernanda Castillo"
-        },
-        {
-          "id": "85560",
-          "name": "Michel Brown"
-        },
-        {
-          "id": "3251596",
-          "name": "Claudio Roca"
-        },
-        {
-          "id": "112209",
-          "name": "Juan Manuel Bernal"
-        }
-      ]
-    },
-    {
-      "id": "326247",
-      "type": "tmdb",
-      "tmdbId": 326247,
-      "rank": 9,
-      "title": "Fool Night",
-      "originalTitle": "フールナイト",
-      "description": "这个未来的世界没有阳光，人类得变成植物来产生氧气。年轻男子神谷十四郎走投无路，决定变成植物，不料却挖掘出深埋的阴谋。",
-      "releaseDate": "2026",
-      "logoPath": "/x4xnoYQz0rxggCudBhGYIioEDRx.png",
-      "backdropPath": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
-      "rating": 8.406,
-      "voteCount": 53,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 56.3863,
-      "netflix": {
-        "category": "TV (Non-English)",
-        "week": "2026-12-13",
+        "week": "2026-12-20",
         "weeklyRank": 9,
-        "weeklyViews": 1400000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1254052",
-          "name": "内山昂辉"
-        },
-        {
-          "id": "1249310",
-          "name": "寿美菜子"
-        },
-        {
-          "id": "1606164",
-          "name": "榎木淳弥"
-        },
-        {
-          "id": "223687",
-          "name": "远藤绫"
-        }
-      ]
-    },
-    {
-      "id": "302837",
-      "type": "tmdb",
-      "tmdbId": 302837,
-      "rank": 10,
-      "title": "Toos: The Van der Valk Kidnapping",
-      "originalTitle": "Toos: De van der valk ontvoering",
-      "description": "1982年，荷兰酒店巨头的女当家被绑架，劫匪索要赎金，家人竭尽全力拯救她。取材于自真实故事。",
-      "releaseDate": "2026",
-      "logoPath": "/3kkjD0F5E9etkH3JufiQEF4xgGx.png",
-      "backdropPath": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/btI2oK42WghsXktCMP1ULt7l7bG.jpg",
-      "rating": 7.423,
-      "voteCount": 13,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "nl",
-      "originCountries": [
-        "Netherlands"
-      ],
-      "popularity": 7.5138,
-      "netflix": {
-        "category": "TV (Non-English)",
-        "week": "2026-12-13",
-        "weeklyRank": 10,
         "weeklyViews": 1300000,
-        "weeksInTop10": 3
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "2617607",
-          "name": "Inti Calfat"
+          "id": "4800697",
+          "name": "Claudia Pedraza"
         }
       ],
       "actors": [
         {
-          "id": "225052",
-          "name": "Lies Visschedijk"
+          "id": "6479055",
+          "name": "Daniella Reyes"
         },
         {
-          "id": "43643",
-          "name": "弗兰克·拉默斯"
+          "id": "2919104",
+          "name": "弗朗西斯卡·埃斯特维兹"
         },
         {
-          "id": "1279249",
-          "name": "Gijs Blom"
+          "id": "4709816",
+          "name": "Melanie Dell’Olmo"
         },
         {
-          "id": "1241993",
-          "name": "Victor Löw"
+          "id": "4041219",
+          "name": "Valentina Duque"
+        }
+      ]
+    },
+    {
+      "id": "340391",
+      "type": "tmdb",
+      "tmdbId": 340391,
+      "rank": 10,
+      "title": "Chiranjeevi’s Megaverse",
+      "originalTitle": "Chiranjeevi's Megaverse",
+      "description": "",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "脱口秀",
+      "genreItems": [
+        {
+          "id": "10767",
+          "title": "脱口秀"
+        }
+      ],
+      "language": "te",
+      "originCountries": [
+        "India"
+      ],
+      "popularity": 4.0467,
+      "netflix": {
+        "category": "TV (Non-English)",
+        "week": "2026-12-20",
+        "weeklyRank": 10,
+        "weeklyViews": 1100000,
+        "weeksInTop10": 1
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "147079",
+          "name": "Chiranjeevi"
         }
       ]
     }

@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react';
 import { mediaUrl } from '../lib/format.js';
 
 export function PosterCard({ item, category, onDetail }) {
-  const image = mediaUrl(item.posterPath || item.backdropPath);
-  const fallback = mediaUrl(item.backdropPath);
+  const image = mediaUrl(item.posterPath || item.backdropPath, 'w342');
+  const fallback = mediaUrl(item.backdropPath, 'w342');
   const [src, setSrc] = useState(image);
   useEffect(() => setSrc(image), [image]);
   const searchable = item.searchable;
