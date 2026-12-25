@@ -62,7 +62,7 @@ export default defineConfig({
           {
             urlPattern: ({ request }) => request.mode === 'navigate',
             handler: 'NetworkFirst',
-            options: { cacheName: 'shell', networkTimeoutSeconds: 4, cacheableResponse: { statuses: [0, 200] } },
+            options: { cacheName: 'shell', cacheableResponse: { statuses: [0, 200] } }, // 不设超时：网络慢就慢慢等，绝不掉进空缓存白屏
           },
           {
             urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/(?:tvbox\.json|smoke\.json|rank\/[^/]+\.json)$/.test(url.pathname),
