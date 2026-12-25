@@ -11,6 +11,7 @@ import { Live } from './views/Live.jsx';
 import { Library } from './views/Library.jsx';
 
 const DEFAULT_URL = 'https://zoe.im/tvbox/tvbox.json';
+const configMeta = String(import.meta.env.VITE_BUILD_TAG || '').slice(0, 7) || '';
 const LIBRARY_KEY = 'tvbox.library.v1';
 const BASE_URL = import.meta.env.BASE_URL;
 const viewTitles = { rank: '热榜', sources: '站源状态', live: '直播', library: '我的订阅' };
@@ -296,7 +297,7 @@ export default function App() {
       navigate(hash);
     }}>{renderView()}</main>
 
-    <footer className="footer"><span>数据来自仓库每日更新 · 自定义源仅保存在当前浏览器</span><a href="https://github.com/jiusanzhou/tvbox" target="_blank" rel="noreferrer">GitHub<Icon name="external" /></a></footer>
+    <footer className="footer"><span>数据来自仓库每日更新 · 自定义源仅保存在当前浏览器{configMeta ? ` · build ${configMeta}` : ''}</span><a href="https://github.com/jiusanzhou/tvbox" target="_blank" rel="noreferrer">GitHub<Icon name="external" /></a></footer>
 
     <DetailDialog detail={dialog?.type === 'detail' ? dialog : null} onClose={() => setDialog(null)} onSearch={(item, category) => { setRankQuery(item.title); setDialog(null); navigate(`#rank/${encodeURIComponent(category)}`); }} />
     <AddDialog open={dialog?.type === 'add'} initialKind={dialog?.kind || 'auto'} onClose={() => setDialog(null)} onSave={upsertRecord} toast={toast} />
