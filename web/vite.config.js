@@ -56,9 +56,14 @@ export default defineConfig({
         ],
       },
       workbox: {
-        navigateFallback: 'index.html',
+        // 导航不走 precache 壳（旧壳会形成崩溃循环），改 NetworkFirst：在线永远最新 HTML，离线回落缓存
         globPatterns: ['index.html', 'assets/react/**/*.{js,css}', 'icons/**/*.{png,svg}'],
         runtimeCaching: [
+          {
+            urlPattern: ({ request }) => request.mode === 'navigate',
+            handler: 'NetworkFirst',
+            options: { cacheName: 'shell', networkTimeoutSeconds: 4, cacheableResponse: { statuses: [0, 200] } },
+          },
           {
             urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/(?:tvbox\.json|smoke\.json|rank\/[^/]+\.json)$/.test(url.pathname),
             handler: 'NetworkFirst',
