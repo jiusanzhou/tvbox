@@ -15,6 +15,7 @@ import {
   mergeImportedLibrary,
   upsertLibrary,
 } from '../web/src/lib/core.js';
+import { parseLivePlaylist, classifyStream, toggleLiveFav } from '../web/src/lib/livestream.js';
 
 const rank = {
   categories: {
@@ -131,4 +132,61 @@ test('upsertLibrary preserves identity and added time when a URL already exists'
   assert.equal(result[0].id, 'stable');
   assert.equal(result[0].addedAt, '2025-01-01');
   assert.equal(result[0].name, '新名称');
+});
+
+// ---------- 直播直连播放 ----------
+
+test('parseLivePlaylist parses m3u attributes, groups, logos and txt formats', () => {
+  const m3u = [
+    '#EXTM3U',
+    '#EXTINF:-1 tvg-logo="https://logo/CCTV1.png" group-title="央视频道", CCTV1',
+    'https://example.com/live/cctv1.m3u8',
+    '#EXTINF:-1 group-title="央视频道", CCTV2',
+    'https://example.com/live/cctv2.m3u8#https://backup.example.com/cctv2.m3u8',
+    'https://example.com/live/cctv3.m3u8?a=1;https://other.example.com/cctv3.m3u8',
+  ].join('\n');
+  assert.deepEqual(parseLivePlaylist(m3u), [
+    { name: 'CCTV1', url: 'https://example.com/live/cctv1.m3u8', group: '央视频道', logo: 'https://logo/CCTV1.png' },
+    { name: 'CCTV2', url: 'https://example.com/live/cctv2.m3u8', group: '央视频道', logo: '' },
+    { name: '频道 3', url: 'https://example.com/live/cctv3.m3u8?a=1', group: '', logo: '' },
+  ]);
+
+  const txt = [
+    '央视频道,#genre#',
+    'CCTV1,https://example.com/cctv1.m3u8',
+    'CCTV13,http://example.com/cctv13.m3u8',
+  ].join('\n');
+  assert.deepEqual(parseLivePlaylist(txt), [
+    { name: 'CCTV1', url: 'https://example.com/cctv1.m3u8', group: '央视频道', logo: '' },
+    { name: 'CCTV13', url: 'http://example.com/cctv13.m3u8', group: '央视频道', logo: '' },
+  ]);
+
+  // 非 URL 行与残缺行被忽略而不是拖垮整个列表。
+  assert.deepEqual(parseLivePlaylist('name,不是地址\nhttps://ok.example.com/a.m3u8'), [
+    { name: '频道 1', url: 'https://ok.example.com/a.m3u8', group: '', logo: '' },
+  ]);
+});
+
+test('classifyStream marks HTTP and non-HTTP schemes blocked, picks engine by extension', () => {
+  assert.equal(classifyStream('http://1.2.3.4:9901/live/1.m3u8').state, 'blocked');
+  assert.match(classifyStream('http://1.2.3.4:9901/live/1.m3u8').reason, /混合内容/);
+  assert.equal(classifyStream('rtp://239.3.1.1:8001').state, 'blocked');
+  assert.match(classifyStream('rtsp://cam.example.com/1').reason, /RTSP/);
+  assert.equal(classifyStream('https://example.com/live/index.m3u8').engine, 'hls');
+  assert.equal(classifyStream('https://example.com/clip.mp4').engine, 'native');
+  assert.equal(classifyStream('https://radio.example.com/stream.mp3').engine, 'native');
+  assert.equal(classifyStream('https://example.com/live.flv').state, 'blocked');
+  assert.equal(classifyStream('https://example.com/live/0.ts').state, 'blocked');
+  assert.equal(classifyStream('https://live.example.com/huya/123').engine, 'hls');
+  assert.equal(classifyStream('不是地址').state, 'blocked');
+});
+
+test('toggleLiveFav keys by stream url and caps the shelf', () => {
+  const first = toggleLiveFav([], { name: 'CCTV1', url: 'https://a.example.com/1.m3u8', group: '央视', logo: '' });
+  assert.equal(first.length, 1);
+  const second = toggleLiveFav(first, { name: 'CCTV2', url: 'https://b.example.com/2.m3u8', group: '央视', logo: '' });
+  assert.equal(second.length, 2);
+  assert.deepEqual(toggleLiveFav(second, { url: 'https://a.example.com/1.m3u8' }), [second[0]]);
+  const capped = toggleLiveFav(Array.from({ length: 200 }, (_, index) => ({ url: `https://x.example.com/${index}.m3u8` })), { name: 'N', url: 'https://new.example.com/n.m3u8' });
+  assert.equal(capped.length, 200);
 });

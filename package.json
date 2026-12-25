@@ -25,6 +25,7 @@
     "serve": "python3 -m http.server 8899 --directory docs"
   },
   "dependencies": {
+    "hls.js": "^1.7.5",
     "qrcode-generator": "^1.5.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
