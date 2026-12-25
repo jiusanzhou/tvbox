@@ -28,6 +28,7 @@ export function LivePlayer({ channel, favourite, onToggleFav, onClose, onPrev, o
   const [status, setStatus] = useState('loading'); // loading | playing | error
   const [error, setError] = useState('');
   const [muted, setMuted] = useState(true);
+  const mutedRef = useRef(true);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -36,8 +37,9 @@ export function LivePlayer({ channel, favourite, onToggleFav, onClose, onPrev, o
     let hls = null;
     setStatus('loading');
     setError('');
-    video.muted = true;
-    setMuted(true);
+    // 换台沿用观众的选择：只有第一次打开默认静音（保证自动播放），此后保持当前静音偏好
+    video.muted = mutedRef.current;
+    setMuted(mutedRef.current);
     const cls = classifyStream(channel.url);
     if (cls.state === 'blocked') {
       setStatus('error');
@@ -99,6 +101,7 @@ export function LivePlayer({ channel, favourite, onToggleFav, onClose, onPrev, o
     const video = videoRef.current;
     if (!video) return;
     video.muted = !video.muted;
+    mutedRef.current = video.muted;
     setMuted(video.muted);
   };
   const fullscreen = () => {
@@ -120,7 +123,7 @@ export function LivePlayer({ channel, favourite, onToggleFav, onClose, onPrev, o
         <button className="icon-button" data-action="close-player" aria-label="关闭" onClick={onClose}><Icon name="close" /></button>
       </header>
       <div className="live-player-video">
-        <video ref={videoRef} playsInline autoPlay muted controls={false} onClick={toggleMute} />
+        <video ref={videoRef} playsInline autoPlay controls={false} onClick={toggleMute} />
         {status === 'loading' ? <div className="live-player-status"><Icon name="refresh" /><p>正在拉流…超过 10 秒未出画面多为源慢，可换台试试</p></div> : null}
         {status === 'error' ? <div className="live-player-status is-error"><Icon name="alert" /><p>{error}</p><small>直播源随时可能失效，换一条线路或换台即可。</small></div> : null}
         {status === 'playing' && muted ? <button className="unmute-hint" data-action="unmute" onClick={toggleMute}><Icon name="volume" />点击开启声音</button> : null}
