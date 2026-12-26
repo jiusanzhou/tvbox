@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T07:26:58.851Z",
+  "generatedAt": "2026-12-26T07:00:06.714Z",
   "window": {
-    "start": "2026-12-25",
-    "end": "2026-12-25"
+    "start": "2026-12-26",
+    "end": "2026-12-26"
   },
   "region": {
     "id": "chinese",
@@ -26,85 +26,28 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-25T07:26:58.851Z",
+    "sourceUpdatedAt": "2026-12-26T07:00:06.714Z",
     "requested": 20,
     "matched": 18,
     "unmatched": 2,
-    "fallbackQueries": 30,
+    "fallbackQueries": 33,
     "sourcesFailed": []
   },
   "items": [
     {
-      "id": "37344496",
+      "id": "36343738",
       "type": "douban",
-      "tmdbId": 81723,
+      "tmdbId": 224377,
       "rank": 1,
-      "title": "镀金时代 第四季",
-      "originalTitle": "The Gilded Age",
-      "description": "年轻的玛丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交争斗中。",
+      "title": "哈利·波特与魔法石",
+      "originalTitle": "Harry Potter",
+      "description": "少年哈利·波特进入霍格沃茨魔法学校，在魔法世界结识伙伴、学习魔法，并逐渐发现自己的身世与黑魔王伏地魔之间的联系。成长过程中，他与朋友们共同面对接连而来的危险与挑战。",
       "releaseDate": "2026",
-      "logoPath": "/587nfTtVtNQynuc2HJNS9NdHq70.png",
-      "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
-      "rating": 8.3,
-      "voteCount": 2578,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States",
-        "United Kingdom"
-      ],
-      "popularity": 101.5526,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "10747",
-          "name": "朱利安·费罗斯"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1308445",
-          "name": "凯莉·库恩"
-        },
-        {
-          "id": "937913",
-          "name": "摩根·斯佩克特"
-        },
-        {
-          "id": "2527631",
-          "name": "Louisa Jacobson"
-        },
-        {
-          "id": "1631771",
-          "name": "Denée Benton"
-        }
-      ]
-    },
-    {
-      "id": "36137784",
-      "type": "douban",
-      "tmdbId": 213375,
-      "rank": 2,
-      "title": "幻视任务",
-      "originalTitle": "VisionQuest",
-      "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
-      "releaseDate": "2026",
-      "logoPath": "/oDuLlq9dkNfKaIZuUVrI3ZIPX4C.png",
-      "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-      "rating": 8.5,
-      "voteCount": 26796,
+      "logoPath": "/3xkhYcKqje5d6WNz081SoqiJBYS.png",
+      "backdropPath": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
+      "rating": 0,
+      "voteCount": 0,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -113,163 +56,42 @@
           "title": "Sci-Fi & Fantasy"
         },
         {
-          "id": "18",
-          "title": "剧情"
+          "id": "10759",
+          "title": "动作冒险"
         }
       ],
       "language": "en",
       "originCountries": [
+        "United Kingdom",
         "United States"
       ],
-      "popularity": 49.5985,
+      "popularity": 519.2916,
       "searchable": true,
       "searchSites": [
-        "guangsu"
+        "haohua"
       ],
       "directors": [
         {
-          "id": "1252001",
-          "name": "Terry Matalas"
+          "id": "1649389",
+          "name": "Francesca Gardiner"
         }
       ],
       "actors": [
         {
-          "id": "6162",
-          "name": "保罗·贝坦尼"
+          "id": "5101646",
+          "name": "多米尼克·麦克劳克林"
         },
         {
-          "id": "13548",
-          "name": "詹姆斯·斯派德"
+          "id": "5465965",
+          "name": "阿拉贝拉·斯坦顿"
         },
         {
-          "id": "2307679",
-          "name": "Ruaridh Mollica"
+          "id": "5465967",
+          "name": "阿拉斯泰尔·斯托特"
         },
         {
-          "id": "19277",
-          "name": "Todd Stashwick"
-        }
-      ]
-    },
-    {
-      "id": "37381430",
-      "type": "douban",
-      "tmdbId": 296244,
-      "rank": 3,
-      "title": "弗里斯科之王",
-      "originalTitle": "Frisco King",
-      "description": "新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小生意发展成了大生意。《塔尔萨之王》衍生剧集。",
-      "releaseDate": "2026",
-      "logoPath": "/aETuT1LDRyPDaxsGHYtpsGmN856.png",
-      "backdropPath": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/scTaQfpDxon6junpUPL1WVj7TcN.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "犯罪",
-      "genreItems": [
-        {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 79.8688,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1215399",
-          "name": "泰勒·谢里登"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2231",
-          "name": "塞缪尔·杰克逊"
-        },
-        {
-          "id": "2659895",
-          "name": "阿萨·格尔曼"
-        },
-        {
-          "id": "79498",
-          "name": "Kai Caster"
-        },
-        {
-          "id": "3721582",
-          "name": "Savanna Gann"
-        }
-      ]
-    },
-    {
-      "id": "30145677",
-      "type": "douban",
-      "tmdbId": 291507,
-      "rank": 4,
-      "title": "青春共体 第一季",
-      "originalTitle": "The Body",
-      "description": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
-      "releaseDate": "2026",
-      "logoPath": "/oX9TIZJ764CvMhgEpuQX4wvdYfP.png",
-      "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-      "rating": 7.5,
-      "voteCount": 17870,
-      "mediaType": "tv",
-      "genreTitle": "悬疑",
-      "genreItems": [
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 51.021,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "429728",
-          "name": "奎恩·谢法德"
-        }
-      ],
-      "actors": [
-        {
-          "id": "5183527",
-          "name": "克里斯蒂娜·博吉克"
-        },
-        {
-          "id": "2850588",
-          "name": "吉娜·梅萨罗斯"
-        },
-        {
-          "id": "4705772",
-          "name": "萨拉·布斯坦尼"
-        },
-        {
-          "id": "3489398",
-          "name": "杰克逊·凯利"
+          "id": "1611824",
+          "name": "帕帕·厄希度"
         }
       ]
     },
@@ -277,7 +99,7 @@
       "id": "38188333",
       "type": "douban",
       "tmdbId": 82596,
-      "rank": 5,
+      "rank": 2,
       "title": "艾米丽在巴黎 第六季",
       "originalTitle": "Emily in Paris",
       "description": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
@@ -303,7 +125,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 83.0253,
+      "popularity": 106.9682,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -334,6 +156,181 @@
       ]
     },
     {
+      "id": "36137784",
+      "type": "douban",
+      "tmdbId": 213375,
+      "rank": 3,
+      "title": "幻视任务",
+      "originalTitle": "VisionQuest",
+      "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
+      "releaseDate": "2026",
+      "logoPath": "/oDuLlq9dkNfKaIZuUVrI3ZIPX4C.png",
+      "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
+      "rating": 8.5,
+      "voteCount": 26968,
+      "mediaType": "tv",
+      "genreTitle": "Sci-Fi & Fantasy",
+      "genreItems": [
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 49.7496,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1252001",
+          "name": "Terry Matalas"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6162",
+          "name": "保罗·贝坦尼"
+        },
+        {
+          "id": "13548",
+          "name": "詹姆斯·斯派德"
+        },
+        {
+          "id": "2307679",
+          "name": "Ruaridh Mollica"
+        },
+        {
+          "id": "19277",
+          "name": "Todd Stashwick"
+        }
+      ]
+    },
+    {
+      "id": "37344496",
+      "type": "douban",
+      "tmdbId": 81723,
+      "rank": 4,
+      "title": "镀金时代 第四季",
+      "originalTitle": "The Gilded Age",
+      "description": "年轻的玛丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交争斗中。",
+      "releaseDate": "2026",
+      "logoPath": "/587nfTtVtNQynuc2HJNS9NdHq70.png",
+      "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
+      "rating": 8.3,
+      "voteCount": 2727,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "United Kingdom"
+      ],
+      "popularity": 98.4536,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "10747",
+          "name": "朱利安·费罗斯"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1308445",
+          "name": "凯莉·库恩"
+        },
+        {
+          "id": "937913",
+          "name": "摩根·斯佩克特"
+        },
+        {
+          "id": "2527631",
+          "name": "Louisa Jacobson"
+        },
+        {
+          "id": "1631771",
+          "name": "Denée Benton"
+        }
+      ]
+    },
+    {
+      "id": "30145677",
+      "type": "douban",
+      "tmdbId": 291507,
+      "rank": 5,
+      "title": "青春共体 第一季",
+      "originalTitle": "The Body",
+      "description": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
+      "releaseDate": "2026",
+      "logoPath": "/oX9TIZJ764CvMhgEpuQX4wvdYfP.png",
+      "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+      "rating": 7.5,
+      "voteCount": 17993,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 51.6791,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "429728",
+          "name": "奎恩·谢法德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "5183527",
+          "name": "克里斯蒂娜·博吉克"
+        },
+        {
+          "id": "2850588",
+          "name": "吉娜·梅萨罗斯"
+        },
+        {
+          "id": "4705772",
+          "name": "萨拉·布斯坦尼"
+        },
+        {
+          "id": "3489398",
+          "name": "杰克逊·凯利"
+        }
+      ]
+    },
+    {
       "id": "37017952",
       "type": "douban",
       "tmdbId": 303630,
@@ -346,7 +343,7 @@
       "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
       "rating": 8.6,
-      "voteCount": 1904,
+      "voteCount": 1999,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -359,7 +356,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 15.6704,
+      "popularity": 15.202,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -388,10 +385,74 @@
       ]
     },
     {
+      "id": "37412992",
+      "type": "douban",
+      "tmdbId": 259909,
+      "rank": 7,
+      "title": "嗜血法医：杀魔复生 第二季",
+      "originalTitle": "Dexter: Resurrection",
+      "description": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
+      "releaseDate": "2026",
+      "logoPath": "/jmtXzZeiJwzJsmW4UvCNcZvDEPp.png",
+      "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
+      "rating": 9.1,
+      "voteCount": 1638,
+      "mediaType": "tv",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 142.0832,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1212409",
+          "name": "克莱德·菲利普斯"
+        }
+      ],
+      "actors": [
+        {
+          "id": "53820",
+          "name": "迈克尔·C·豪尔"
+        },
+        {
+          "id": "139",
+          "name": "乌玛·瑟曼"
+        },
+        {
+          "id": "2638213",
+          "name": "Jack Alcott"
+        },
+        {
+          "id": "221018",
+          "name": "丹·史蒂文斯"
+        }
+      ]
+    },
+    {
       "id": "37292996",
       "type": "douban",
       "tmdbId": 153312,
-      "rank": 7,
+      "rank": 8,
       "title": "塔尔萨之王 第四季",
       "originalTitle": "Tulsa King",
       "description": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
@@ -400,7 +461,7 @@
       "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
       "rating": 7.8,
-      "voteCount": 1422,
+      "voteCount": 1474,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -421,7 +482,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 180.8015,
+      "popularity": 167.0993,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -452,114 +513,58 @@
       ]
     },
     {
-      "id": "36689816",
+      "id": "37433948",
       "type": "douban",
-      "tmdbId": 313346,
-      "rank": 8,
-      "title": "流人 第六季",
-      "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
-      "description": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、被作为杀人机器培养长大的暗杀者——全都是些背负着无法轻易抹去创伤的人。即便如此，雷恩也毫不否定她们的过去和伤痛，坦率而开朗地接纳了她们。故事的舞台，是一个连乌兹冲锋枪、弹珠机甚至黑道都存在的另类奇幻世界。然而在这个世界里，越是依赖便利的科学技术，魔力就会越低，冒险者也会变得越弱。拥有智慧的凶恶怪物横行霸道，在地下社会，法外狂徒们赤裸裸地展现出欲望与野心，各种阴谋与策略交织。在这个理想与正义被轻易践踏的世界中，冒险者们仅以自己的魔力和信念为武器奋战到底。这是一个失去归宿的人们，自己去抓住生存方式的故事。雷恩和同伴们破天荒且随心所欲的第二人生，现在开始了！！",
-      "releaseDate": "2026",
-      "logoPath": "/nLVLRxMkqi7M2cUc9zcGbTLEuiw.png",
-      "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
-      "rating": 7.1,
-      "voteCount": 27229,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 18.762,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1325962",
-          "name": "山下大辉"
-        },
-        {
-          "id": "1691384",
-          "name": "琳恩"
-        },
-        {
-          "id": "1643476",
-          "name": "青山吉能"
-        },
-        {
-          "id": "1647636",
-          "name": "富田美忧"
-        }
-      ]
-    },
-    {
-      "id": "37070173",
-      "type": "douban",
-      "tmdbId": 288672,
+      "tmdbId": 108255,
       "rank": 9,
-      "title": "傲慢与偏见",
-      "originalTitle": "Pride and Prejudice",
-      "description": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
+      "title": "万物生灵 第七季",
+      "originalTitle": "All Creatures Great & Small",
+      "description": "改编自英国兽医、作家詹姆斯·赫里奥特的系列作品，故事从1937年开始，随着时间推进至二战结束。1930年代的约克郡，年轻兽医詹姆斯·赫里奥特来到乡间，在法农兄弟经营的兽医诊所工作。他与同事、农户及各种动物共同经历生活、爱情、战争与离别。",
       "releaseDate": "2026",
-      "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
-      "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
-      "rating": 6.7,
-      "voteCount": 3678,
+      "logoPath": "/pgi9k0i2FUbMdcaG5FhICV0BK9l.png",
+      "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
+      "rating": 9.1,
+      "voteCount": 7910,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
         {
           "id": "18",
           "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
         }
       ],
       "language": "en",
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 18.2967,
+      "popularity": 32.2534,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
-      "directors": [],
+      "directors": [
+        {
+          "id": "1239412",
+          "name": "Colin Callender"
+        }
+      ],
       "actors": [
         {
-          "id": "2324569",
-          "name": "艾玛·科林"
+          "id": "2693053",
+          "name": "尼古拉斯·拉尔夫"
         },
         {
-          "id": "1334638",
-          "name": "杰克·劳登"
+          "id": "54447",
+          "name": "塞缪尔·韦斯特"
         },
         {
-          "id": "17328",
-          "name": "卢夫斯·塞维尔"
-        },
-        {
-          "id": "39187",
-          "name": "奥利维娅·科尔曼"
+          "id": "72857",
+          "name": "安娜·梅德利"
         }
       ]
     },
@@ -576,7 +581,7 @@
       "backdropPath": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4Uk0MaEEx0bO418rhM7B8gqeFPy.jpg",
       "rating": 7.3,
-      "voteCount": 29350,
+      "voteCount": 29404,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -624,58 +629,53 @@
       ]
     },
     {
-      "id": "37433948",
+      "id": "37070173",
       "type": "douban",
-      "tmdbId": 108255,
+      "tmdbId": 288672,
       "rank": 11,
-      "title": "万物生灵 第七季",
-      "originalTitle": "All Creatures Great & Small",
-      "description": "改编自英国兽医、作家詹姆斯·赫里奥特的系列作品，故事从1937年开始，随着时间推进至二战结束。1930年代的约克郡，年轻兽医詹姆斯·赫里奥特来到乡间，在法农兄弟经营的兽医诊所工作。他与同事、农户及各种动物共同经历生活、爱情、战争与离别。",
+      "title": "傲慢与偏见",
+      "originalTitle": "Pride and Prejudice",
+      "description": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
       "releaseDate": "2026",
-      "logoPath": "/pgi9k0i2FUbMdcaG5FhICV0BK9l.png",
-      "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
-      "rating": 9.1,
-      "voteCount": 7819,
+      "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
+      "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
+      "rating": 6.7,
+      "voteCount": 3738,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
         {
           "id": "18",
           "title": "剧情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
         }
       ],
       "language": "en",
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 28.6959,
+      "popularity": 18.0138,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
-      "directors": [
-        {
-          "id": "1239412",
-          "name": "Colin Callender"
-        }
-      ],
+      "directors": [],
       "actors": [
         {
-          "id": "2693053",
-          "name": "尼古拉斯·拉尔夫"
+          "id": "2324569",
+          "name": "艾玛·科林"
         },
         {
-          "id": "54447",
-          "name": "塞缪尔·韦斯特"
+          "id": "1334638",
+          "name": "杰克·劳登"
         },
         {
-          "id": "72857",
-          "name": "安娜·梅德利"
+          "id": "17328",
+          "name": "卢夫斯·塞维尔"
+        },
+        {
+          "id": "39187",
+          "name": "奥利维娅·科尔曼"
         }
       ]
     },
@@ -683,7 +683,7 @@
       "id": "36894893",
       "type": "douban",
       "tmdbId": 254630,
-      "rank": 13,
+      "rank": 12,
       "title": "12 12 12",
       "originalTitle": "12 12 12",
       "description": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
@@ -692,7 +692,7 @@
       "backdropPath": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
       "rating": 6.4,
-      "voteCount": 687,
+      "voteCount": 736,
       "mediaType": "tv",
       "genreTitle": "动作冒险",
       "genreItems": [
@@ -715,7 +715,7 @@
         "United Kingdom",
         "Canada"
       ],
-      "popularity": 49.6491,
+      "popularity": 49.7915,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -744,72 +744,10 @@
       ]
     },
     {
-      "id": "37412992",
-      "type": "douban",
-      "tmdbId": 259909,
-      "rank": 14,
-      "title": "嗜血法医：杀魔复生 第二季",
-      "originalTitle": "Dexter: Resurrection",
-      "description": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
-      "releaseDate": "2026",
-      "logoPath": "/jmtXzZeiJwzJsmW4UvCNcZvDEPp.png",
-      "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
-      "rating": 9.1,
-      "voteCount": 1490,
-      "mediaType": "tv",
-      "genreTitle": "犯罪",
-      "genreItems": [
-        {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 130.4399,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1212409",
-          "name": "克莱德·菲利普斯"
-        }
-      ],
-      "actors": [
-        {
-          "id": "53820",
-          "name": "迈克尔·C·豪尔"
-        },
-        {
-          "id": "139",
-          "name": "乌玛·瑟曼"
-        },
-        {
-          "id": "2638213",
-          "name": "Jack Alcott"
-        },
-        {
-          "id": "221018",
-          "name": "丹·史蒂文斯"
-        }
-      ]
-    },
-    {
       "id": "38351748",
       "type": "douban",
       "tmdbId": 261317,
-      "rank": 16,
+      "rank": 15,
       "title": "槲寄生谋杀案 第三季",
       "originalTitle": "Mistletoe Murders",
       "description": "《槲寄生谋杀案》是由Hallmark+制作的惊悚犯罪剧集，讲述当圣诞礼品店老板艾米丽·莱恩调查当地一起树木农场的谋杀案时，她的侦探技能受到了考验。尽管山姆·威尔纳警探对艾米丽的感情越来越深，但一块有毒的饼干却将她与犯罪联系起来，而艾米莉神秘的过去也让人怀疑她调查谋杀案的真正动机。",
@@ -818,7 +756,7 @@
       "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
       "rating": 7.4,
-      "voteCount": 1043,
+      "voteCount": 1087,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -836,7 +774,7 @@
         "Canada",
         "United States"
       ],
-      "popularity": 16.2917,
+      "popularity": 15.88,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -868,7 +806,7 @@
       "id": "36283032",
       "type": "douban",
       "tmdbId": 208929,
-      "rank": 17,
+      "rank": 16,
       "title": "蓝色星球 第三季",
       "originalTitle": "Blue Planet III",
       "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
@@ -877,7 +815,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2543,
+      "voteCount": 2573,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -892,7 +830,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 4.2679,
+      "popularity": 4.0716,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -900,6 +838,68 @@
         {
           "id": "86543",
           "name": "大卫·爱登堡"
+        }
+      ]
+    },
+    {
+      "id": "36229588",
+      "type": "douban",
+      "tmdbId": 292741,
+      "rank": 17,
+      "title": "夜行杀机 第一季",
+      "originalTitle": "Nocturne",
+      "description": "恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。",
+      "releaseDate": "2026",
+      "logoPath": "/xHCFTTEpT4UHrQTt5TaoJBnPsNi.png",
+      "backdropPath": "/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
+      "rating": 6.8,
+      "voteCount": 555,
+      "mediaType": "tv",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 71.6869,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "17608",
+          "name": "罗文·杰夫"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1115",
+          "name": "斯蒂芬·格拉汉姆"
+        },
+        {
+          "id": "23626",
+          "name": "列维·施瑞博尔"
+        },
+        {
+          "id": "1545693",
+          "name": "莎姬·贝兹"
+        },
+        {
+          "id": "1655001",
+          "name": "Chrissy Metz"
         }
       ]
     },
@@ -916,7 +916,7 @@
       "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
       "rating": 7.9,
-      "voteCount": 1889,
+      "voteCount": 1922,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -933,7 +933,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 37.1776,
+      "popularity": 36.688,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -962,70 +962,10 @@
       ]
     },
     {
-      "id": "35857367",
-      "type": "douban",
-      "tmdbId": 287296,
-      "rank": 19,
-      "title": "蜜谍",
-      "originalTitle": "Honey",
-      "description": "1982年，东柏林。24岁的Martha是英国军情六处的一名深度卧底特工。身处敌营，时刻面临身份暴露的威胁，她竭力躲避斯塔西柏林办公室反间谍部门新任负责人Friedrich的追查，而此人专门负责打击英国目标。Martha发现自己在Friedrich与鲁莽傲慢又极具魅力的中情局特工Aaron Neeland（伪装成Kurt Fischer）之间进退两难，她被这场冷战三人行中的欲望蒙蔽了双眼。",
-      "releaseDate": "2026",
-      "logoPath": "/kkLUPFqwi1qBZZg8msPgApv1LM9.png",
-      "backdropPath": "/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-      "rating": 7.3,
-      "voteCount": 1639,
-      "mediaType": "tv",
-      "genreTitle": "喜剧",
-      "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom"
-      ],
-      "popularity": 11.4448,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "3831022",
-          "name": "Emma Moran"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1429007",
-          "name": "安·斯凯利"
-        },
-        {
-          "id": "3029979",
-          "name": "內特·曼"
-        },
-        {
-          "id": "54676",
-          "name": "扬尼斯·尼韦纳"
-        },
-        {
-          "id": "139549",
-          "name": "罗里·金尼尔"
-        }
-      ]
-    },
-    {
       "id": "37083974",
       "type": "douban",
       "tmdbId": 288673,
-      "rank": 20,
+      "rank": 19,
       "title": "魔女嘉莉 第一季",
       "originalTitle": "Carrie",
       "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
@@ -1034,7 +974,7 @@
       "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
       "rating": 7.8,
-      "voteCount": 18315,
+      "voteCount": 18356,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -1056,7 +996,7 @@
         "United States",
         "Canada"
       ],
-      "popularity": 20.5011,
+      "popularity": 25.9082,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -1081,6 +1021,57 @@
         {
           "id": "1442054",
           "name": "Alison Thornton"
+        }
+      ]
+    },
+    {
+      "id": "37384503",
+      "type": "douban",
+      "tmdbId": 250670,
+      "rank": 20,
+      "title": "贵族高中：我们之间的鸿沟 第三季",
+      "originalTitle": "Maxton Hall – Die Welt zwischen uns",
+      "description": "改编自德国作家莫娜·卡斯滕的《拯救你》三部曲。出身普通家庭的奖学金生鲁比·贝尔进入贵族私立学校马克斯顿霍尔就读，一心希望考入牛津大学。一次意外让她撞破豪门继承人詹姆斯·博福特的秘密，两人因此产生交集。尽管身份悬殊，他们却逐渐陷入爱情。",
+      "releaseDate": "2026",
+      "logoPath": "/zzakcoH9rJXV1O0uXuVDHraV3yf.png",
+      "backdropPath": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wwbkgshCd8uKslOG5iEyI4gPQMg.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "de",
+      "originCountries": [
+        "Germany"
+      ],
+      "popularity": 33.7496,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1351386",
+          "name": "达米安·哈顿"
+        },
+        {
+          "id": "1843725",
+          "name": "Harriet Herbig-Matten"
+        },
+        {
+          "id": "3894970",
+          "name": "Sonja Weißer"
+        },
+        {
+          "id": "45754",
+          "name": "Fedja van Huêt"
         }
       ]
     }

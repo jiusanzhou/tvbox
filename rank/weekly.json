@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T07:27:16.039Z",
+  "generatedAt": "2026-12-26T07:00:37.813Z",
   "window": {
-    "start": "2026-12-25",
-    "end": "2026-12-25"
+    "start": "2026-12-26",
+    "end": "2026-12-26"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-25T07:27:16.039Z",
+    "sourceUpdatedAt": "2026-12-26T07:00:37.813Z",
     "requested": 20,
     "matched": 10,
     "unmatched": 0,
@@ -46,8 +46,8 @@
       "logoPath": "/mnwKbSfoC8l1ARg0lQ6dAjfiQvX.png",
       "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-      "rating": 8.5,
-      "voteCount": 38114,
+      "rating": 8.4,
+      "voteCount": 40536,
       "mediaType": "movie",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -99,116 +99,67 @@
       ]
     },
     {
-      "id": "38643086",
+      "id": "36899714",
       "type": "douban",
-      "tmdbId": 1765072,
+      "tmdbId": 656908,
       "rank": 2,
-      "title": "一切如你所见",
-      "originalTitle": "You Can See Everything",
-      "description": "在被判入狱前的34天，臭名昭著的硅谷创始人伊丽莎白·霍姆斯邀请了一支持怀疑态度的摄制组记录她的一举一动。起初这是一部关于神秘罪犯的私密肖像，却演变成一场持续3年、坠入深渊的迷幻之旅。",
+      "title": "罗摩衍那：传奇崛起",
+      "originalTitle": "रामायणम्",
+      "description": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
       "releaseDate": "2026",
-      "logoPath": "/oFZHb7sm0YvZfYK16IbHvI9GEcC.png",
-      "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
+      "logoPath": "/i6P7Ny34NEhAjQVuT2cdq5DfN5E.png",
+      "backdropPath": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
       "rating": 8.4,
-      "voteCount": 56023,
+      "voteCount": 5693,
       "mediaType": "movie",
-      "genreTitle": "纪录",
+      "genreTitle": "动作",
       "genreItems": [
         {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 60.5925,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1212667",
-          "name": "内森·菲尔德"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2269143",
-          "name": "伊莉莎白·霍姆斯"
+          "id": "28",
+          "title": "动作"
         },
         {
-          "id": "1212667",
-          "name": "内森·菲尔德"
+          "id": "12",
+          "title": "冒险"
         },
-        {
-          "id": "6462200",
-          "name": "Billy Evans"
-        },
-        {
-          "id": "71070",
-          "name": "阿曼达·塞弗里德"
-        }
-      ]
-    },
-    {
-      "id": "37199698",
-      "type": "douban",
-      "tmdbId": 1643567,
-      "rank": 3,
-      "title": "古宅老友记：巴顿庄园鬼上身",
-      "originalTitle": "Ghosts: The Possession of Button House",
-      "description": "艾莉森和迈克离开巴顿庄园数月后，一群青少年闯入庄园举行降灵仪式，意外引发灵魂交换。朱利安借机附身少年杰克，杰克则被迫体验鬼魂的世界。众鬼必须争分夺秒，阻止这场意外造成永久后果。英国BBC情景喜剧《古宅老友记》衍生电影。",
-      "releaseDate": "2026",
-      "logoPath": "/29vKBAhtyxxwFw1yWSGb1hU3DaZ.png",
-      "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
-      "rating": 8.4,
-      "voteCount": 2581,
-      "mediaType": "movie",
-      "genreTitle": "奇幻",
-      "genreItems": [
         {
           "id": "14",
           "title": "奇幻"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
         }
       ],
-      "language": "en",
+      "language": "hi",
       "originCountries": [
+        "India",
         "United Kingdom"
       ],
-      "popularity": 12.0288,
+      "popularity": 86.984,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "221692",
-          "name": "Simon Hynd"
+          "id": "1042010",
+          "name": "尼特什·提瓦瑞"
         }
       ],
       "actors": [
         {
-          "id": "114253",
-          "name": "西蒙·法纳比"
+          "id": "85034",
+          "name": "兰比尔·卡普尔"
         },
         {
-          "id": "211681",
-          "name": "吉姆·霍威克"
+          "id": "1293681",
+          "name": "亚什"
         },
         {
-          "id": "1238457",
-          "name": "Martha Howe-Douglas"
+          "id": "1473119",
+          "name": "赛·帕拉维"
         },
         {
-          "id": "1627501",
-          "name": "洛利·阿德福普"
+          "id": "1252841",
+          "name": "Ravi Dubey"
         }
       ]
     },
@@ -216,7 +167,7 @@
       "id": "37168181",
       "type": "douban",
       "tmdbId": 1401459,
-      "rank": 4,
+      "rank": 3,
       "title": "峡湾",
       "originalTitle": "Fjord",
       "description": "一对虔诚的罗马尼亚裔挪威夫妇带着五个孩子搬到挪威一座小镇，与邻居逐渐熟络。然而，当女儿带着不明伤痕出现在学校，夫妇二人因涉嫌虐待孩子而受到调查。",
@@ -225,7 +176,7 @@
       "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 30141,
+      "voteCount": 30625,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -244,7 +195,7 @@
         "Sweden",
         "United States"
       ],
-      "popularity": 26.5918,
+      "popularity": 25.3952,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -278,7 +229,7 @@
       "id": "38617828",
       "type": "douban",
       "tmdbId": 1755291,
-      "rank": 5,
+      "rank": 4,
       "title": "附带伤亡",
       "originalTitle": "NAZA",
       "description": "影片在夜晚的特拉维夫屋顶拍摄，揭示以色列在加沙对巴勒斯坦平民实施大规模杀戮背后的系统。",
@@ -287,7 +238,7 @@
       "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
       "rating": 8.4,
-      "voteCount": 5003,
+      "voteCount": 5080,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -301,7 +252,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 12.3387,
+      "popularity": 14.3008,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -332,254 +283,56 @@
       ]
     },
     {
-      "id": "37154591",
+      "id": "38208000",
       "type": "douban",
-      "tmdbId": 1400940,
-      "rank": 6,
-      "title": "泥面人",
-      "originalTitle": "Clayface",
-      "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
+      "tmdbId": 1728590,
+      "rank": 5,
+      "title": "无处安放我的双眼",
+      "originalTitle": "눈 둘 데가 없네",
+      "description": "实验电影创作者尚熙从首尔前往济州岛探望疏远多年的母亲，并在弟弟陪同下结识母亲的再婚丈夫及其女儿。面对陌生的家庭关系，几人的相处拘谨而微妙，生活态度、艺术追求与家庭责任上的分歧也逐渐显现。",
       "releaseDate": "2026",
-      "logoPath": "/zptBJbdbBeGkW6tRcRo8DXarrq3.png",
-      "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-      "rating": 7.5,
-      "voteCount": 128040,
-      "mediaType": "movie",
-      "genreTitle": "恐怖",
-      "genreItems": [
-        {
-          "id": "27",
-          "title": "恐怖"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
-        },
-        {
-          "id": "878",
-          "title": "科幻"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 79.0449,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "63306",
-          "name": "詹姆斯·沃特金斯"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1327945",
-          "name": "汤姆·里斯·哈里斯"
-        },
-        {
-          "id": "1537686",
-          "name": "娜奥米·阿基"
-        },
-        {
-          "id": "1665",
-          "name": "埃迪·马森"
-        },
-        {
-          "id": "2978",
-          "name": "麦克思·明格拉"
-        }
-      ]
-    },
-    {
-      "id": "37296217",
-      "type": "douban",
-      "tmdbId": 1404684,
-      "rank": 7,
-      "title": "错觉而已",
-      "originalTitle": "Juste une illusion",
-      "description": "1985年，近13岁的文森特生活在巴黎郊区的一个中产家庭，夹在疏远的哥哥与争吵不断的父母之间。正处于童年与成年过渡期的他，开始思考身份、友谊、家庭、宗教与欲望，也迎来人生最初的心动时刻。",
-      "releaseDate": "2026",
-      "logoPath": "/9zrm5CGmujK66V941A1b85jO8lP.png",
-      "backdropPath": "/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/iHQeRBSXPzMBw7J2y395TwvzERv.jpg",
-      "rating": 7.8,
-      "voteCount": 1094,
-      "mediaType": "movie",
-      "genreTitle": "喜剧",
-      "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "fr",
-      "originCountries": [
-        "France"
-      ],
-      "popularity": 4.0005,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "84426",
-          "name": "奥利维埃·纳卡什"
-        }
-      ],
-      "actors": [
-        {
-          "id": "16269",
-          "name": "路易斯·加雷尔"
-        },
-        {
-          "id": "1348474",
-          "name": "卡米尔·科廷"
-        },
-        {
-          "id": "6056796",
-          "name": "Simon Boublil"
-        },
-        {
-          "id": "4812674",
-          "name": "Alexis Rosenstiehl"
-        }
-      ]
-    },
-    {
-      "id": "37487816",
-      "type": "douban",
-      "tmdbId": 1437696,
-      "rank": 8,
-      "title": "故土",
-      "originalTitle": "Fatherland",
-      "description": "改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。",
-      "releaseDate": "2026",
-      "logoPath": "/iGBerfd25aglIGBZLK8eNDJlgaC.png",
-      "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-      "rating": 7.6,
-      "voteCount": 12764,
+      "logoPath": "/7devoPEzyumI64fidAspNrRJjD.png",
+      "backdropPath": "/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tTXZaN7yt1raRKKNW6ivAruVIfm.jpg",
+      "rating": 7.7,
+      "voteCount": 3224,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
         {
           "id": "18",
           "title": "剧情"
-        },
-        {
-          "id": "36",
-          "title": "历史"
         }
       ],
-      "language": "en",
+      "language": "ko",
       "originCountries": [
-        "Poland",
-        "Germany",
-        "France",
-        "Italy",
-        "United Kingdom",
-        "Finland"
+        "South Korea"
       ],
-      "popularity": 15.512,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
+      "popularity": 4.17,
+      "searchable": false,
+      "searchSites": [],
       "directors": [
         {
-          "id": "64194",
-          "name": "帕维乌·帕夫利科夫斯基"
+          "id": "150975",
+          "name": "洪常秀"
         }
       ],
       "actors": [
         {
-          "id": "7152",
-          "name": "桑德拉·惠勒"
+          "id": "123664",
+          "name": "金敏喜"
         },
         {
-          "id": "169",
-          "name": "汉斯·齐施勒"
+          "id": "1632316",
+          "name": "崔明吉"
         },
         {
-          "id": "6091",
-          "name": "奥古斯特·迪尔"
+          "id": "554945",
+          "name": "权海骁"
         },
         {
-          "id": "72857",
-          "name": "安娜·梅德利"
-        }
-      ]
-    },
-    {
-      "id": "36618556",
-      "type": "douban",
-      "tmdbId": 1195803,
-      "rank": 9,
-      "title": "编个丈夫",
-      "originalTitle": "Wicker",
-      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
-      "releaseDate": "2026",
-      "logoPath": "/l12rqADTtunvGiK6GK9UFIH3tmv.png",
-      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.4,
-      "voteCount": 13251,
-      "mediaType": "movie",
-      "genreTitle": "爱情",
-      "genreItems": [
-        {
-          "id": "10749",
-          "title": "爱情"
-        },
-        {
-          "id": "14",
-          "title": "奇幻"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom",
-        "United States"
-      ],
-      "popularity": 22.0261,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "566414",
-          "name": "Eleanor Wilson"
-        }
-      ],
-      "actors": [
-        {
-          "id": "39187",
-          "name": "奥利维娅·科尔曼"
-        },
-        {
-          "id": "28846",
-          "name": "亚历山大·斯卡斯加德"
-        },
-        {
-          "id": "22970",
-          "name": "彼特·丁拉基"
-        },
-        {
-          "id": "1133349",
-          "name": "伊丽莎白·德比齐"
+          "id": "2288848",
+          "name": "신석호"
         }
       ]
     },
@@ -587,7 +340,7 @@
       "id": "36885904",
       "type": "douban",
       "tmdbId": 1286656,
-      "rank": 10,
+      "rank": 6,
       "title": "我演洛奇",
       "originalTitle": "I Play Rocky",
       "description": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
@@ -596,7 +349,7 @@
       "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
       "rating": 7.8,
-      "voteCount": 2045,
+      "voteCount": 2173,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -614,7 +367,7 @@
         "United States",
         "Australia"
       ],
-      "popularity": 72.7904,
+      "popularity": 70.5831,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -641,6 +394,259 @@
         {
           "id": "20286",
           "name": "托比·凯贝尔"
+        }
+      ]
+    },
+    {
+      "id": "37296243",
+      "type": "douban",
+      "tmdbId": 1457866,
+      "rank": 7,
+      "title": "克里夫·布斯的惊险再冒险",
+      "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "description": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
+      "releaseDate": "2026",
+      "logoPath": "/6kPR1YEfZxfMECKfEsOxGGNWXil.png",
+      "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+      "rating": 7.8,
+      "voteCount": 5305,
+      "mediaType": "movie",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 196.8853,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "7467",
+          "name": "大卫·芬奇"
+        }
+      ],
+      "actors": [
+        {
+          "id": "287",
+          "name": "布拉德·皮特"
+        },
+        {
+          "id": "1133349",
+          "name": "伊丽莎白·德比齐"
+        },
+        {
+          "id": "1894",
+          "name": "斯科特·凯恩"
+        },
+        {
+          "id": "1639847",
+          "name": "叶海亚·阿卜杜勒-迈丁"
+        }
+      ]
+    },
+    {
+      "id": "35807331",
+      "type": "douban",
+      "tmdbId": 940009,
+      "rank": 8,
+      "title": "雷·古恩：黑暗星城",
+      "originalTitle": "Ray Gunn",
+      "description": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
+      "releaseDate": "2026",
+      "logoPath": "/pbdN3mqpPwsxvcvTmHmtqeG1y0R.png",
+      "backdropPath": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
+      "rating": 7.3,
+      "voteCount": 2204,
+      "mediaType": "movie",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "878",
+          "title": "科幻"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Spain"
+      ],
+      "popularity": 179.6299,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "7087",
+          "name": "布拉德·伯德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6807",
+          "name": "山姆·洛克威尔"
+        },
+        {
+          "id": "1245",
+          "name": "斯嘉丽·约翰逊"
+        },
+        {
+          "id": "2887",
+          "name": "汤姆·威茨"
+        },
+        {
+          "id": "21127",
+          "name": "鲍比·坎纳瓦尔"
+        }
+      ]
+    },
+    {
+      "id": "35295315",
+      "type": "douban",
+      "tmdbId": 1241052,
+      "rank": 9,
+      "title": "迷鼠",
+      "originalTitle": "Mouse",
+      "description": "高中毕业前的夏天伊始，凯莉与明妮的亲密关系骤然破裂。失去了这位充满魅力的挚友指引，迷茫的明妮开始与凯莉的母亲建立起一段复杂而微妙的友谊。",
+      "releaseDate": "2026",
+      "logoPath": "/wgBbtvJAyhtTH8EOAecuaIyOWdz.png",
+      "backdropPath": "/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/iIZniQiGUyH0kJxywnKaG1fSe0s.jpg",
+      "rating": 7.3,
+      "voteCount": 444,
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 13.4957,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1321615",
+          "name": "Kelly O'Sullivan"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2598",
+          "name": "索菲·奥科内多"
+        },
+        {
+          "id": "4019845",
+          "name": "凯瑟琳·马伦·库普费勒"
+        },
+        {
+          "id": "1696016",
+          "name": "克洛伊·科尔曼"
+        },
+        {
+          "id": "11076",
+          "name": "大卫·海德·皮尔斯"
+        }
+      ]
+    },
+    {
+      "id": "37421915",
+      "type": "douban",
+      "tmdbId": 1509632,
+      "rank": 10,
+      "title": "我们不是什么",
+      "originalTitle": "我們不是什麼",
+      "description": "情人节当天，一辆双层巴士在闹市发生爆炸，前警队鉴证专家龙Sir受聘重返警队调查。两名无人认领的死者晖仔与Ike逐渐进入调查视野，随着两人过往经历浮出水面，一场悲剧背后的社会冷漠与不公也逐渐显现。改编自1998年武汉巴士爆炸案相关真实事件。",
+      "releaseDate": "2026",
+      "logoPath": "/uf1DbtfFEdh7iF9IxF79J1DXDXT.png",
+      "backdropPath": "/iJTg2lrdIOV93kDhxmM3prthiuX.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/qFRPXe5SBXPwfHHEX0CKVZyXI18.jpg",
+      "rating": 6.9,
+      "voteCount": 3627,
+      "mediaType": "movie",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "cn",
+      "originCountries": [
+        "Hong Kong SAR China"
+      ],
+      "popularity": 3.4455,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "92831",
+          "name": "邱礼涛"
+        }
+      ],
+      "actors": [
+        {
+          "id": "80374",
+          "name": "谭耀文"
+        },
+        {
+          "id": "2959425",
+          "name": "江熚生"
+        },
+        {
+          "id": "3764584",
+          "name": "陈毅燊"
+        },
+        {
+          "id": "3454929",
+          "name": "朱柏谦"
         }
       ]
     }

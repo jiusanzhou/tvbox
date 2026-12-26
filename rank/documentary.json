@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T07:27:12.323Z",
+  "generatedAt": "2026-12-26T07:00:31.515Z",
   "window": {
-    "start": "2026-12-25",
-    "end": "2026-12-25"
+    "start": "2026-12-26",
+    "end": "2026-12-26"
   },
   "region": {
     "id": "chinese",
@@ -22,15 +22,15 @@
       "key": "douban_tv_documentary",
       "site": "豆瓣",
       "name": "最近热门纪录片",
-      "count": 14
+      "count": 13
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-25T07:27:12.323Z",
+    "sourceUpdatedAt": "2026-12-26T07:00:31.515Z",
     "requested": 20,
-    "matched": 14,
-    "unmatched": 6,
-    "fallbackQueries": 28,
+    "matched": 13,
+    "unmatched": 7,
+    "fallbackQueries": 30,
     "sourcesFailed": []
   },
   "items": [
@@ -60,7 +60,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 6.4359,
+      "popularity": 6.3275,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -89,7 +89,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2543,
+      "voteCount": 2573,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -104,7 +104,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 4.2679,
+      "popularity": 4.0716,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -128,77 +128,23 @@
       "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
       "rating": 9.5,
-      "voteCount": 4576,
+      "voteCount": 4608,
       "mediaType": "tv",
       "genreTitle": "",
       "genreItems": [],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.2802,
+      "popularity": 0.2461,
       "searchable": false,
       "searchSites": [],
       "directors": [],
       "actors": []
     },
     {
-      "id": "39110075",
-      "type": "douban",
-      "tmdbId": 345397,
-      "rank": 6,
-      "title": "一支叫西班牙的球队：世界冠军",
-      "originalTitle": "Un equipo llamado España: Campeones del mundo 2026",
-      "description": "西班牙队出征2026年世界杯，目标只有一个：夺取队史第二座世界杯冠军奖杯。在一个多月的时间里，我们深入幕后，全程跟拍路易斯·德拉富恩特及其麾下的26名球员；我们得以进入更衣室，捕捉那些不为人知的关键瞬间——正是这些时刻，将决定他们本届世界杯的征程。这是一段充满紧张感、压力与重大抉择的旅程，最终指向一场梦寐以求的决赛：对阵阿根廷队。",
-      "releaseDate": "2026",
-      "logoPath": "/xr3PHvANCgybJXpz8FGUCA7a2Sx.png",
-      "backdropPath": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
-      "rating": 8.9,
-      "voteCount": 273,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "es",
-      "originCountries": [
-        "Spain"
-      ],
-      "popularity": 5.6763,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2600203",
-          "name": "José Larraza"
-        }
-      ],
-      "actors": [
-        {
-          "id": "4107701",
-          "name": "Luis de la fuente"
-        },
-        {
-          "id": "5010269",
-          "name": "拉明·亚马尔"
-        },
-        {
-          "id": "6352375",
-          "name": "Rodri"
-        },
-        {
-          "id": "3317996",
-          "name": "Unai Simón"
-        }
-      ]
-    },
-    {
       "id": "39123403",
       "type": "douban",
       "tmdbId": 346286,
-      "rank": 8,
+      "rank": 9,
       "title": "风起今朝",
       "originalTitle": "风起今朝",
       "description": "2026全球总决赛LPL纪录片",
@@ -218,26 +164,26 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.2984,
+      "popularity": 0.2392,
       "searchable": false,
       "searchSites": [],
       "directors": [],
       "actors": []
     },
     {
-      "id": "37090664",
+      "id": "37090476",
       "type": "douban",
-      "tmdbId": 242201,
+      "tmdbId": 257765,
       "rank": 10,
-      "title": "我的美食向导 第二季",
-      "originalTitle": "我的美食向导",
-      "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
+      "title": "前浪 第二季",
+      "originalTitle": "前浪",
+      "description": "1963年出生的第一代婴儿潮群体陆续步入晚年，纪录片通过长期跟踪拍摄近二十位老年人的生活，记录他们在情感、家庭、健康与社会关系中面临的困境与追求，呈现当代中国老年人的真实生活状态。",
       "releaseDate": "2026",
-      "logoPath": "/8AMeq1Tbn7pIl0TtPwzvLK3JB6G.png",
-      "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
-      "rating": 7.7,
-      "voteCount": 1608,
+      "logoPath": "",
+      "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nSf6I9ujzh1LvdelCGpxkPg6f0I.jpg",
+      "rating": 8.6,
+      "voteCount": 1635,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -248,7 +194,37 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 1.7173,
+      "popularity": 0.173,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": []
+    },
+    {
+      "id": "37090664",
+      "type": "douban",
+      "tmdbId": 242201,
+      "rank": 11,
+      "title": "我的美食向导 第二季",
+      "originalTitle": "我的美食向导",
+      "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
+      "releaseDate": "2026",
+      "logoPath": "/8AMeq1Tbn7pIl0TtPwzvLK3JB6G.png",
+      "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
+      "rating": 7.7,
+      "voteCount": 1618,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 1.8897,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -265,10 +241,40 @@
       ]
     },
     {
+      "id": "38992310",
+      "type": "douban",
+      "tmdbId": 340215,
+      "rank": 13,
+      "title": "广济沧海",
+      "originalTitle": "广济沧海",
+      "description": "以广东千年外贸史为线索，上溯汉唐，下至当代，立足广东作为海上丝绸之路发源地和千年外贸窗口的独特地位，以“外贸”为切口，讲述中国开放包容、兼济天下的文明特质。开放的价值不仅在于获利，更在于文明自身的丰富与成长。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "",
+      "posterPath": "https://image.tmdb.org/t/p/w500/5yyt4j1u2slfviSyIUHn5oY0qAl.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.0122,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": []
+    },
+    {
       "id": "37459364",
       "type": "douban",
       "tmdbId": 239261,
-      "rank": 11,
+      "rank": 14,
       "title": "一路前行 第三季",
       "originalTitle": "一路前行",
       "description": "《一路前行》是上海广播电视台联合哔哩哔哩出品的大型公益环保纪实节目。胡歌、刘涛、陈龙三位著名演员作为项目发起人，实地参与到了诸多公益环保的实践中，完成了一次绿色低碳的全媒体行动。该节目以沉浸观察记录的形式，聚焦环境保护工作和低碳生活方式，展现了一系列推动绿色发展、共同建设美丽中国的故事，是一次重审人与自然关系的问心之旅。",
@@ -290,7 +296,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 6.1417,
+      "popularity": 8.4976,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -306,40 +312,10 @@
       ]
     },
     {
-      "id": "37090476",
-      "type": "douban",
-      "tmdbId": 257765,
-      "rank": 12,
-      "title": "前浪 第二季",
-      "originalTitle": "前浪",
-      "description": "1963年出生的第一代婴儿潮群体陆续步入晚年，纪录片通过长期跟踪拍摄近二十位老年人的生活，记录他们在情感、家庭、健康与社会关系中面临的困境与追求，呈现当代中国老年人的真实生活状态。",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/nSf6I9ujzh1LvdelCGpxkPg6f0I.jpg",
-      "rating": 8.6,
-      "voteCount": 1631,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 0.2098,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": []
-    },
-    {
       "id": "38508636",
       "type": "douban",
       "tmdbId": 277640,
-      "rank": 13,
+      "rank": 15,
       "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
       "originalTitle": "Pompeii: Out of Time with Tom Hiddleston",
       "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？跟着汤姆·希德勒斯顿重返灾难前的最后一天。结合尖端考古学与历史推演，层层揭开尘封千年的真相。见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
@@ -348,7 +324,7 @@
       "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
       "rating": 7.5,
-      "voteCount": 612,
+      "voteCount": 617,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -365,7 +341,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 3.5696,
+      "popularity": 3.4032,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -377,17 +353,17 @@
       ]
     },
     {
-      "id": "38992310",
+      "id": "38189414",
       "type": "douban",
-      "tmdbId": 340215,
-      "rank": 14,
-      "title": "广济沧海",
-      "originalTitle": "广济沧海",
-      "description": "以广东千年外贸史为线索，上溯汉唐，下至当代，立足广东作为海上丝绸之路发源地和千年外贸窗口的独特地位，以“外贸”为切口，讲述中国开放包容、兼济天下的文明特质。开放的价值不仅在于获利，更在于文明自身的丰富与成长。",
+      "tmdbId": 344100,
+      "rank": 16,
+      "title": "筷子上的星球",
+      "originalTitle": "筷子上的星球",
+      "description": "影片以“筷子”为贯穿意象与哲学钥匙，跨越全球五大洲，以地球五大气候带为叙事版图，深入热带雨林、寒带冰川等极致环境。每集跟随3-4位海外华人，通过5-7道极致环境中的中华美食，追踪海外华人群像如何凭借家乡智慧，在当地风土中复刻、创新中国味道。",
       "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "",
-      "posterPath": "https://image.tmdb.org/t/p/w500/5yyt4j1u2slfviSyIUHn5oY0qAl.jpg",
+      "logoPath": "/8SNorMtNP39AdhhYiUjPB8Mmlkf.png",
+      "backdropPath": "/a2qdwudHWTENky5D3Tl4JMwmV4y.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/Vb8BjJvYwSWYKmZHsEd24wXCvU.jpg",
       "rating": 0,
       "voteCount": 0,
       "mediaType": "tv",
@@ -400,17 +376,22 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.0529,
+      "popularity": 0.4268,
       "searchable": false,
       "searchSites": [],
-      "directors": [],
+      "directors": [
+        {
+          "id": "2789051",
+          "name": "沈世平"
+        }
+      ],
       "actors": []
     },
     {
       "id": "39051892",
       "type": "douban",
       "tmdbId": 342631,
-      "rank": 15,
+      "rank": 17,
       "title": "请记得我",
       "originalTitle": "请记得我",
       "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
@@ -430,7 +411,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.3487,
+      "popularity": 0.3399,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -443,50 +424,6 @@
         {
           "id": "1206673",
           "name": "吴克群"
-        }
-      ]
-    },
-    {
-      "id": "38553480",
-      "type": "douban",
-      "tmdbId": 329274,
-      "rank": 17,
-      "title": "若泽·穆里尼奥：特立之道",
-      "originalTitle": "MOURINHO",
-      "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
-      "releaseDate": "2026",
-      "logoPath": "/jJO6NfWZsSEe6jZlcPDaj87Hrvg.png",
-      "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
-      "rating": 8.3,
-      "voteCount": 1924,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 5.298,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2880535",
-          "name": "Joe Perlman"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1150526",
-          "name": "若泽·穆里尼奥"
         }
       ]
     },
@@ -514,7 +451,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.4527,
+      "popularity": 0.5353,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -523,19 +460,19 @@
       "actors": []
     },
     {
-      "id": "38586438",
+      "id": "38553480",
       "type": "douban",
-      "tmdbId": 331946,
-      "rank": 20,
-      "title": "美丽的执念",
-      "originalTitle": "A Beautiful Obsession",
-      "description": "这是一部深入记录曼城足球俱乐部横跨两个定义时代赛季的纪实影片。凭借前所未有的独家镜头，影片全程记录了他们遭遇数十年来最大的低谷，并一路绝地反击、重铸辉煌的历程。",
+      "tmdbId": 329274,
+      "rank": 19,
+      "title": "若泽·穆里尼奥：特立之道",
+      "originalTitle": "MOURINHO",
+      "description": "通过硕果累累的奖杯和对内部人员的采访，这部纪录片讲述了若泽·穆里尼奥这位全球顶级足球俱乐部顶级经理人的传奇崛起。",
       "releaseDate": "2026",
-      "logoPath": "/2wyBGLKcPROI8EXpfUm1lrCgrlI.png",
-      "backdropPath": "/kqaqrGjVthqrK2kcjQEIeDYAAdH.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/sMGr6FeYhA799ZU50r4wjt5HVdV.jpg",
+      "logoPath": "/jJO6NfWZsSEe6jZlcPDaj87Hrvg.png",
+      "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
       "rating": 8.3,
-      "voteCount": 1171,
+      "voteCount": 1925,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -545,34 +482,24 @@
         }
       ],
       "language": "en",
-      "originCountries": [],
-      "popularity": 1.9828,
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 5.0835,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "17350",
-          "name": "凯文·麦克唐纳"
+          "id": "2880535",
+          "name": "Joe Perlman"
         }
       ],
       "actors": [
         {
-          "id": "2013564",
-          "name": "何塞普·瓜迪奥拉"
-        },
-        {
-          "id": "2910734",
-          "name": "埃尔林·哈兰德"
-        },
-        {
-          "id": "3672400",
-          "name": "Phil Foden"
-        },
-        {
-          "id": "3212446",
-          "name": "Kevin de Bruyne"
+          "id": "1150526",
+          "name": "若泽·穆里尼奥"
         }
       ]
     }
