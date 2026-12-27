@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T07:00:37.813Z",
+  "generatedAt": "2026-12-27T06:54:08.172Z",
   "window": {
-    "start": "2026-12-26",
-    "end": "2026-12-26"
+    "start": "2026-12-27",
+    "end": "2026-12-27"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-26T07:00:37.813Z",
+    "sourceUpdatedAt": "2026-12-27T06:54:08.172Z",
     "requested": 20,
     "matched": 10,
     "unmatched": 0,
@@ -47,7 +47,7 @@
       "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
       "rating": 8.4,
-      "voteCount": 40536,
+      "voteCount": 44181,
       "mediaType": "movie",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -68,7 +68,7 @@
       "originCountries": [
         "Spain"
       ],
-      "popularity": 161.9169,
+      "popularity": 144.0735,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -108,10 +108,10 @@
       "description": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
       "releaseDate": "2026",
       "logoPath": "/i6P7Ny34NEhAjQVuT2cdq5DfN5E.png",
-      "backdropPath": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
+      "backdropPath": "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
       "rating": 8.4,
-      "voteCount": 5693,
+      "voteCount": 6779,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -133,7 +133,7 @@
         "India",
         "United Kingdom"
       ],
-      "popularity": 86.984,
+      "popularity": 87.6483,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -176,7 +176,7 @@
       "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
       "rating": 8,
-      "voteCount": 30625,
+      "voteCount": 31307,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -195,7 +195,7 @@
         "Sweden",
         "United States"
       ],
-      "popularity": 25.3952,
+      "popularity": 26.6928,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -238,7 +238,7 @@
       "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
       "rating": 8.4,
-      "voteCount": 5080,
+      "voteCount": 5167,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -252,7 +252,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 14.3008,
+      "popularity": 15.6347,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -295,7 +295,7 @@
       "backdropPath": "/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/tTXZaN7yt1raRKKNW6ivAruVIfm.jpg",
       "rating": 7.7,
-      "voteCount": 3224,
+      "voteCount": 3497,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -349,7 +349,7 @@
       "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
       "rating": 7.8,
-      "voteCount": 2173,
+      "voteCount": 2318,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -367,7 +367,7 @@
         "United States",
         "Australia"
       ],
-      "popularity": 70.5831,
+      "popularity": 70.2806,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -409,18 +409,14 @@
       "logoPath": "/6kPR1YEfZxfMECKfEsOxGGNWXil.png",
       "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-      "rating": 7.8,
-      "voteCount": 5305,
+      "rating": 7.9,
+      "voteCount": 7383,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
         {
           "id": "35",
           "title": "喜剧"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
         },
         {
           "id": "80",
@@ -474,7 +470,7 @@
       "backdropPath": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
       "rating": 7.3,
-      "voteCount": 2204,
+      "voteCount": 2401,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -500,7 +496,7 @@
         "United States",
         "Spain"
       ],
-      "popularity": 179.6299,
+      "popularity": 168.2113,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -543,7 +539,7 @@
       "backdropPath": "/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/iIZniQiGUyH0kJxywnKaG1fSe0s.jpg",
       "rating": 7.3,
-      "voteCount": 444,
+      "voteCount": 490,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -567,8 +563,8 @@
       ],
       "directors": [
         {
-          "id": "1321615",
-          "name": "Kelly O'Sullivan"
+          "id": "1893249",
+          "name": "Alex Thompson"
         }
       ],
       "actors": [
@@ -603,7 +599,7 @@
       "backdropPath": "/iJTg2lrdIOV93kDhxmM3prthiuX.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/qFRPXe5SBXPwfHHEX0CKVZyXI18.jpg",
       "rating": 6.9,
-      "voteCount": 3627,
+      "voteCount": 3780,
       "mediaType": "movie",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -620,7 +616,7 @@
       "originCountries": [
         "Hong Kong SAR China"
       ],
-      "popularity": 3.4455,
+      "popularity": 2.6555,
       "searchable": true,
       "searchSites": [
         "guangsu"

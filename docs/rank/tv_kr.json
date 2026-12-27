@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T07:00:12.451Z",
+  "generatedAt": "2026-12-27T06:53:40.696Z",
   "window": {
-    "start": "2026-12-26",
-    "end": "2026-12-26"
+    "start": "2026-12-27",
+    "end": "2026-12-27"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-26T07:00:12.451Z",
+    "sourceUpdatedAt": "2026-12-27T06:53:40.696Z",
     "requested": 20,
     "matched": 19,
     "unmatched": 1,
@@ -44,10 +44,10 @@
       "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
       "releaseDate": "2026",
       "logoPath": "/ioP6flwDFLD3eLYdscXSg6KKNIw.png",
-      "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "backdropPath": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
       "rating": 9,
-      "voteCount": 12692,
+      "voteCount": 15471,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -116,9 +116,11 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 12.3022,
-      "searchable": false,
-      "searchSites": [],
+      "popularity": 22.2734,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
       "directors": [
         {
           "id": "2167618",
@@ -145,10 +147,70 @@
       ]
     },
     {
+      "id": "38540863",
+      "type": "douban",
+      "tmdbId": 327266,
+      "rank": 4,
+      "title": "新生",
+      "originalTitle": "新生",
+      "description": "豪门浪子周燎游戏人间，肆意玩弄他人感情。直到他盯上了孤僻清冷的穷学生秦湛，试图将其作为新的猎物。然而，这场捕猎游戏悄然反转。秦湛的羊皮下，藏着极度偏执与疯狂的掌控欲。看穿周燎的虚伪后，秦湛设下陷阱，用最强硬的手段将他囚禁于私人领地。从金钱博弈到灵魂禁锢，周燎在逃跑与惩罚中体验自己种下的恶果。这是一场恶人与疯子的极限拉扯，也是两个灵魂在黑暗中“咎由自取”的致命沉沦。",
+      "releaseDate": "2026",
+      "logoPath": "/6wbxlmWqVKlwqByiyUcYZbyLuC5.png",
+      "backdropPath": "/xFeUWC9YJpjRTUWXI2m1KNnBqiH.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/t84DRy40fVLf2Cde1hj52aTBQYl.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 5.7477,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "548666",
+          "name": "张哲洙"
+        }
+      ],
+      "actors": [
+        {
+          "id": "3405187",
+          "name": "胡博文"
+        },
+        {
+          "id": "3856046",
+          "name": "陈建宇"
+        },
+        {
+          "id": "5138640",
+          "name": "闫睿豪"
+        },
+        {
+          "id": "4556572",
+          "name": "侯明炫"
+        }
+      ]
+    },
+    {
       "id": "37806882",
       "type": "douban",
       "tmdbId": 303745,
-      "rank": 4,
+      "rank": 5,
       "title": "我的有罪之人",
       "originalTitle": "나의 유죄인간",
       "description": "杀人案头号嫌疑人、泰江集团三代继承人尹伊俊，引来特种部队出身的刑警姜在熙。她女扮男装，伪装成贴身秘书潜入调查。在熙一边查案，一边与刻薄敏感的伊俊不断交锋，二人渐生情愫。",
@@ -156,8 +218,8 @@
       "logoPath": "/oa2fEu1sOMqVQDeu2ewIsvs7ytf.png",
       "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-      "rating": 8.4,
-      "voteCount": 98285,
+      "rating": 8.3,
+      "voteCount": 98848,
       "mediaType": "tv",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -178,7 +240,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 34.6649,
+      "popularity": 36.9,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -209,70 +271,6 @@
       ]
     },
     {
-      "id": "37441663",
-      "type": "douban",
-      "tmdbId": 303552,
-      "rank": 5,
-      "title": "代考风暴",
-      "originalTitle": "대리수능",
-      "description": "一名领奖学金的学生为了隐瞒一个可能会毁了自己的秘密，被迫为恐吓他的人参加大学入学考试。随着危机接连出现，这场代考交易逐渐演变成失控的犯罪风暴。",
-      "releaseDate": "2026",
-      "logoPath": "/nCQE2LE6977fVsX8sCrC8DksNmX.png",
-      "backdropPath": "/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/c775zg0vCuRUkwcHbJXoxT9kMtu.jpg",
-      "rating": 7.3,
-      "voteCount": 1976,
-      "mediaType": "tv",
-      "genreTitle": "犯罪",
-      "genreItems": [
-        {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 14.1426,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "3979699",
-          "name": "朴昭妍"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2377695",
-          "name": "裴贤圣"
-        },
-        {
-          "id": "4735709",
-          "name": "车强玧"
-        },
-        {
-          "id": "3507817",
-          "name": "朴闰浩"
-        },
-        {
-          "id": "1299243",
-          "name": "严志媛"
-        }
-      ]
-    },
-    {
       "id": "37069670",
       "type": "douban",
       "tmdbId": 293607,
@@ -285,7 +283,7 @@
       "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
       "rating": 8,
-      "voteCount": 15023,
+      "voteCount": 15192,
       "mediaType": "tv",
       "genreTitle": "动作冒险",
       "genreItems": [
@@ -345,7 +343,7 @@
       "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
       "rating": 7.9,
-      "voteCount": 29313,
+      "voteCount": 29464,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -366,7 +364,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 19.4271,
+      "popularity": 20.06,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -397,10 +395,74 @@
       ]
     },
     {
+      "id": "37441663",
+      "type": "douban",
+      "tmdbId": 303552,
+      "rank": 8,
+      "title": "代考风暴",
+      "originalTitle": "대리수능",
+      "description": "一名领奖学金的学生为了隐瞒一个可能会毁了自己的秘密，被迫为恐吓他的人参加大学入学考试。随着危机接连出现，这场代考交易逐渐演变成失控的犯罪风暴。",
+      "releaseDate": "2026",
+      "logoPath": "/nCQE2LE6977fVsX8sCrC8DksNmX.png",
+      "backdropPath": "/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/c775zg0vCuRUkwcHbJXoxT9kMtu.jpg",
+      "rating": 7.2,
+      "voteCount": 2108,
+      "mediaType": "tv",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ko",
+      "originCountries": [
+        "South Korea"
+      ],
+      "popularity": 13.5677,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3979699",
+          "name": "朴昭妍"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2377695",
+          "name": "裴贤圣"
+        },
+        {
+          "id": "4735709",
+          "name": "车强玧"
+        },
+        {
+          "id": "3507817",
+          "name": "朴闰浩"
+        },
+        {
+          "id": "1299243",
+          "name": "严志媛"
+        }
+      ]
+    },
+    {
       "id": "37210712",
       "type": "douban",
       "tmdbId": 289517,
-      "rank": 8,
+      "rank": 9,
       "title": "末路兼职",
       "originalTitle": "꿀알바",
       "description": "负债累累的年轻男子接下了一家神秘机构提供的高薪兼职工作，却发现为了赚更多钱干的这份差事竟变成了一场噩梦。",
@@ -409,7 +471,7 @@
       "backdropPath": "/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/34Z1vlsow72njbGBNYCaxqFFGjP.jpg",
       "rating": 6.5,
-      "voteCount": 23999,
+      "voteCount": 24064,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -426,7 +488,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 19.5101,
+      "popularity": 18.8553,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -457,139 +519,10 @@
       ]
     },
     {
-      "id": "37071110",
-      "type": "douban",
-      "tmdbId": 279246,
-      "rank": 9,
-      "title": "再婚皇后",
-      "originalTitle": "재혼 황후",
-      "description": "深受爱戴的皇后娜菲尔，与皇帝索本修一同治理着东大帝国。当索本修爱上逃亡奴隶菈丝塔，并要求与娜菲尔离婚时，娜菲尔答应了，但提出一个条件，她必须获得再婚许可，嫁给西王国王子海因里。",
-      "releaseDate": "2026",
-      "logoPath": "/u82NkxbqXpUXOxvM3e95BWkKRPr.png",
-      "backdropPath": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/nWuOUzOHrn4VB7zRrrcZQHcB5Vx.jpg",
-      "rating": 6,
-      "voteCount": 6898,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea",
-        "Pakistan"
-      ],
-      "popularity": 36.2875,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1475936",
-          "name": "赵秀沅"
-        }
-      ],
-      "actors": [
-        {
-          "id": "116175",
-          "name": "申敏儿"
-        },
-        {
-          "id": "150125",
-          "name": "朱智勋"
-        },
-        {
-          "id": "1095818",
-          "name": "李钟硕"
-        },
-        {
-          "id": "1257142",
-          "name": "李世荣"
-        }
-      ]
-    },
-    {
-      "id": "37855767",
-      "type": "douban",
-      "tmdbId": 236356,
-      "rank": 10,
-      "title": "家族计划 第二季",
-      "originalTitle": "가족계획",
-      "description": "讲述为了生存而伪装成家人的特殊能力者们，面对威胁他们的穷凶极恶的犯罪分子，用与众不同的方式将其消灭的故事。",
-      "releaseDate": "2026",
-      "logoPath": "/ppJAgnsib3mXG0WVoYgWPL1NOsF.png",
-      "backdropPath": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/bcQ1FqHOS4XO8WjuNg9zEUxDHcW.jpg",
-      "rating": 7,
-      "voteCount": 257,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 35.8444,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2859150",
-          "name": "金政敏"
-        }
-      ],
-      "actors": [
-        {
-          "id": "21688",
-          "name": "裴斗娜"
-        },
-        {
-          "id": "6148006",
-          "name": "申诚敏"
-        },
-        {
-          "id": "229752",
-          "name": "白允植"
-        },
-        {
-          "id": "2074587",
-          "name": "朴所罗门"
-        }
-      ]
-    },
-    {
       "id": "37172392",
       "type": "douban",
       "tmdbId": 243761,
-      "rank": 11,
+      "rank": 10,
       "title": "好搭档2",
       "originalTitle": "굿파트너",
       "description": "讲述明星律师车恩京和新人律师之间冰冷而炽热的法庭办公室电视剧。描述了面对人生计划中没有的意外离别的人们、在解散家庭的瞬间发生的两难境地。在冷酷的人生平衡游戏中，想要选最好的离婚律师们的故事。",
@@ -598,7 +531,7 @@
       "backdropPath": "/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/1buOeSPDofPXbcohhcbyB6IRge1.jpg",
       "rating": 7.8,
-      "voteCount": 1382,
+      "voteCount": 1431,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -615,7 +548,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 22.8557,
+      "popularity": 23.2031,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -646,10 +579,139 @@
       ]
     },
     {
+      "id": "37855767",
+      "type": "douban",
+      "tmdbId": 236356,
+      "rank": 11,
+      "title": "家族计划 第二季",
+      "originalTitle": "가족계획",
+      "description": "讲述为了生存而伪装成家人的特殊能力者们，面对威胁他们的穷凶极恶的犯罪分子，用与众不同的方式将其消灭的故事。",
+      "releaseDate": "2026",
+      "logoPath": "/ppJAgnsib3mXG0WVoYgWPL1NOsF.png",
+      "backdropPath": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/bcQ1FqHOS4XO8WjuNg9zEUxDHcW.jpg",
+      "rating": 6.9,
+      "voteCount": 291,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "ko",
+      "originCountries": [
+        "South Korea"
+      ],
+      "popularity": 32.7898,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2859150",
+          "name": "金政敏"
+        }
+      ],
+      "actors": [
+        {
+          "id": "21688",
+          "name": "裴斗娜"
+        },
+        {
+          "id": "6148006",
+          "name": "申诚敏"
+        },
+        {
+          "id": "229752",
+          "name": "白允植"
+        },
+        {
+          "id": "2074587",
+          "name": "朴所罗门"
+        }
+      ]
+    },
+    {
+      "id": "37071110",
+      "type": "douban",
+      "tmdbId": 279246,
+      "rank": 12,
+      "title": "再婚皇后",
+      "originalTitle": "재혼 황후",
+      "description": "深受爱戴的皇后娜菲尔，与皇帝索本修一同治理着东大帝国。当索本修爱上逃亡奴隶菈丝塔，并要求与娜菲尔离婚时，娜菲尔答应了，但提出一个条件，她必须获得再婚许可，嫁给西王国王子海因里。",
+      "releaseDate": "2026",
+      "logoPath": "/u82NkxbqXpUXOxvM3e95BWkKRPr.png",
+      "backdropPath": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nWuOUzOHrn4VB7zRrrcZQHcB5Vx.jpg",
+      "rating": 6,
+      "voteCount": 6946,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "ko",
+      "originCountries": [
+        "South Korea",
+        "Pakistan"
+      ],
+      "popularity": 34.1888,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1475936",
+          "name": "赵秀沅"
+        }
+      ],
+      "actors": [
+        {
+          "id": "116175",
+          "name": "申敏儿"
+        },
+        {
+          "id": "150125",
+          "name": "朱智勋"
+        },
+        {
+          "id": "1095818",
+          "name": "李钟硕"
+        },
+        {
+          "id": "1257142",
+          "name": "李世荣"
+        }
+      ]
+    },
+    {
       "id": "37746098",
       "type": "douban",
       "tmdbId": 307106,
-      "rank": 12,
+      "rank": 13,
       "title": "恋爱博士",
       "originalTitle": "연애박사",
       "description": "高中时期曾是游泳运动员、因疾病失去一条腿的博士研究生朴敏宰和失去职业道路方向、在彷徨中踏上新道路的硕士研究生林宥真，在冰冷的机器人实验室里，两名年轻人开启了一段酸甜苦辣交织的浪漫恋曲。",
@@ -658,7 +720,7 @@
       "backdropPath": "/wwSoLQrLyiXXUbRnZq1eWBbHaRR.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mi6MY0MHWSGulv9mjn5kTn0Kocf.jpg",
       "rating": 7.5,
-      "voteCount": 9229,
+      "voteCount": 9260,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -675,7 +737,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 5.6791,
+      "popularity": 5.9961,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -696,7 +758,7 @@
       "id": "36996291",
       "type": "douban",
       "tmdbId": 226102,
-      "rank": 13,
+      "rank": 14,
       "title": "碰撞搜查线 第二季",
       "originalTitle": "크래시",
       "description": "无人在意的交通犯罪调查组追查道路犯罪，并克服重重阻碍。随着交通犯罪的手法日益演进且更加多元，一个特殊调查小组顺应而生，那就是交通犯罪调查组（TCI）。民众每天经过且从未多加注意的马路竟变成犯罪现场，并述说了新的故事。",
@@ -704,8 +766,8 @@
       "logoPath": "/f1j8DT435sIGMEEUKg31W4KLKM0.png",
       "backdropPath": "/4wZZ8CGEsjXaKt5TosiFqbaPymD.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/u0xMXc8HWdOoNYYdxyCxSJItcsQ.jpg",
-      "rating": 6.8,
-      "voteCount": 373,
+      "rating": 6.9,
+      "voteCount": 398,
       "mediaType": "tv",
       "genreTitle": "动作冒险",
       "genreItems": [
@@ -726,7 +788,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 19.1356,
+      "popularity": 17.8601,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -755,58 +817,6 @@
       ]
     },
     {
-      "id": "37172429",
-      "type": "douban",
-      "tmdbId": 300523,
-      "rank": 14,
-      "title": "罪蓝之路",
-      "originalTitle": "푸른길",
-      "description": "两国接连发生带有神秘信息的残忍凶案，两名刑警联手追查真相，却浑然不觉致命真相不仅近在咫尺，而且暗藏危机。",
-      "releaseDate": "2026",
-      "logoPath": "/jlBc7pK5c09GZxAmPA9Y5wwppL9.png",
-      "backdropPath": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cQ8pU9IimyWiLqP0e0qZqtktbma.jpg",
-      "rating": 6.4,
-      "voteCount": 4529,
-      "mediaType": "tv",
-      "genreTitle": "犯罪",
-      "genreItems": [
-        {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 9.1547,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1457187",
-          "name": "한준희"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2035488",
-          "name": "孙锡久"
-        },
-        {
-          "id": "117975",
-          "name": "永山瑛太"
-        }
-      ]
-    },
-    {
       "id": "37317494",
       "type": "douban",
       "tmdbId": 311648,
@@ -819,7 +829,7 @@
       "backdropPath": "/4vqJTCRzckYrsqqaXCiN1ObJBNL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cMP8A1sjqICttLHpzoN5eizV7U0.jpg",
       "rating": 7.4,
-      "voteCount": 4320,
+      "voteCount": 4337,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -836,7 +846,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 5.0298,
+      "popularity": 5.2705,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -859,10 +869,62 @@
       ]
     },
     {
+      "id": "37172429",
+      "type": "douban",
+      "tmdbId": 300523,
+      "rank": 16,
+      "title": "罪蓝之路",
+      "originalTitle": "푸른길",
+      "description": "两国接连发生带有神秘信息的残忍凶案，两名刑警联手追查真相，却浑然不觉致命真相不仅近在咫尺，而且暗藏危机。",
+      "releaseDate": "2026",
+      "logoPath": "/jlBc7pK5c09GZxAmPA9Y5wwppL9.png",
+      "backdropPath": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cQ8pU9IimyWiLqP0e0qZqtktbma.jpg",
+      "rating": 6.4,
+      "voteCount": 4550,
+      "mediaType": "tv",
+      "genreTitle": "犯罪",
+      "genreItems": [
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "ko",
+      "originCountries": [
+        "South Korea"
+      ],
+      "popularity": 9.9626,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1457187",
+          "name": "한준희"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2035488",
+          "name": "孙锡久"
+        },
+        {
+          "id": "117975",
+          "name": "永山瑛太"
+        }
+      ]
+    },
+    {
       "id": "37469806",
       "type": "douban",
       "tmdbId": 302987,
-      "rank": 16,
+      "rank": 17,
       "title": "天赋",
       "originalTitle": "기프트",
       "description": "陷入低潮的教练意外获得特殊能力，能够精准预测棒球天赋，于是他接下重任，要率领一支战绩惨淡的高中球队逆袭夺胜。",
@@ -870,8 +932,8 @@
       "logoPath": "/h2eQXGeLPlJ7cHirIgwuLu4Rl4E.png",
       "backdropPath": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mLt9ra3NoSgF1zEwEbsQa7m2eGa.jpg",
-      "rating": 6.6,
-      "voteCount": 815,
+      "rating": 6.7,
+      "voteCount": 832,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -884,7 +946,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 18.9717,
+      "popularity": 24.297,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -918,7 +980,7 @@
       "id": "37421514",
       "type": "douban",
       "tmdbId": 307478,
-      "rank": 17,
+      "rank": 18,
       "title": "谎言",
       "originalTitle": "라이어",
       "description": "笑容完美的暖男医生俊浩，遇上自由奔放的图书教师智善，两人在一场怦然心动的约会后共度特别的一晚，但到了隔天，两人竟在警局重逢，对昨晚的记忆却完全兜不拢。令人震惊的测谎结果让两人的日常就此天翻地覆。",
@@ -927,7 +989,7 @@
       "backdropPath": "/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ixROi1nI3FRahoXe8L4PDOB86uI.jpg",
       "rating": 7.1,
-      "voteCount": 1587,
+      "voteCount": 1605,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -948,7 +1010,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 13.0202,
+      "popularity": 12.6992,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -982,7 +1044,7 @@
       "id": "38230782",
       "type": "douban",
       "tmdbId": 320513,
-      "rank": 18,
+      "rank": 19,
       "title": "绑架游戏",
       "originalTitle": "kiDnap GAME",
       "description": "本剧是一部惊悚剧，讲述了一起史无前例的绑架案同时发生在包括首尔、东京、台北、新加坡、曼谷、马尼拉和那霸在内的七个亚洲城市。",
@@ -991,7 +1053,7 @@
       "backdropPath": "/f2XoQ4503j04kyPFIA6qqweZaRE.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg",
       "rating": 5,
-      "voteCount": 1170,
+      "voteCount": 1178,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -1009,7 +1071,7 @@
         "Japan",
         "South Korea"
       ],
-      "popularity": 13.6253,
+      "popularity": 12.3504,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1043,7 +1105,7 @@
       "id": "37317490",
       "type": "douban",
       "tmdbId": 289423,
-      "rank": 19,
+      "rank": 20,
       "title": "恋爱充电中",
       "originalTitle": "나를 충전해줘",
       "description": "白虎狼（金英光 饰）是冷峻的财阀三代。他依赖人工心脏存活，却面临电池即将耗尽的危机，而电视剧编剧罗宝培（蔡秀彬 饰）在小时候遭雷击后身体充满了电流，更因此获得了能让别人触电的超能力。她无法与人亲近，却发现自己的超能力对白浩朗不起作用。白浩朗面临电池耗尽时，意外发现只要待在罗宝贝身边，人工心脏就能自动充电。最终，俩人签订了为期三个月的“身体接触契约”，奇幻的浪漫故事就此展开。",
@@ -1052,7 +1114,7 @@
       "backdropPath": "/cnb3SelfQKewpo0bw4HCNRHjwY4.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gcFiVo7LHh0uk2Z4mH74ifgTe3r.jpg",
       "rating": 7,
-      "voteCount": 5300,
+      "voteCount": 5313,
       "mediaType": "tv",
       "genreTitle": "Sci-Fi & Fantasy",
       "genreItems": [
@@ -1073,7 +1135,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 16.273,
+      "popularity": 16.4328,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1096,62 +1158,6 @@
         {
           "id": "3186373",
           "name": "车宇民"
-        }
-      ]
-    },
-    {
-      "id": "37030853",
-      "type": "douban",
-      "tmdbId": 275102,
-      "rank": 20,
-      "title": "挑情丑闻",
-      "originalTitle": "스캔들",
-      "description": "在 Netflix 剧集《挑情丑闻》中，一位不甘囿于深闺的非凡女子赵氏夫人（孙艺珍饰）与朝鲜第一花花公子赵元（池昌旭饰）展开了一场了大胆而危险的爱情游戏，而熙妍（林珍儿饰）也被卷入了这场赌局。\n\n在朝鲜，一场秘密提议点燃了才华横溢的贵族夫人、声名显赫的情场高手，以及被卷入这场危险游戏的无辜女子的内心欲望。",
-      "releaseDate": "2026",
-      "logoPath": "/qkbDyZGLm56Lf4QXr3UwhKZGjFW.png",
-      "backdropPath": "/uc1p1PEbEMpdIHqnU9TESNC6Jhp.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/bmFpjo1M4bb7k3tjbpxCTHGOhb.jpg",
-      "rating": 5.5,
-      "voteCount": 9475,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "ko",
-      "originCountries": [
-        "South Korea"
-      ],
-      "popularity": 14.8172,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "97142",
-          "name": "郑址宇"
-        }
-      ],
-      "actors": [
-        {
-          "id": "86889",
-          "name": "孙艺珍"
-        },
-        {
-          "id": "1253391",
-          "name": "池昌旭"
-        },
-        {
-          "id": "1523043",
-          "name": "林珍娜"
-        },
-        {
-          "id": "1258626",
-          "name": "韩善化"
         }
       ]
     }
