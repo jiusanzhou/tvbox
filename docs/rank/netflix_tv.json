@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T06:54:17.462Z",
+  "generatedAt": "2026-12-28T07:47:11.091Z",
   "window": {
-    "start": "2026-12-27",
-    "end": "2026-12-27"
+    "start": "2026-12-28",
+    "end": "2026-12-28"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-27T06:54:17.462Z",
+    "sourceUpdatedAt": "2026-12-28T07:47:11.091Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -44,8 +44,8 @@
       "logoPath": "/3utdzfGY2B6peA7ytyR3juxhrn8.png",
       "backdropPath": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
-      "rating": 7.203,
-      "voteCount": 37,
+      "rating": 7.167,
+      "voteCount": 39,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -62,7 +62,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 15.8203,
+      "popularity": 17.9906,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -132,7 +132,7 @@
         "United States",
         "United Kingdom"
       ],
-      "popularity": 25.8358,
+      "popularity": 28.9905,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -179,8 +179,8 @@
       "logoPath": "/u5OjhMouqCTE2VCBaLC6bCxO0SL.png",
       "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-      "rating": 8.482,
-      "voteCount": 4571,
+      "rating": 8.481,
+      "voteCount": 4576,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -201,7 +201,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 172.6106,
+      "popularity": 194.3368,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -248,8 +248,8 @@
       "logoPath": "/b9hnTkseVaGIPZfs3iZyVNHagQj.png",
       "backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
-      "rating": 6.297,
-      "voteCount": 59,
+      "rating": 6.336,
+      "voteCount": 61,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -262,7 +262,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 19.1984,
+      "popularity": 21.2631,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -316,7 +316,7 @@
       ],
       "language": "en",
       "originCountries": [],
-      "popularity": 8.8215,
+      "popularity": 9.4552,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -376,7 +376,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 36.688,
+      "popularity": 41.3854,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -423,8 +423,8 @@
       "logoPath": "/oX9TIZJ764CvMhgEpuQX4wvdYfP.png",
       "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-      "rating": 8,
-      "voteCount": 262,
+      "rating": 8.056,
+      "voteCount": 266,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -441,7 +441,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 55.085,
+      "popularity": 60.6481,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -506,7 +506,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 36.688,
+      "popularity": 41.3854,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -567,7 +567,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 2.1949,
+      "popularity": 2.1656,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -628,7 +628,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 156.2916,
+      "popularity": 153.2175,
       "netflix": {
         "category": "TV (English)",
         "week": "2026-12-20",
@@ -658,8 +658,8 @@
       "logoPath": "/uKs8DB0e9ifW6SoU8zCkLtUmxZX.png",
       "backdropPath": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pAl63daEmh67C66aXSQMMGWt93E.jpg",
-      "rating": 7.2,
-      "voteCount": 25,
+      "rating": 7.315,
+      "voteCount": 27,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -676,7 +676,7 @@
       "originCountries": [
         "Brazil"
       ],
-      "popularity": 33.6144,
+      "popularity": 32.9039,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -723,8 +723,8 @@
       "logoPath": "/ioP6flwDFLD3eLYdscXSg6KKNIw.png",
       "backdropPath": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
-      "rating": 7.963,
-      "voteCount": 27,
+      "rating": 8,
+      "voteCount": 29,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -737,7 +737,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 95.3405,
+      "popularity": 120.2042,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -784,7 +784,7 @@
       "logoPath": "/fHw37GHJmRyluBnvz4m58kgwmMm.png",
       "backdropPath": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/iUvi21M0MDU4AQRWcAU6nwkZ7j4.jpg",
-      "rating": 6.333,
+      "rating": 6.3,
       "voteCount": 9,
       "mediaType": "tv",
       "genreTitle": "剧情",
@@ -806,7 +806,7 @@
       "originCountries": [
         "Turkey"
       ],
-      "popularity": 22.3457,
+      "popularity": 21.9832,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -865,7 +865,7 @@
       ],
       "language": "es",
       "originCountries": [],
-      "popularity": 11.0609,
+      "popularity": 14.458,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -914,7 +914,7 @@
         "Ireland",
         "United Kingdom"
       ],
-      "popularity": 6.1636,
+      "popularity": 6.9485,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -961,8 +961,8 @@
       "logoPath": "/tjyXOAdgSKQqZxQYf6ZrHIO29mn.png",
       "backdropPath": "/lLe33xZHo18XofkJqyBtJbsypXO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wYIvIX9JNKoJ4x178GvqeBB62KK.jpg",
-      "rating": 6.925,
-      "voteCount": 20,
+      "rating": 6.881,
+      "voteCount": 21,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -976,7 +976,7 @@
         "Mexico",
         "United States"
       ],
-      "popularity": 12.9702,
+      "popularity": 15.3283,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -1018,8 +1018,8 @@
       "logoPath": "/fMW3A4PclZvjmM7NDWN0qPv5X7Z.png",
       "backdropPath": "/2aZc3aNtycEDYkYbcuu6Q2QQ9bD.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7R6QmLPC5OOTKooMxAeI4SJQ6h3.jpg",
-      "rating": 8.017,
-      "voteCount": 89,
+      "rating": 7.994,
+      "voteCount": 90,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -1040,7 +1040,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 11.2745,
+      "popularity": 13.5019,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -1096,7 +1096,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 9.0718,
+      "popularity": 10.1288,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -1152,7 +1152,7 @@
       "originCountries": [
         "Colombia"
       ],
-      "popularity": 8.0965,
+      "popularity": 8.601,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
@@ -1213,7 +1213,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 4.2551,
+      "popularity": 4.633,
       "netflix": {
         "category": "TV (Non-English)",
         "week": "2026-12-20",
