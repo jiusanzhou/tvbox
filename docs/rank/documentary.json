@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:55:04.979Z",
+  "generatedAt": "2026-12-30T07:40:18.768Z",
   "window": {
-    "start": "2026-12-29",
-    "end": "2026-12-29"
+    "start": "2026-12-30",
+    "end": "2026-12-30"
   },
   "region": {
     "id": "chinese",
@@ -22,15 +22,15 @@
       "key": "douban_tv_documentary",
       "site": "豆瓣",
       "name": "最近热门纪录片",
-      "count": 12
+      "count": 14
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-29T07:55:04.979Z",
+    "sourceUpdatedAt": "2026-12-30T07:40:18.768Z",
     "requested": 20,
-    "matched": 12,
-    "unmatched": 8,
-    "fallbackQueries": 32,
+    "matched": 14,
+    "unmatched": 6,
+    "fallbackQueries": 26,
     "sourcesFailed": []
   },
   "items": [
@@ -60,7 +60,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 5.7192,
+      "popularity": 5.5837,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -80,7 +80,7 @@
       "id": "36283032",
       "type": "douban",
       "tmdbId": 208929,
-      "rank": 4,
+      "rank": 3,
       "title": "蓝色星球 第三季",
       "originalTitle": "Blue Planet III",
       "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
@@ -89,7 +89,7 @@
       "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
       "rating": 9.5,
-      "voteCount": 2694,
+      "voteCount": 2727,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -104,7 +104,7 @@
         "Germany",
         "France"
       ],
-      "popularity": 5.0805,
+      "popularity": 4.4506,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -119,7 +119,7 @@
       "id": "38456015",
       "type": "douban",
       "tmdbId": 335326,
-      "rank": 6,
+      "rank": 4,
       "title": "人生七年10",
       "originalTitle": "70 Up",
       "description": "阿西夫·卡帕迪亚将为 ITV 长篇纪录片系列《人生七年》画上句号，最后一集将于今年播出。\n\n该系列节目始于 1964 年，并在 2024 年被评为过去 50 年中最具影响力的英国电视节目。该节目每隔七年跟踪拍摄一群人从童年到成年的生活，现在又开始关注他们步入老年后的生活。\n\n该系列的长期导演迈克尔·艾普特于 2021 年去世。卡帕迪亚以其关于艾米·怀恩豪斯、艾尔顿·塞纳和迭戈·马拉多纳的纪录片而闻名，现在他接手了该系列，并称这项任命是“莫大的荣幸和特权”。\n\n卡帕迪亚表示，这部纪录片是他最喜欢的，他认为原版系列是“对人类生活的终极刻画”。\n\nITV 纪实节目主管兼《70 Up》节目委托人乔·克林顿-戴维斯称该系列节目是电影制作的里程碑之作，“已成为我们文化结构的一部分”，并表示最后一集是对艾普特的致敬。\n\n她说：“阿西夫·卡帕迪亚是一位杰出的导演，他将以他的热情、创造力和非凡的才华，在守护《人生七年》珍贵遗产的同时，为影片注入新的活力。最终，这要归功于所有被拍摄者的勇气，他们继续与我们分享他们的生活，让我们能够从他们身上看到自己的影子。”",
@@ -128,16 +128,51 @@
       "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
       "rating": 9.5,
-      "voteCount": 4704,
+      "voteCount": 4741,
       "mediaType": "tv",
       "genreTitle": "",
       "genreItems": [],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.6598,
+      "popularity": 0.653,
       "searchable": false,
       "searchSites": [],
       "directors": [],
+      "actors": []
+    },
+    {
+      "id": "39023563",
+      "type": "douban",
+      "tmdbId": 347371,
+      "rank": 5,
+      "title": "赴昆仑",
+      "originalTitle": "赴昆仑",
+      "description": "退役中校何苦因为《最后的棒棒》一片成名之后，被“铁粉”以投资记录“德都蒙古”游牧人的名义，诱骗到昆仑山下一个叫诺木洪的地方。在一片戈壁荒原、一座废弃监狱和一个无法开业的酒店之间，颠沛沉浮整整三年，阴差阳错的拍出了《最后的棒棒》姊妹篇——《赴昆仑》。这是一个由导演亲历讲述的十万只羊和十万个人奔赴宿命的故事：戈壁荒原，空旷而绝望。17岁的德都蒙古牧羊少女“玉花”，正在懵懂的憧憬羊圈外面的世界，她的18岁生日还有240天，她梦想着长大成年之后，可以撞破居无定所世代游牧的宿命，头也不回的去城里打工。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ivY6JJQzQTjiQPzcnpmBa0HsCYO.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.0388,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "2210347",
+          "name": "何苦"
+        }
+      ],
       "actors": []
     },
     {
@@ -164,7 +199,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.2528,
+      "popularity": 0.4401,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -174,7 +209,7 @@
       "id": "37090664",
       "type": "douban",
       "tmdbId": 242201,
-      "rank": 10,
+      "rank": 11,
       "title": "我的美食向导 第二季",
       "originalTitle": "我的美食向导",
       "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
@@ -183,7 +218,7 @@
       "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
       "rating": 7.7,
-      "voteCount": 1648,
+      "voteCount": 1652,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -194,7 +229,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 2.2204,
+      "popularity": 1.9005,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -211,75 +246,10 @@
       ]
     },
     {
-      "id": "38189414",
-      "type": "douban",
-      "tmdbId": 344100,
-      "rank": 13,
-      "title": "筷子上的星球",
-      "originalTitle": "筷子上的星球",
-      "description": "影片以“筷子”为贯穿意象与哲学钥匙，跨越全球五大洲，以地球五大气候带为叙事版图，深入热带雨林、寒带冰川等极致环境。每集跟随3-4位海外华人，通过5-7道极致环境中的中华美食，追踪海外华人群像如何凭借家乡智慧，在当地风土中复刻、创新中国味道。",
-      "releaseDate": "2026",
-      "logoPath": "/8SNorMtNP39AdhhYiUjPB8Mmlkf.png",
-      "backdropPath": "/a2qdwudHWTENky5D3Tl4JMwmV4y.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/Vb8BjJvYwSWYKmZHsEd24wXCvU.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 0.5404,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2789051",
-          "name": "沈世平"
-        }
-      ],
-      "actors": []
-    },
-    {
-      "id": "37090476",
-      "type": "douban",
-      "tmdbId": 257765,
-      "rank": 14,
-      "title": "前浪 第二季",
-      "originalTitle": "前浪",
-      "description": "1963年出生的第一代婴儿潮群体陆续步入晚年，纪录片通过长期跟踪拍摄近二十位老年人的生活，记录他们在情感、家庭、健康与社会关系中面临的困境与追求，呈现当代中国老年人的真实生活状态。",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/nSf6I9ujzh1LvdelCGpxkPg6f0I.jpg",
-      "rating": 8.6,
-      "voteCount": 1643,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 0.1241,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": []
-    },
-    {
       "id": "39051892",
       "type": "douban",
       "tmdbId": 342631,
-      "rank": 15,
+      "rank": 13,
       "title": "请记得我",
       "originalTitle": "请记得我",
       "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
@@ -299,7 +269,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.4186,
+      "popularity": 0.4673,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -314,6 +284,71 @@
           "name": "吴克群"
         }
       ]
+    },
+    {
+      "id": "38189414",
+      "type": "douban",
+      "tmdbId": 344100,
+      "rank": 14,
+      "title": "筷子上的星球",
+      "originalTitle": "筷子上的星球",
+      "description": "影片以“筷子”为贯穿意象与哲学钥匙，跨越全球五大洲，以地球五大气候带为叙事版图，深入热带雨林、寒带冰川等极致环境。每集跟随3-4位海外华人，通过5-7道极致环境中的中华美食，追踪海外华人群像如何凭借家乡智慧，在当地风土中复刻、创新中国味道。",
+      "releaseDate": "2026",
+      "logoPath": "/8SNorMtNP39AdhhYiUjPB8Mmlkf.png",
+      "backdropPath": "/a2qdwudHWTENky5D3Tl4JMwmV4y.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/Vb8BjJvYwSWYKmZHsEd24wXCvU.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.477,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "2789051",
+          "name": "沈世平"
+        }
+      ],
+      "actors": []
+    },
+    {
+      "id": "37090476",
+      "type": "douban",
+      "tmdbId": 257765,
+      "rank": 15,
+      "title": "前浪 第二季",
+      "originalTitle": "前浪",
+      "description": "1963年出生的第一代婴儿潮群体陆续步入晚年，纪录片通过长期跟踪拍摄近二十位老年人的生活，记录他们在情感、家庭、健康与社会关系中面临的困境与追求，呈现当代中国老年人的真实生活状态。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nSf6I9ujzh1LvdelCGpxkPg6f0I.jpg",
+      "rating": 8.6,
+      "voteCount": 1644,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.2654,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": []
     },
     {
       "id": "37459364",
@@ -341,7 +376,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 8.5221,
+      "popularity": 8.1602,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -380,7 +415,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.2683,
+      "popularity": 0.2897,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -399,7 +434,7 @@
       "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
       "rating": 7.5,
-      "voteCount": 628,
+      "voteCount": 631,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -416,7 +451,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 4.3211,
+      "popularity": 3.8298,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -440,7 +475,7 @@
       "backdropPath": "/ucEswoBdNxw3UchQ6WHxnGU4g1a.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/2rqY4giaooi18Z0mLiGOfJ4XUuN.jpg",
       "rating": 8.3,
-      "voteCount": 1931,
+      "voteCount": 1933,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -453,7 +488,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 6.6111,
+      "popularity": 5.7006,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -468,6 +503,57 @@
         {
           "id": "1150526",
           "name": "若泽·穆里尼奥"
+        }
+      ]
+    },
+    {
+      "id": "37163614",
+      "type": "douban",
+      "tmdbId": 335536,
+      "rank": 20,
+      "title": "泰森",
+      "originalTitle": "TYSON",
+      "description": "这部扣人心弦的四集纪录片剧集聚焦迈克·泰森这位体育史上最令人敬畏和迷人的人物之一，探寻了他的劲爆人生。",
+      "releaseDate": "2026",
+      "logoPath": "/j89YHfel2suyjYhCpymVWFoBPWC.png",
+      "backdropPath": "/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/bHyUKbN8My4burTpJkls5IPNKYK.jpg",
+      "rating": 8.5,
+      "voteCount": 305,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 6.7484,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "80757",
+          "name": "迈克·泰森"
+        },
+        {
+          "id": "153842",
+          "name": "Bobby Stewart"
+        },
+        {
+          "id": "6597061",
+          "name": "Tom Patti"
+        },
+        {
+          "id": "2563713",
+          "name": "Cus D'Amato"
         }
       ]
     }

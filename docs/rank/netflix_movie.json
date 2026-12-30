@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:55:14.819Z",
+  "generatedAt": "2026-12-30T07:40:30.206Z",
   "window": {
-    "start": "2026-12-29",
-    "end": "2026-12-29"
+    "start": "2026-12-30",
+    "end": "2026-12-30"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-29T07:55:14.819Z",
+    "sourceUpdatedAt": "2026-12-30T07:40:30.206Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -33,63 +33,137 @@
   },
   "items": [
     {
-      "id": "1515392",
+      "id": "1457866",
       "type": "tmdb",
-      "tmdbId": 1515392,
+      "tmdbId": 1457866,
       "rank": 1,
-      "title": "Bad Day",
-      "originalTitle": "Bad Day",
-      "description": "在人生中最糟糕最混乱的一天，单亲妈妈乔伊努力兑现对女儿的一个小小承诺。",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "description": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
       "releaseDate": "2026",
-      "logoPath": "/bUPjnsMS64FKVRT0YBJUw0bY4Hm.png",
-      "backdropPath": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
-      "rating": 6.318,
-      "voteCount": 303,
+      "logoPath": "/6kPR1YEfZxfMECKfEsOxGGNWXil.png",
+      "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+      "rating": 7.306,
+      "voteCount": 503,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
         {
           "id": "35",
           "title": "喜剧"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 43.6707,
+      "popularity": 232.0608,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 1,
-        "weeklyViews": 24300000,
-        "weeksInTop10": 2
+        "weeklyViews": 20900000,
+        "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1061773",
-          "name": "Jake Szymanski"
+          "id": "7467",
+          "name": "大卫·芬奇"
         }
       ],
       "actors": [
         {
-          "id": "6941",
-          "name": "卡梅隆·迪亚兹"
+          "id": "287",
+          "name": "布拉德·皮特"
         },
         {
-          "id": "1761634",
-          "name": "蘭斯·菲利斯"
+          "id": "1133349",
+          "name": "伊丽莎白·德比齐"
         },
         {
-          "id": "1075037",
-          "name": "达尼埃尔·布鲁克斯"
+          "id": "1894",
+          "name": "斯科特·凯恩"
         },
         {
-          "id": "1496341",
-          "name": "杰西卡·贝尔金"
+          "id": "1639847",
+          "name": "叶海亚·阿卜杜勒-迈丁"
+        }
+      ]
+    },
+    {
+      "id": "8871",
+      "type": "tmdb",
+      "tmdbId": 8871,
+      "rank": 2,
+      "title": "Dr. Seuss' The Grinch",
+      "originalTitle": "How the Grinch Stole Christmas",
+      "description": "改编自苏斯博士的同名儿童文学作品。格林奇是个隐居山洞、性情古怪的绿色怪物，没人知道他为何如此愤世嫉俗。直到小女孩辛蒂·露·谁挺身而出，彻底改变了谁镇和格林奇的世界，让他重新认识圣诞节的真正意义。",
+      "releaseDate": "2000",
+      "logoPath": "/Y36drl0o207kPHvIkSuswxXmRG.png",
+      "backdropPath": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/grYU7HnQYeeVo4XLKqwvrNOAE4S.jpg",
+      "rating": 6.789,
+      "voteCount": 8779,
+      "mediaType": "movie",
+      "genreTitle": "家庭",
+      "genreItems": [
+        {
+          "id": "10751",
+          "title": "家庭"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "14",
+          "title": "奇幻"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Germany"
+      ],
+      "popularity": 42.8531,
+      "netflix": {
+        "category": "Films (English)",
+        "week": "2026-12-27",
+        "weeklyRank": 2,
+        "weeklyViews": 20700000,
+        "weeksInTop10": 21
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "6159",
+          "name": "朗·霍华德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "206",
+          "name": "金·凯瑞"
+        },
+        {
+          "id": "20480",
+          "name": "泰勒·莫森"
+        },
+        {
+          "id": "4175",
+          "name": "杰弗里·塔伯"
+        },
+        {
+          "id": "11870",
+          "name": "克里斯汀·巴兰斯基"
         }
       ]
     },
@@ -97,7 +171,7 @@
       "id": "1559982",
       "type": "tmdb",
       "tmdbId": 1559982,
-      "rank": 2,
+      "rank": 3,
       "title": "Give Me Some Sugah",
       "originalTitle": "Give Me Some Sugah",
       "description": "改编自莱诺雷·林赛的真实故事。一名来自芝加哥的女子放手一搏，开设了自己梦想中的烘焙店，而一次命中注定的邂逅让她的勇敢尝试获得了回报。",
@@ -105,8 +179,8 @@
       "logoPath": "/eM99QodXde9c61m1umQgUfDFsB2.png",
       "backdropPath": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "rating": 7.646,
-      "voteCount": 103,
+      "rating": 7.656,
+      "voteCount": 106,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -119,13 +193,13 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 48.4266,
+      "popularity": 49.2081,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-20",
-        "weeklyRank": 2,
-        "weeklyViews": 21200000,
-        "weeksInTop10": 1
+        "week": "2026-12-27",
+        "weeklyRank": 3,
+        "weeklyViews": 19900000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -155,19 +229,154 @@
       ]
     },
     {
+      "id": "940009",
+      "type": "tmdb",
+      "tmdbId": 940009,
+      "rank": 4,
+      "title": "Ray Gunn",
+      "originalTitle": "Ray Gunn",
+      "description": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
+      "releaseDate": "2026",
+      "logoPath": "/pbdN3mqpPwsxvcvTmHmtqeG1y0R.png",
+      "backdropPath": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
+      "rating": 7.856,
+      "voteCount": 531,
+      "mediaType": "movie",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "878",
+          "title": "科幻"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States",
+        "Spain"
+      ],
+      "popularity": 129.195,
+      "netflix": {
+        "category": "Films (English)",
+        "week": "2026-12-27",
+        "weeklyRank": 4,
+        "weeklyViews": 11000000,
+        "weeksInTop10": 2
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "7087",
+          "name": "布拉德·伯德"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6807",
+          "name": "山姆·洛克威尔"
+        },
+        {
+          "id": "1245",
+          "name": "斯嘉丽·约翰逊"
+        },
+        {
+          "id": "2887",
+          "name": "汤姆·威茨"
+        },
+        {
+          "id": "21127",
+          "name": "鲍比·坎纳瓦尔"
+        }
+      ]
+    },
+    {
+      "id": "1515392",
+      "type": "tmdb",
+      "tmdbId": 1515392,
+      "rank": 5,
+      "title": "Bad Day",
+      "originalTitle": "Bad Day",
+      "description": "在人生中最糟糕最混乱的一天，单亲妈妈乔伊努力兑现对女儿的一个小小承诺。",
+      "releaseDate": "2026",
+      "logoPath": "/bUPjnsMS64FKVRT0YBJUw0bY4Hm.png",
+      "backdropPath": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
+      "rating": 6.4,
+      "voteCount": 312,
+      "mediaType": "movie",
+      "genreTitle": "喜剧",
+      "genreItems": [
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United States"
+      ],
+      "popularity": 37.8226,
+      "netflix": {
+        "category": "Films (English)",
+        "week": "2026-12-27",
+        "weeklyRank": 5,
+        "weeklyViews": 9600000,
+        "weeksInTop10": 3
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1061773",
+          "name": "Jake Szymanski"
+        }
+      ],
+      "actors": [
+        {
+          "id": "6941",
+          "name": "卡梅隆·迪亚兹"
+        },
+        {
+          "id": "1761634",
+          "name": "蘭斯·菲利斯"
+        },
+        {
+          "id": "1075037",
+          "name": "达尼埃尔·布鲁克斯"
+        },
+        {
+          "id": "1496341",
+          "name": "杰西卡·贝尔金"
+        }
+      ]
+    },
+    {
       "id": "8871",
       "type": "tmdb",
       "tmdbId": 8871,
-      "rank": 3,
-      "title": "Dr. Seuss' The Grinch",
+      "rank": 6,
+      "title": "How the Grinch Stole Christmas",
       "originalTitle": "How the Grinch Stole Christmas",
       "description": "改编自苏斯博士的同名儿童文学作品。格林奇是个隐居山洞、性情古怪的绿色怪物，没人知道他为何如此愤世嫉俗。直到小女孩辛蒂·露·谁挺身而出，彻底改变了谁镇和格林奇的世界，让他重新认识圣诞节的真正意义。",
       "releaseDate": "2000",
       "logoPath": "/Y36drl0o207kPHvIkSuswxXmRG.png",
       "backdropPath": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/grYU7HnQYeeVo4XLKqwvrNOAE4S.jpg",
-      "rating": 6.788,
-      "voteCount": 8773,
+      "rating": 6.789,
+      "voteCount": 8779,
       "mediaType": "movie",
       "genreTitle": "家庭",
       "genreItems": [
@@ -189,13 +398,13 @@
         "United States",
         "Germany"
       ],
-      "popularity": 47.5588,
+      "popularity": 42.8531,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-20",
-        "weeklyRank": 3,
-        "weeklyViews": 17500000,
-        "weeksInTop10": 20
+        "week": "2026-12-27",
+        "weeklyRank": 6,
+        "weeklyViews": 5000000,
+        "weeksInTop10": 11
       },
       "searchable": false,
       "searchSites": [],
@@ -228,7 +437,7 @@
       "id": "1831555",
       "type": "tmdb",
       "tmdbId": 1831555,
-      "rank": 4,
+      "rank": 7,
       "title": "A Deadly Affair: The Pamela Smart Story",
       "originalTitle": "A Deadly Affair: The Pamela Smart Story",
       "description": "1991 年，格雷格·斯马特在新罕布什尔州他与妻子帕梅拉共同居住的家中中枪身亡。数月之内，帕梅拉和她十几岁的情人比利·弗林被指控谋杀了他。被称为\"美国最受憎恨的女人\"的帕梅拉，成了一场令举国屏息关注的审判的焦点人物。",
@@ -236,8 +445,8 @@
       "logoPath": "/reZz5fcJZhIqdSqhssSUrz2c6SO.png",
       "backdropPath": "/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
-      "rating": 6.719,
-      "voteCount": 16,
+      "rating": 6.8,
+      "voteCount": 17,
       "mediaType": "movie",
       "genreTitle": "纪录",
       "genreItems": [
@@ -250,13 +459,13 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 6.3895,
+      "popularity": 5.6647,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-20",
-        "weeklyRank": 4,
-        "weeklyViews": 8300000,
-        "weeksInTop10": 1
+        "week": "2026-12-27",
+        "weeklyRank": 7,
+        "weeklyViews": 4900000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -286,49 +495,44 @@
       ]
     },
     {
-      "id": "940009",
+      "id": "1061474",
       "type": "tmdb",
-      "tmdbId": 940009,
-      "rank": 5,
-      "title": "Ray Gunn",
-      "originalTitle": "Ray Gunn",
-      "description": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
-      "releaseDate": "2026",
-      "logoPath": "/pbdN3mqpPwsxvcvTmHmtqeG1y0R.png",
-      "backdropPath": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
-      "rating": 7.87,
-      "voteCount": 507,
+      "tmdbId": 1061474,
+      "rank": 8,
+      "title": "Superman",
+      "originalTitle": "Superman",
+      "description": "当超人被卷入国内外多重冲突时，他保护人类的行为遭到质疑。而他显露的弱点，也趁机被科技巨擘、阴谋大师莱克斯·卢瑟利用，准备一举铲除超人。《星球日报》勇敢无畏的记者露易丝·莱恩能否联手大都会的其他超能力者，以及超人忠诚的伙伴超狗小氪，在卢瑟彻底毁灭超人前拯救他？",
+      "releaseDate": "2025",
+      "logoPath": "/yH5ax3jLKUV6RPSbsKKoO8nqd6Z.png",
+      "backdropPath": "/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/iTil24OZutt1bNTsbnc1YI04kuw.jpg",
+      "rating": 7.3,
+      "voteCount": 5978,
       "mediaType": "movie",
-      "genreTitle": "动画",
+      "genreTitle": "科幻",
       "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
         {
           "id": "878",
           "title": "科幻"
         },
         {
-          "id": "80",
-          "title": "犯罪"
+          "id": "12",
+          "title": "冒险"
         },
         {
-          "id": "9648",
-          "title": "悬疑"
+          "id": "28",
+          "title": "动作"
         }
       ],
       "language": "en",
       "originCountries": [
-        "United States",
-        "Spain"
+        "United States"
       ],
-      "popularity": 154.2884,
+      "popularity": 29.2587,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-20",
-        "weeklyRank": 5,
+        "week": "2026-12-27",
+        "weeklyRank": 8,
         "weeklyViews": 4900000,
         "weeksInTop10": 1
       },
@@ -336,184 +540,46 @@
       "searchSites": [],
       "directors": [
         {
-          "id": "7087",
-          "name": "布拉德·伯德"
+          "id": "15218",
+          "name": "詹姆斯·古恩"
         }
       ],
       "actors": [
         {
-          "id": "6807",
-          "name": "山姆·洛克威尔"
+          "id": "1785590",
+          "name": "大卫·科伦斯韦"
         },
         {
-          "id": "1245",
-          "name": "斯嘉丽·约翰逊"
+          "id": "993774",
+          "name": "瑞秋·布罗斯纳安"
         },
         {
-          "id": "2887",
-          "name": "汤姆·威茨"
+          "id": "3292",
+          "name": "尼古拉斯·霍尔特"
         },
         {
-          "id": "21127",
-          "name": "鲍比·坎纳瓦尔"
+          "id": "39391",
+          "name": "艾迪·盖瑟吉"
         }
       ]
     },
     {
-      "id": "1780021",
+      "id": "527435",
       "type": "tmdb",
-      "tmdbId": 1780021,
-      "rank": 6,
-      "title": "Another Disaster Holiday",
-      "originalTitle": "Another Disaster Holiday",
-      "description": "前妻的新欢深得孩子们的喜爱，倒霉老爸约瑟夫坐不住了。他以现任妻子的产前蜜月为完美掩护，一路搅局，硬是闯进了他们的假期。",
-      "releaseDate": "2026",
-      "logoPath": "/vR9m2HeMrA36kkrFpr60rVOui7g.png",
-      "backdropPath": "/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
-      "rating": 6.292,
-      "voteCount": 12,
+      "tmdbId": 527435,
+      "rank": 9,
+      "title": "The Christmas Chronicles",
+      "originalTitle": "The Christmas Chronicles",
+      "description": "充满佳节气氛的冒险片《圣诞急救队》由《小鬼当家》及《哈利·波特》导演克里斯·哥伦布监製，并由《愤怒的小鸟》导演克雷·凯提斯执导。故事讲述凯特（妲比·坎普饰）和泰迪（犹大·路易斯饰）两兄妹原本打算在平安夜拿相机拍下圣诞老人（寇特·罗素饰）到来的证据，却阴错阳差地踏上一段所有小孩梦寐以求的旅程。他们不单目睹圣诞老人驾临，还偷偷坐上他的雪橇、不小心把雪橇撞毁，最后竟差点搞砸了圣诞节。在这个疯狂的夜晚，凯特和泰迪得以见到了圣诞老人不为人知的一面，并和圣诞老人以及他忠心的小精灵携手合作，齐力挽救圣诞节。",
+      "releaseDate": "2018",
+      "logoPath": "/xkbybGIGNzx1YnPzxUQLObMm38H.png",
+      "backdropPath": "/zQVsXIPXU040BnFtBmzoOfYGcDu.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/q6PUc05qFiHKU1G8MQSz3ThL1iq.jpg",
+      "rating": 7.15,
+      "voteCount": 2528,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "South Africa"
-      ],
-      "popularity": 7.8137,
-      "netflix": {
-        "category": "Films (English)",
-        "week": "2026-12-20",
-        "weeklyRank": 6,
-        "weeklyViews": 4800000,
-        "weeksInTop10": 1
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2726060",
-          "name": "Rethabile Ramaphakela"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2705989",
-          "name": "Kenneth Nkosi"
-        },
-        {
-          "id": "2881003",
-          "name": "Lunathi Mampofu"
-        },
-        {
-          "id": "5125927",
-          "name": "Khumbulani Kay Sibiya"
-        },
-        {
-          "id": "1184469",
-          "name": "Tina Jaxa"
-        }
-      ]
-    },
-    {
-      "id": "1588626",
-      "type": "tmdb",
-      "tmdbId": 1588626,
-      "rank": 7,
-      "title": "In a Holidaze",
-      "originalTitle": "In a Holidaze",
-      "description": "梅被困在圣诞节时间循环中，不断重复与家人的假期。为了找到自己真正想要的未来，她必须鼓起勇气向暗恋多年的对象表白。",
-      "releaseDate": "2026",
-      "logoPath": "/diUllfoka8pXNEHVwDGN5bxw9h5.png",
-      "backdropPath": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tUlyr4AKewH4TCW9afjeYgJXpZl.jpg",
-      "rating": 6.1,
-      "voteCount": 193,
-      "mediaType": "movie",
-      "genreTitle": "爱情",
-      "genreItems": [
-        {
-          "id": "10749",
-          "title": "爱情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "14",
-          "title": "奇幻"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 15.6116,
-      "netflix": {
-        "category": "Films (English)",
-        "week": "2026-12-20",
-        "weeklyRank": 7,
-        "weeklyViews": 4700000,
-        "weeksInTop10": 3
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "64731",
-          "name": "蒂芙尼·保尔森"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1483976",
-          "name": "梅狄·齊格勒"
-        },
-        {
-          "id": "27103",
-          "name": "格拉汉姆·菲利浦斯"
-        },
-        {
-          "id": "2879",
-          "name": "罗伯·劳"
-        },
-        {
-          "id": "3411159",
-          "name": "Elias Kacavas"
-        }
-      ]
-    },
-    {
-      "id": "1595124",
-      "type": "tmdb",
-      "tmdbId": 1595124,
-      "rank": 8,
-      "title": "Steps",
-      "originalTitle": "Steps",
-      "description": "在这部别具一格、妙趣横生的动作喜剧中，灰姑娘的“邪恶”继姐利莉思偷走了仙女教母昀魔杖，彻底颠覆了我们熟知的童话故事。",
-      "releaseDate": "2026",
-      "logoPath": "/ve52FL6sxnHBktOydOZ2UiBL9YV.png",
-      "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-      "rating": 7.464,
-      "voteCount": 280,
-      "mediaType": "movie",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "10751",
-          "title": "家庭"
-        },
         {
           "id": "35",
           "title": "喜剧"
@@ -523,6 +589,10 @@
           "title": "冒险"
         },
         {
+          "id": "10751",
+          "title": "家庭"
+        },
+        {
           "id": "14",
           "title": "奇幻"
         }
@@ -531,169 +601,103 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 29.6863,
+      "popularity": 13.0678,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-20",
-        "weeklyRank": 8,
-        "weeklyViews": 4100000,
-        "weeksInTop10": 5
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1641126",
-          "name": "Alyce Tzue"
-        }
-      ],
-      "actors": [
-        {
-          "id": "591835",
-          "name": "黄阿丽"
-        },
-        {
-          "id": "71070",
-          "name": "阿曼达·塞弗里德"
-        },
-        {
-          "id": "1381186",
-          "name": "许玮伦"
-        },
-        {
-          "id": "552243",
-          "name": "Nikki Glaser"
-        }
-      ]
-    },
-    {
-      "id": "400928",
-      "type": "tmdb",
-      "tmdbId": 400928,
-      "rank": 9,
-      "title": "Gifted",
-      "originalTitle": "Gifted",
-      "description": "《天才少女》是由马克·伟布导演及Tom Flynn编剧的一部2017年美国剧情片，由克里斯·埃文斯、麦肯娜·格瑞丝 、琳赛·邓肯、珍妮·斯蕾特和奥塔薇亚·史班森主演。剧情围绕着7岁的天才女孩陷于她的舅舅与外婆的监护权之争。",
-      "releaseDate": "2017",
-      "logoPath": "/uwvQAkEEer7eEApXaDe1m9Z2GdY.png",
-      "backdropPath": "/aH63TQfTFgAT8tYZs0CjDsqfMo2.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ncwNRnd4OmOBMn3ura1olw0bDEI.jpg",
-      "rating": 7.976,
-      "voteCount": 6214,
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom",
-        "United States"
-      ],
-      "popularity": 13.9662,
-      "netflix": {
-        "category": "Films (English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 9,
-        "weeklyViews": 3900000,
-        "weeksInTop10": 4
+        "weeklyViews": 4800000,
+        "weeksInTop10": 10
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "87742",
-          "name": "马克·韦伯"
+          "id": "1281387",
+          "name": "克莱·凯蒂斯"
         }
       ],
       "actors": [
         {
-          "id": "16828",
-          "name": "克里斯·埃文斯"
+          "id": "1696017",
+          "name": "达比·坎普"
         },
         {
-          "id": "1172108",
-          "name": "麦肯娜·格瑞丝"
+          "id": "1538780",
+          "name": "犹大·刘易斯"
         },
         {
-          "id": "30083",
-          "name": "琳赛·邓肯"
+          "id": "6856",
+          "name": "库尔特·拉塞尔"
         },
         {
-          "id": "213001",
-          "name": "珍妮·斯蕾特"
+          "id": "5921",
+          "name": "马丁·罗奇"
         }
       ]
     },
     {
-      "id": "1551025",
+      "id": "1607127",
       "type": "tmdb",
-      "tmdbId": 1551025,
+      "tmdbId": 1607127,
       "rank": 10,
-      "title": "Guarding Stars",
-      "originalTitle": "Guarding Stars",
-      "description": "一名不苟言笑的保镖奉命在假期保护一位魅力四射的动作明星，结果两人擦出火花，秘密接连曝光，圣诞节也变得异常复杂。",
+      "title": "One Last Shot",
+      "originalTitle": "One Last Shot",
+      "description": "海豹突击队成员杰克·哈里斯必须阻止一支由他理想破灭的前战友领导的雇佣兵团队，防止他们瘫痪美国导弹防御网络。",
       "releaseDate": "2026",
-      "logoPath": "/cGi48apOp8WolnidaqBhjdpN5pE.png",
-      "backdropPath": "/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/kyjjzPqMVlGo2BggtyetZgGBRkw.jpg",
-      "rating": 6.652,
-      "voteCount": 366,
+      "logoPath": "/guzefQagsnQk8BDJ2DyyeAyoSuB.png",
+      "backdropPath": "/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/qIJQIHYFR6c0mqwjG0Wgs1cdbSf.jpg",
+      "rating": 7.2,
+      "voteCount": 189,
       "mediaType": "movie",
-      "genreTitle": "爱情",
+      "genreTitle": "动作",
       "genreItems": [
         {
-          "id": "10749",
-          "title": "爱情"
+          "id": "28",
+          "title": "动作"
         },
         {
-          "id": "35",
-          "title": "喜剧"
+          "id": "53",
+          "title": "惊悚"
         }
       ],
       "language": "en",
       "originCountries": [
-        "United States"
+        "United Kingdom"
       ],
-      "popularity": 33.788,
+      "popularity": 10.0948,
       "netflix": {
         "category": "Films (English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 10,
-        "weeklyViews": 3800000,
-        "weeksInTop10": 5
+        "weeklyViews": 4200000,
+        "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1223175",
-          "name": "伊丽莎白·艾伦·罗森鲍姆"
+          "id": "1088096",
+          "name": "James Nunn"
         }
       ],
       "actors": [
         {
-          "id": "85825",
-          "name": "莉顿·梅斯特"
+          "id": "78110",
+          "name": "斯科特·阿金斯"
         },
         {
-          "id": "49623",
-          "name": "贾德·帕达里克"
+          "id": "1102427",
+          "name": "Steven Cree"
         },
         {
-          "id": "1533",
-          "name": "安迪·麦克道尔"
+          "id": "577478",
+          "name": "汉娜·韦尔"
         },
         {
-          "id": "3664065",
-          "name": "诺亚·拉朗德"
+          "id": "16644",
+          "name": "杜夫·龙格尔"
         }
       ]
     },
@@ -731,13 +735,13 @@
       "originCountries": [
         "Denmark"
       ],
-      "popularity": 1.556,
+      "popularity": 1.5441,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 1,
-        "weeklyViews": 22100000,
-        "weeksInTop10": 2
+        "weeklyViews": 12600000,
+        "weeksInTop10": 3
       },
       "searchable": false,
       "searchSites": [],
@@ -759,19 +763,19 @@
       ]
     },
     {
-      "id": "1625106",
+      "id": "1579433",
       "type": "tmdb",
-      "tmdbId": 1625106,
+      "tmdbId": 1579433,
       "rank": 2,
-      "title": "Permafrost",
-      "originalTitle": "Permafrost",
-      "description": "致命病毒落入恶徒之手，两位水火不容的警察必须齐心协力，阻止一场针对斯德哥尔摩诺贝尔奖颁奖典礼的袭击。",
+      "title": "Mission: Cross 2",
+      "originalTitle": "크로스 2",
+      "description": "生活看似恢复平静，谁料曾是特工的家庭主夫姜武与身为刑警的爱妻美善又接到一项秘密任务：找回失落的朝鲜王室宝藏。",
       "releaseDate": "2026",
-      "logoPath": "/x8Bh0O8emaOnQOWFC5HIq8vySFq.png",
-      "backdropPath": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-      "rating": 6.156,
-      "voteCount": 77,
+      "logoPath": "/3rpvvjsizJB01REL7081DSolYZf.png",
+      "backdropPath": "/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
+      "rating": 7.13,
+      "voteCount": 23,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -784,79 +788,79 @@
           "title": "喜剧"
         }
       ],
-      "language": "sv",
+      "language": "ko",
       "originCountries": [
-        "Sweden"
+        "South Korea"
       ],
-      "popularity": 13.1703,
+      "popularity": 58.1174,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 2,
-        "weeklyViews": 4600000,
-        "weeksInTop10": 2
+        "weeklyViews": 6100000,
+        "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "986759",
-          "name": "Patrik Eklund"
+          "id": "3630923",
+          "name": "李明勋"
         }
       ],
       "actors": [
         {
-          "id": "1042841",
-          "name": "Björn Gustafsson"
+          "id": "68903",
+          "name": "黄政民"
         },
         {
-          "id": "570784",
-          "name": "Aliette Opheim"
+          "id": "37939",
+          "name": "廉晶雅"
         },
         {
-          "id": "1437659",
-          "name": "巴哈多尔·福拉迪"
+          "id": "1044800",
+          "name": "郑万植"
         },
         {
-          "id": "5024",
-          "name": "玛丽·理查德森"
+          "id": "560081",
+          "name": "尹敬浩"
         }
       ]
     },
     {
-      "id": "1417487",
+      "id": "1322273",
       "type": "tmdb",
-      "tmdbId": 1417487,
+      "tmdbId": 1322273,
       "rank": 3,
-      "title": "Chor Nikal Ke Bhaga 2",
-      "originalTitle": "चोर निकल के भागा २",
-      "description": "身陷绝境、四处逃亡的神偷妮哈被仇家抓住把柄，在胁迫之下执行一项不可能完成的游轮盗窃任务：偷走一顶王冠。",
+      "title": "Aakasam Lo Oka Tara",
+      "originalTitle": "ఆకాశం లో ఒక తార",
+      "description": "一名来自偏远村庄的年轻女子怀揣着成为宇航员的梦想，不顾身边之人的反对。一次偶然的相遇，让她找到了一位意想不到的支持者，助她追逐梦想。",
       "releaseDate": "2026",
-      "logoPath": "/zmutbvL6G9EryP1oKlyupF3cjdJ.png",
-      "backdropPath": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/op465a8wFHl6Q3NAKq8MFW8PV2g.jpg",
-      "rating": 4.6,
-      "voteCount": 20,
+      "logoPath": "/1BPLJ5cpXh0LtFhnbjGVe1guZkS.png",
+      "backdropPath": "/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "rating": 8.1,
+      "voteCount": 14,
       "mediaType": "movie",
-      "genreTitle": "动作",
+      "genreTitle": "剧情",
       "genreItems": [
-        {
-          "id": "28",
-          "title": "动作"
-        },
         {
           "id": "18",
           "title": "剧情"
+        },
+        {
+          "id": "10749",
+          "title": "爱情"
         }
       ],
-      "language": "hi",
+      "language": "te",
       "originCountries": [
         "India"
       ],
-      "popularity": 26.4061,
+      "popularity": 105.4426,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 3,
         "weeklyViews": 4300000,
         "weeksInTop10": 1
@@ -865,348 +869,150 @@
       "searchSites": [],
       "directors": [
         {
-          "id": "1275677",
-          "name": "阿贾伊·辛格"
+          "id": "1651660",
+          "name": "Pavan Sadineni"
         }
       ],
       "actors": [
         {
-          "id": "1115720",
-          "name": "亚米·高塔姆"
+          "id": "1115225",
+          "name": "Dulquer Salmaan"
         },
         {
-          "id": "1675317",
-          "name": "桑尼·考沙尔"
+          "id": "5219530",
+          "name": "Satvika Veeravalli"
         },
         {
-          "id": "1812516",
-          "name": "Shreya Chaudhary"
+          "id": "85883",
+          "name": "什鲁蒂·哈桑"
         },
         {
-          "id": "1139872",
-          "name": "沙拉德·凯尔卡"
+          "id": "1913620",
+          "name": "Ruhani Sharma"
         }
       ]
     },
     {
-      "id": "1384528",
+      "id": "1487852",
       "type": "tmdb",
-      "tmdbId": 1384528,
+      "tmdbId": 1487852,
       "rank": 4,
-      "title": "O.M Operation Mole",
-      "originalTitle": "ஓ.ம்: ஆபரேஷன் மோல்",
-      "description": "在安得拉邦与泰米尔纳德邦交界的谢沙查拉姆森林，跨国红檀木走私集团长期猖獗。缉毒特别行动组负责人妮塔·雷迪警官（赛·帕拉维 饰）发起\"鼹鼠行动\"，招募卧底特工帕扎尼维尔（丹努什 饰）潜入走私网络。他化名提鲁库马拉恩，逐步取得走私头目\"西亚\"（玛摩缇 饰）的信任，却在任务与忠诚、家庭与身份之间陷入挣扎。影片取材自真实事件。",
+      "title": "March of the Jaguars",
+      "originalTitle": "Marcha das Onças",
+      "description": "在这部野生动物纪录片中，潘塔纳尔湿地的美洲豹家族面临自然界与人类的威胁，必须奋力守护家园与家族血脉。",
       "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-      "rating": 7.5,
-      "voteCount": 20,
+      "logoPath": "/hMx6DC3nvLcdvsM63O67jZxs7vE.png",
+      "backdropPath": "/6KASJGfs5bKPHbMeDHUWIQ2HQTB.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/AhokH62aK8wJ8ZUIVbUVgzxEjxr.jpg",
+      "rating": 8.1,
+      "voteCount": 8,
       "mediaType": "movie",
-      "genreTitle": "犯罪",
+      "genreTitle": "纪录",
       "genreItems": [
         {
-          "id": "80",
-          "title": "犯罪"
-        },
-        {
-          "id": "28",
-          "title": "动作"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
+          "id": "99",
+          "title": "纪录"
         }
       ],
-      "language": "ta",
+      "language": "pt",
       "originCountries": [
-        "India"
+        "Brazil",
+        "France"
       ],
-      "popularity": 24.0259,
+      "popularity": 8.8343,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 4,
-        "weeklyViews": 3300000,
+        "weeklyViews": 4300000,
         "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1670825",
-          "name": "Rajkumar Periasamy"
+          "id": "1683900",
+          "name": "Lawrence Wahba"
         }
       ],
       "actors": [
         {
-          "id": "124111",
-          "name": "玛摩缇"
-        },
-        {
-          "id": "550165",
-          "name": "丹努什"
-        },
-        {
-          "id": "1473119",
-          "name": "赛·帕拉维"
-        },
-        {
-          "id": "2476557",
-          "name": "Sreeleela"
+          "id": "87335",
+          "name": "费尔南达·托雷斯"
         }
       ]
     },
     {
-      "id": "1081010",
+      "id": "467938",
       "type": "tmdb",
-      "tmdbId": 1081010,
+      "tmdbId": 467938,
       "rank": 5,
-      "title": "Prahaar - The Nikam Story",
-      "originalTitle": "प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम",
-      "description": "公诉人乌杰瓦尔·尼卡姆接手了印度历史上最受关注的刑事案件之一——26/11 孟买恐怖袭击案后，他主导对阿杰马勒·卡萨布的起诉。在追查真相、寻求正义的过程中，尼卡姆必须承受这起案件带来的巨大个人与职业压力，而它也将定义他的一生。",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
-      "rating": 8.857,
-      "voteCount": 7,
+      "title": "Revenge",
+      "originalTitle": "Revenge",
+      "description": "珍正与富有的男友享受浪漫假期，却因男友那群粗俗朋友的突然造访打猎而被搅得天翻地覆。屋内紧张气氛不断升级，最终爆发为凶残的冲突，以一场令人震惊的暴行将珍置于死地。然而对袭击者而言不幸的是，珍并未死去——她以复仇为信念，重归人间。",
+      "releaseDate": "2017",
+      "logoPath": "/msC2Co4SjHJcHGHPQN6f4jowl0H.png",
+      "backdropPath": "/31HKH7MpovHT4bTvMpnwbWl1d1G.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/si2btHswgs5vkOcrHp0k2lJywhm.jpg",
+      "rating": 6.5,
+      "voteCount": 2244,
       "mediaType": "movie",
-      "genreTitle": "犯罪",
+      "genreTitle": "动作",
       "genreItems": [
         {
-          "id": "80",
-          "title": "犯罪"
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "27",
+          "title": "恐怖"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
         },
         {
           "id": "18",
           "title": "剧情"
         }
       ],
-      "language": "hi",
+      "language": "fr",
       "originCountries": [
-        "India"
+        "Belgium",
+        "France"
       ],
-      "popularity": 5.8536,
+      "popularity": 7.8041,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-20",
+        "week": "2026-12-27",
         "weeklyRank": 5,
-        "weeklyViews": 2900000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1348503",
-          "name": "Avinash Arun"
-        }
-      ],
-      "actors": [
-        {
-          "id": "117727",
-          "name": "拉吉·库玛"
-        },
-        {
-          "id": "1267400",
-          "name": "瓦米恰·嘉碧"
-        },
-        {
-          "id": "973402",
-          "name": "杰德普.阿赫拉瓦迪"
-        },
-        {
-          "id": "229123",
-          "name": "西卡德尔·基尔"
-        }
-      ]
-    },
-    {
-      "id": "1272405",
-      "type": "tmdb",
-      "tmdbId": 1272405,
-      "rank": 6,
-      "title": "Kungfu (International Cut)",
-      "originalTitle": "功夫",
-      "description": "讲述两个鲁蛇高中生渊仔、阿义遇上了身怀盖世武功的流浪汉黄骏，他们不只要重建这个城市的正义，也要解开黄骏的身世之谜，还有功夫背后的颠覆性大秘密。",
-      "releaseDate": "2026",
-      "logoPath": "/zUquLoCV5dk4y007jn8i9RCYIQ2.png",
-      "backdropPath": "/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
-      "rating": 6.417,
-      "voteCount": 12,
-      "mediaType": "movie",
-      "genreTitle": "动作",
-      "genreItems": [
-        {
-          "id": "28",
-          "title": "动作"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "14",
-          "title": "奇幻"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "Taiwan"
-      ],
-      "popularity": 17.376,
-      "netflix": {
-        "category": "Films (Non-English)",
-        "week": "2026-12-20",
-        "weeklyRank": 6,
-        "weeklyViews": 2600000,
+        "weeklyViews": 4000000,
         "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "1012319",
-          "name": "九把刀"
+          "id": "1607016",
+          "name": "科拉莉·法尔雅"
         }
       ],
       "actors": [
         {
-          "id": "1133858",
-          "name": "戴立忍"
+          "id": "1464589",
+          "name": "玛蒂尔达·鲁茨"
         },
         {
-          "id": "1012320",
-          "name": "柯震东"
+          "id": "220990",
+          "name": "凯文·詹森斯"
         },
         {
-          "id": "2407771",
-          "name": "朱轩洋"
+          "id": "1607019",
+          "name": "文森特·科隆布"
         },
         {
-          "id": "2270252",
-          "name": "王净"
-        }
-      ]
-    },
-    {
-      "id": "1683034",
-      "type": "tmdb",
-      "tmdbId": 1683034,
-      "rank": 7,
-      "title": "John Doe",
-      "originalTitle": "John Doe",
-      "description": "",
-      "releaseDate": "",
-      "logoPath": "",
-      "backdropPath": "",
-      "posterPath": "",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "movie",
-      "genreTitle": "动作",
-      "genreItems": [
-        {
-          "id": "28",
-          "title": "动作"
-        },
-        {
-          "id": "53",
-          "title": "惊悚"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United States"
-      ],
-      "popularity": 1.0835,
-      "netflix": {
-        "category": "Films (Non-English)",
-        "week": "2026-12-20",
-        "weeklyRank": 7,
-        "weeklyViews": 2500000,
-        "weeksInTop10": 2
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "19769",
-          "name": "大卫·阿耶"
-        }
-      ],
-      "actors": [
-        {
-          "id": "976",
-          "name": "杰森·斯坦森"
-        }
-      ]
-    },
-    {
-      "id": "1619544",
-      "type": "tmdb",
-      "tmdbId": 1619544,
-      "rank": 8,
-      "title": "Crappy Birthday To You",
-      "originalTitle": "Felicidades",
-      "description": "一对夫妇面临婚姻危机，决定取消生日派对，谁料不速之客登门造访，其中还来了位灵媒，把众人的秘密通通摊在阳光下。",
-      "releaseDate": "2026",
-      "logoPath": "/bpDWkQrZMpLNXG2Kc8zKFMYEz7A.png",
-      "backdropPath": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rmUv8hfAhCdThEOWmkhqp8Iz8xb.jpg",
-      "rating": 5.345,
-      "voteCount": 29,
-      "mediaType": "movie",
-      "genreTitle": "喜剧",
-      "genreItems": [
-        {
-          "id": "35",
-          "title": "喜剧"
-        }
-      ],
-      "language": "es",
-      "originCountries": [
-        "Argentina",
-        "Spain"
-      ],
-      "popularity": 16.1859,
-      "netflix": {
-        "category": "Films (Non-English)",
-        "week": "2026-12-20",
-        "weeklyRank": 8,
-        "weeklyViews": 2100000,
-        "weeksInTop10": 1
-      },
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "57865",
-          "name": "亚历杭德罗·德·拉·伊格莱西亚"
-        }
-      ],
-      "actors": [
-        {
-          "id": "81012",
-          "name": "Adrián Suar"
-        },
-        {
-          "id": "1020042",
-          "name": "格里塞尔达·西齐利亚尼"
-        },
-        {
-          "id": "79001",
-          "name": "本杰明·维库纳"
-        },
-        {
-          "id": "1441996",
-          "name": "Violeta Urtizberea"
+          "id": "1795276",
+          "name": "纪尧姆·布谢德"
         }
       ]
     },
@@ -1214,7 +1020,7 @@
       "id": "1375156",
       "type": "tmdb",
       "tmdbId": 1375156,
-      "rank": 9,
+      "rank": 6,
       "title": "Udta Teer",
       "originalTitle": "उड़ता तीर",
       "description": "一名失忆的巴基斯坦间谍醒来后，坚信自己是一名爱国的印度反恐军官，导致一场高风险行动陷入混乱。",
@@ -1222,7 +1028,7 @@
       "logoPath": "",
       "backdropPath": "/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
-      "rating": 5.786,
+      "rating": 5.8,
       "voteCount": 14,
       "mediaType": "movie",
       "genreTitle": "喜剧",
@@ -1240,13 +1046,13 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 11.7038,
+      "popularity": 10.885,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-20",
-        "weeklyRank": 9,
-        "weeklyViews": 2000000,
-        "weeksInTop10": 1
+        "week": "2026-12-27",
+        "weeklyRank": 6,
+        "weeklyViews": 3800000,
+        "weeksInTop10": 2
       },
       "searchable": false,
       "searchSites": [],
@@ -1276,63 +1082,262 @@
       ]
     },
     {
-      "id": "485901",
+      "id": "1384528",
       "type": "tmdb",
-      "tmdbId": 485901,
-      "rank": 10,
-      "title": "The Champs",
-      "originalTitle": "The Champ's a Chump",
-      "description": "",
-      "releaseDate": "1936",
+      "tmdbId": 1384528,
+      "rank": 7,
+      "title": "O.M Operation Mole",
+      "originalTitle": "ஓ.ம்: ஆபரேஷன் மோல்",
+      "description": "在安得拉邦与泰米尔纳德邦交界的谢沙查拉姆森林，跨国红檀木走私集团长期猖獗。缉毒特别行动组负责人妮塔·雷迪警官（赛·帕拉维 饰）发起\"鼹鼠行动\"，招募卧底特工帕扎尼维尔（丹努什 饰）潜入走私网络。他化名提鲁库马拉恩，逐步取得走私头目\"西亚\"（玛摩缇 饰）的信任，却在任务与忠诚、家庭与身份之间陷入挣扎。影片取材自真实事件。",
+      "releaseDate": "2026",
       "logoPath": "",
-      "backdropPath": "/y68lLt61gilM4AQQJkF6Pf9svlX.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wWvWVwW63I66wjSo33y7JpgkK3v.jpg",
-      "rating": 7,
-      "voteCount": 1,
+      "backdropPath": "/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "rating": 7.5,
+      "voteCount": 20,
       "mediaType": "movie",
-      "genreTitle": "喜剧",
+      "genreTitle": "犯罪",
       "genreItems": [
         {
-          "id": "35",
-          "title": "喜剧"
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        }
+      ],
+      "language": "ta",
+      "originCountries": [
+        "India"
+      ],
+      "popularity": 23.1059,
+      "netflix": {
+        "category": "Films (Non-English)",
+        "week": "2026-12-27",
+        "weeklyRank": 7,
+        "weeklyViews": 3700000,
+        "weeksInTop10": 2
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1670825",
+          "name": "Rajkumar Periasamy"
+        }
+      ],
+      "actors": [
+        {
+          "id": "124111",
+          "name": "玛摩缇"
+        },
+        {
+          "id": "550165",
+          "name": "丹努什"
+        },
+        {
+          "id": "1473119",
+          "name": "赛·帕拉维"
+        },
+        {
+          "id": "2476557",
+          "name": "Sreeleela"
+        }
+      ]
+    },
+    {
+      "id": "1417487",
+      "type": "tmdb",
+      "tmdbId": 1417487,
+      "rank": 8,
+      "title": "Chor Nikal Ke Bhaga 2",
+      "originalTitle": "चोर निकल के भागा २",
+      "description": "身陷绝境、四处逃亡的神偷妮哈被仇家抓住把柄，在胁迫之下执行一项不可能完成的游轮盗窃任务：偷走一顶王冠。",
+      "releaseDate": "2026",
+      "logoPath": "/zmutbvL6G9EryP1oKlyupF3cjdJ.png",
+      "backdropPath": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/op465a8wFHl6Q3NAKq8MFW8PV2g.jpg",
+      "rating": 4.714,
+      "voteCount": 21,
+      "mediaType": "movie",
+      "genreTitle": "动作",
+      "genreItems": [
+        {
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "hi",
+      "originCountries": [
+        "India"
+      ],
+      "popularity": 22.9247,
+      "netflix": {
+        "category": "Films (Non-English)",
+        "week": "2026-12-27",
+        "weeklyRank": 8,
+        "weeklyViews": 3500000,
+        "weeksInTop10": 2
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1275677",
+          "name": "阿贾伊·辛格"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1115720",
+          "name": "亚米·高塔姆"
+        },
+        {
+          "id": "1675317",
+          "name": "桑尼·考沙尔"
+        },
+        {
+          "id": "1812516",
+          "name": "Shreya Chaudhary"
+        },
+        {
+          "id": "1139872",
+          "name": "沙拉德·凯尔卡"
+        }
+      ]
+    },
+    {
+      "id": "1081706",
+      "type": "tmdb",
+      "tmdbId": 1081706,
+      "rank": 9,
+      "title": "Hail Mary",
+      "originalTitle": "Hail Mary",
+      "description": "",
+      "releaseDate": "2023",
+      "logoPath": "",
+      "backdropPath": "/zPEbH4H9gKoKVGKua6NQ2XtO10E.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lORZMj1NIBrOb5umMK9CZP85A3y.jpg",
+      "rating": 5.5,
+      "voteCount": 2,
+      "mediaType": "movie",
+      "genreTitle": "恐怖",
+      "genreItems": [
+        {
+          "id": "27",
+          "title": "恐怖"
         }
       ],
       "language": "en",
       "originCountries": [
         "United States"
       ],
-      "popularity": 0.5862,
+      "popularity": 0.9974,
       "netflix": {
         "category": "Films (Non-English)",
-        "week": "2026-12-20",
-        "weeklyRank": 10,
-        "weeklyViews": 2000000,
+        "week": "2026-12-27",
+        "weeklyRank": 9,
+        "weeklyViews": 2600000,
         "weeksInTop10": 1
       },
       "searchable": false,
       "searchSites": [],
       "directors": [
         {
-          "id": "89944",
-          "name": "Sam White"
+          "id": "176794",
+          "name": "Rosemary Rodriguez"
         }
       ],
       "actors": [
         {
-          "id": "95276",
-          "name": "Guinn 'Big Boy' Williams"
+          "id": "2481755",
+          "name": "Natalia del Riego"
         },
         {
-          "id": "1000932",
-          "name": "Gertrude Messinger"
+          "id": "1379379",
+          "name": "Benny Emmanuel"
         },
         {
-          "id": "538120",
-          "name": "Fred Kohler Jr."
+          "id": "54738",
+          "name": "杰克·休斯頓"
         },
         {
-          "id": "148541",
-          "name": "Harlene Wood"
+          "id": "85143",
+          "name": "安洁拉·萨拉费恩"
+        }
+      ]
+    },
+    {
+      "id": "1625106",
+      "type": "tmdb",
+      "tmdbId": 1625106,
+      "rank": 10,
+      "title": "Permafrost",
+      "originalTitle": "Permafrost",
+      "description": "致命病毒落入恶徒之手，两位水火不容的警察必须齐心协力，阻止一场针对斯德哥尔摩诺贝尔奖颁奖典礼的袭击。",
+      "releaseDate": "2026",
+      "logoPath": "/x8Bh0O8emaOnQOWFC5HIq8vySFq.png",
+      "backdropPath": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+      "rating": 6.156,
+      "voteCount": 77,
+      "mediaType": "movie",
+      "genreTitle": "动作",
+      "genreItems": [
+        {
+          "id": "28",
+          "title": "动作"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        }
+      ],
+      "language": "sv",
+      "originCountries": [
+        "Sweden"
+      ],
+      "popularity": 11.1112,
+      "netflix": {
+        "category": "Films (Non-English)",
+        "week": "2026-12-27",
+        "weeklyRank": 10,
+        "weeklyViews": 2100000,
+        "weeksInTop10": 3
+      },
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "986759",
+          "name": "Patrik Eklund"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1042841",
+          "name": "Björn Gustafsson"
+        },
+        {
+          "id": "570784",
+          "name": "Aliette Opheim"
+        },
+        {
+          "id": "1437659",
+          "name": "巴哈多尔·福拉迪"
+        },
+        {
+          "id": "5024",
+          "name": "玛丽·理查德森"
         }
       ]
     }
