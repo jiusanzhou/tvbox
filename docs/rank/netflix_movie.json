@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:44:41.961Z",
+  "generatedAt": "2027-01-01T07:54:15.407Z",
   "window": {
-    "start": "2026-12-31",
-    "end": "2026-12-31"
+    "start": "2027-01-01",
+    "end": "2027-01-01"
   },
   "region": {
     "id": "global",
@@ -24,7 +24,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-31T07:44:41.961Z",
+    "sourceUpdatedAt": "2027-01-01T07:54:15.407Z",
     "requested": 40,
     "matched": 20,
     "unmatched": 0,
@@ -44,8 +44,8 @@
       "logoPath": "/6kPR1YEfZxfMECKfEsOxGGNWXil.png",
       "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-      "rating": 7.2,
-      "voteCount": 543,
+      "rating": 7.254,
+      "voteCount": 576,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -62,7 +62,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 219.1511,
+      "popularity": 196.8536,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -98,29 +98,33 @@
       ]
     },
     {
-      "id": "8871",
+      "id": "360920",
       "type": "tmdb",
-      "tmdbId": 8871,
+      "tmdbId": 360920,
       "rank": 2,
       "title": "Dr. Seuss' The Grinch",
-      "originalTitle": "How the Grinch Stole Christmas",
-      "description": "改编自苏斯博士的同名儿童文学作品。格林奇是个隐居山洞、性情古怪的绿色怪物，没人知道他为何如此愤世嫉俗。直到小女孩辛蒂·露·谁挺身而出，彻底改变了谁镇和格林奇的世界，让他重新认识圣诞节的真正意义。",
-      "releaseDate": "2000",
-      "logoPath": "/Y36drl0o207kPHvIkSuswxXmRG.png",
-      "backdropPath": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/grYU7HnQYeeVo4XLKqwvrNOAE4S.jpg",
-      "rating": 6.79,
-      "voteCount": 8787,
+      "originalTitle": "The Grinch",
+      "description": "《圣诞怪杰》根据“苏斯博士”（Dr. Seuss）的著名畅销童书改编，故事主角是一个绿色的怪物格林奇（Grinch），他非常非常痛恨圣诞节，因为他是一个孤儿。为了不让人们过圣诞，他把所有圣诞礼物都偷走了。最后还是一个纯真的小女孩融化了他冷漠的心。",
+      "releaseDate": "2018",
+      "logoPath": "/fnroOTUjlere0No0LQ6xuSnuZfx.png",
+      "backdropPath": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/b9rYVqq1yfI9rGArsEAGFEO5JtR.jpg",
+      "rating": 6.869,
+      "voteCount": 4695,
       "mediaType": "movie",
-      "genreTitle": "家庭",
+      "genreTitle": "动画",
       "genreItems": [
         {
-          "id": "10751",
-          "title": "家庭"
+          "id": "16",
+          "title": "动画"
         },
         {
           "id": "35",
           "title": "喜剧"
+        },
+        {
+          "id": "10751",
+          "title": "家庭"
         },
         {
           "id": "14",
@@ -129,10 +133,9 @@
       ],
       "language": "en",
       "originCountries": [
-        "United States",
-        "Germany"
+        "United States"
       ],
-      "popularity": 38.4943,
+      "popularity": 34.4288,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -144,26 +147,26 @@
       "searchSites": [],
       "directors": [
         {
-          "id": "6159",
-          "name": "朗·霍华德"
+          "id": "61300",
+          "name": "Yarrow Cheney"
         }
       ],
       "actors": [
         {
-          "id": "206",
-          "name": "金·凯瑞"
+          "id": "71580",
+          "name": "本尼迪克特·康伯巴奇"
         },
         {
-          "id": "20480",
-          "name": "泰勒·莫森"
+          "id": "1952744",
+          "name": "Cameron Seely"
         },
         {
-          "id": "4175",
-          "name": "杰弗里·塔伯"
+          "id": "80591",
+          "name": "拉什达·琼斯"
         },
         {
-          "id": "11870",
-          "name": "克里斯汀·巴兰斯基"
+          "id": "77330",
+          "name": "基南·汤普森"
         }
       ]
     },
@@ -179,8 +182,8 @@
       "logoPath": "/eM99QodXde9c61m1umQgUfDFsB2.png",
       "backdropPath": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "rating": 7.621,
-      "voteCount": 112,
+      "rating": 7.667,
+      "voteCount": 117,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -193,7 +196,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 51.0778,
+      "popularity": 40.8505,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -240,8 +243,8 @@
       "logoPath": "/pbdN3mqpPwsxvcvTmHmtqeG1y0R.png",
       "backdropPath": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
-      "rating": 7.838,
-      "voteCount": 556,
+      "rating": 7.815,
+      "voteCount": 574,
       "mediaType": "movie",
       "genreTitle": "动画",
       "genreItems": [
@@ -267,7 +270,7 @@
         "United States",
         "Spain"
       ],
-      "popularity": 123.1395,
+      "popularity": 117.2168,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -314,8 +317,8 @@
       "logoPath": "/bUPjnsMS64FKVRT0YBJUw0bY4Hm.png",
       "backdropPath": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
-      "rating": 6.337,
-      "voteCount": 319,
+      "rating": 6.315,
+      "voteCount": 324,
       "mediaType": "movie",
       "genreTitle": "喜剧",
       "genreItems": [
@@ -328,7 +331,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 36.1912,
+      "popularity": 33.6024,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -376,7 +379,7 @@
       "backdropPath": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/grYU7HnQYeeVo4XLKqwvrNOAE4S.jpg",
       "rating": 6.79,
-      "voteCount": 8787,
+      "voteCount": 8792,
       "mediaType": "movie",
       "genreTitle": "家庭",
       "genreItems": [
@@ -398,7 +401,7 @@
         "United States",
         "Germany"
       ],
-      "popularity": 38.4943,
+      "popularity": 34.3383,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -459,7 +462,7 @@
       "originCountries": [
         "United Kingdom"
       ],
-      "popularity": 5.4227,
+      "popularity": 4.9798,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -506,8 +509,8 @@
       "logoPath": "/yH5ax3jLKUV6RPSbsKKoO8nqd6Z.png",
       "backdropPath": "/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/iTil24OZutt1bNTsbnc1YI04kuw.jpg",
-      "rating": 7.302,
-      "voteCount": 5985,
+      "rating": 7.303,
+      "voteCount": 5987,
       "mediaType": "movie",
       "genreTitle": "科幻",
       "genreItems": [
@@ -528,7 +531,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 29.5392,
+      "popularity": 28.7339,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -601,7 +604,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 12.5001,
+      "popularity": 11.5132,
       "netflix": {
         "category": "Films (English)",
         "week": "2026-12-27",
@@ -648,8 +651,8 @@
       "logoPath": "/guzefQagsnQk8BDJ2DyyeAyoSuB.png",
       "backdropPath": "/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/qIJQIHYFR6c0mqwjG0Wgs1cdbSf.jpg",
-      "rating": 7.211,
-      "voteCount": 190,
+      "rating": 7.208,
+      "voteCount": 192,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -702,36 +705,40 @@
       ]
     },
     {
-      "id": "623318",
+      "id": "1469471",
       "type": "tmdb",
-      "tmdbId": 623318,
+      "tmdbId": 1469471,
       "rank": 1,
       "title": "Proxies",
       "originalTitle": "Proxies",
       "description": "",
-      "releaseDate": "1921",
+      "releaseDate": "2025",
       "logoPath": "",
-      "backdropPath": "/bMVyZyhqy3t87KBpfvSWROvBnA4.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/eNcY1ooRQjX8xhNVRwJPlcFgwfr.jpg",
-      "rating": 9,
-      "voteCount": 1,
+      "backdropPath": "/hFP5byJlaPCpIgdyvVyQA0mSk1n.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/xDvmfcTgwu8fnl7BtMDW9RwDLkT.jpg",
+      "rating": 0,
+      "voteCount": 0,
       "mediaType": "movie",
-      "genreTitle": "剧情",
+      "genreTitle": "科幻",
       "genreItems": [
+        {
+          "id": "878",
+          "title": "科幻"
+        },
+        {
+          "id": "53",
+          "title": "惊悚"
+        },
         {
           "id": "18",
           "title": "剧情"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
         }
       ],
       "language": "en",
       "originCountries": [
-        "United States"
+        "Denmark"
       ],
-      "popularity": 1.384,
+      "popularity": 1.3506,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -743,26 +750,18 @@
       "searchSites": [],
       "directors": [
         {
-          "id": "1144696",
-          "name": "George D. Baker"
+          "id": "3971726",
+          "name": "Patrekur Thor"
         }
       ],
       "actors": [
         {
-          "id": "14485",
-          "name": "Norman Kerry"
+          "id": "1544539",
+          "name": "Edith Haagenrud-Sande"
         },
         {
-          "id": "1362383",
-          "name": "Zena Keefe"
-        },
-        {
-          "id": "1421774",
-          "name": "Raye Dean"
-        },
-        {
-          "id": "1391844",
-          "name": "Jack Crosby"
+          "id": "4777104",
+          "name": "Osvald Windfeld Jørgensen"
         }
       ]
     },
@@ -796,7 +795,7 @@
       "originCountries": [
         "South Korea"
       ],
-      "popularity": 57.5111,
+      "popularity": 49.6245,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -843,8 +842,8 @@
       "logoPath": "",
       "backdropPath": "/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-      "rating": 8.194,
-      "voteCount": 18,
+      "rating": 8.184,
+      "voteCount": 19,
       "mediaType": "movie",
       "genreTitle": "剧情",
       "genreItems": [
@@ -861,7 +860,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 103.0187,
+      "popularity": 98.9756,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -923,7 +922,7 @@
         "Brazil",
         "France"
       ],
-      "popularity": 8.1933,
+      "popularity": 7.2873,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -958,7 +957,7 @@
       "logoPath": "/msC2Co4SjHJcHGHPQN6f4jowl0H.png",
       "backdropPath": "/31HKH7MpovHT4bTvMpnwbWl1d1G.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/si2btHswgs5vkOcrHp0k2lJywhm.jpg",
-      "rating": 6.501,
+      "rating": 6.5,
       "voteCount": 2245,
       "mediaType": "movie",
       "genreTitle": "动作",
@@ -985,7 +984,7 @@
         "Belgium",
         "France"
       ],
-      "popularity": 7.3562,
+      "popularity": 6.5981,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -1050,7 +1049,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 9.5518,
+      "popularity": 9.7704,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -1119,7 +1118,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 21.9616,
+      "popularity": 21.0046,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -1184,7 +1183,7 @@
       "originCountries": [
         "India"
       ],
-      "popularity": 22.1284,
+      "popularity": 20.2326,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -1253,7 +1252,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 0.6585,
+      "popularity": 0.5276,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",
@@ -1300,8 +1299,8 @@
       "logoPath": "/x8Bh0O8emaOnQOWFC5HIq8vySFq.png",
       "backdropPath": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-      "rating": 6.156,
-      "voteCount": 77,
+      "rating": 6.163,
+      "voteCount": 80,
       "mediaType": "movie",
       "genreTitle": "动作",
       "genreItems": [
@@ -1318,7 +1317,7 @@
       "originCountries": [
         "Sweden"
       ],
-      "popularity": 10.6266,
+      "popularity": 10.7907,
       "netflix": {
         "category": "Films (Non-English)",
         "week": "2026-12-27",

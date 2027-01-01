@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:44:22.226Z",
+  "generatedAt": "2027-01-01T07:54:05.435Z",
   "window": {
-    "start": "2026-12-31",
-    "end": "2026-12-31"
+    "start": "2027-01-01",
+    "end": "2027-01-01"
   },
   "region": {
     "id": "chinese",
@@ -26,7 +26,7 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-31T07:44:22.226Z",
+    "sourceUpdatedAt": "2027-01-01T07:54:05.435Z",
     "requested": 20,
     "matched": 19,
     "unmatched": 1,
@@ -68,7 +68,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 104.2962,
+      "popularity": 127.8153,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -111,7 +111,7 @@
       "backdropPath": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/4EgNPER5TRh2wrfM59gQF2BJGze.jpg",
       "rating": 8.4,
-      "voteCount": 2657,
+      "voteCount": 2719,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -128,7 +128,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 65.9078,
+      "popularity": 58.8721,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -191,7 +191,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 18.3653,
+      "popularity": 18.4782,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -250,7 +250,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 4.7871,
+      "popularity": 6.7632,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -271,7 +271,7 @@
       "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
       "rating": 8.3,
-      "voteCount": 2386,
+      "voteCount": 2439,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -288,7 +288,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 60.5803,
+      "popularity": 55.1021,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -324,7 +324,7 @@
       "backdropPath": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
       "rating": 7.4,
-      "voteCount": 9215,
+      "voteCount": 9271,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -349,7 +349,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 21.1627,
+      "popularity": 20.8908,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -375,41 +375,47 @@
       ]
     },
     {
-      "id": "37317360",
+      "id": "38594602",
       "type": "douban",
-      "tmdbId": 126437,
+      "tmdbId": 346619,
       "rank": 7,
-      "title": "青之芦苇 第二季",
-      "originalTitle": "アオアシ",
-      "description": "“我来带你走向世界。”\n\n生活在爱媛县的中学生青井苇人是弱小足球部的王牌。\n\n在中学最后一场比赛中输了的那一天，青井在海边奔跑发泄他的不满。此时，青井遇到了一名来观看比赛的男人。\n\n那个男人——福田达也，来自J联赛屈指可数的俱乐部「Esperion FC」，是培育高中时期的「青年队」的主教练。\n\n福田在拥有某种特殊才能的青井身上发现了无限的可能性，开始讲述自己的野心。\n\n“我的野心。是我建立的俱乐部，掌握世界。不是走向世界的垫脚石。我认为我的俱乐部才是世界。这就是肩负着所有野心的培养“青年军”。\n\n接受福田的邀请，青井决定去东京参加选拔考试。",
+      "title": "三体短篇集：平行之境",
+      "originalTitle": "三体短篇集：平行之境",
+      "description": "《三体短篇集：平行之境》基于刘慈欣原著宏阔的科幻世界观，以六个独立成章、风格各异的动画短片，从原著的哲理寓言、历史缝隙与未来推演中延展全新叙事，共同聚焦极端环境下人性的抉择，开拓中式科幻的多元视觉表达。故事或叩问科学信仰重建之勇，或以大时代中普通人的视角探求文明前路，进一步拓展国创科幻的内容边界。",
       "releaseDate": "2026",
-      "logoPath": "/xa0Gj14tfhf6EcmN4PZkWMpkEBy.png",
-      "backdropPath": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
-      "rating": 8.9,
-      "voteCount": 1213,
+      "logoPath": "/ylNQxgy0CKfqliVhH4hKEkgiIG6.png",
+      "backdropPath": "/7rkB5byA59JRj5PZukIonWYZ0ZX.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
+      "rating": 0,
+      "voteCount": 0,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
         {
           "id": "16",
           "title": "动画"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 60.2801,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
+        },
         {
-          "id": "3288856",
-          "name": "大铃功起"
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
         }
-      ]
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 7.3152,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3157718",
+          "name": "王裕仁"
+        }
+      ],
+      "actors": []
     },
     {
       "id": "37426245",
@@ -424,7 +430,7 @@
       "backdropPath": "/3qZ0sAeNbCmRc7mIqzUUQKnbupu.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/xbKX08dDouIvNLzJbUzM2FTnhsc.jpg",
       "rating": 7.9,
-      "voteCount": 2763,
+      "voteCount": 2804,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -441,7 +447,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 3.7732,
+      "popularity": 3.5778,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -470,10 +476,47 @@
       ]
     },
     {
+      "id": "37317360",
+      "type": "douban",
+      "tmdbId": 126437,
+      "rank": 9,
+      "title": "青之芦苇 第二季",
+      "originalTitle": "アオアシ",
+      "description": "“我来带你走向世界。”\n\n生活在爱媛县的中学生青井苇人是弱小足球部的王牌。\n\n在中学最后一场比赛中输了的那一天，青井在海边奔跑发泄他的不满。此时，青井遇到了一名来观看比赛的男人。\n\n那个男人——福田达也，来自J联赛屈指可数的俱乐部「Esperion FC」，是培育高中时期的「青年队」的主教练。\n\n福田在拥有某种特殊才能的青井身上发现了无限的可能性，开始讲述自己的野心。\n\n“我的野心。是我建立的俱乐部，掌握世界。不是走向世界的垫脚石。我认为我的俱乐部才是世界。这就是肩负着所有野心的培养“青年军”。\n\n接受福田的邀请，青井决定去东京参加选拔考试。",
+      "releaseDate": "2026",
+      "logoPath": "/xa0Gj14tfhf6EcmN4PZkWMpkEBy.png",
+      "backdropPath": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
+      "rating": 8.9,
+      "voteCount": 1239,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 52.1415,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "3288856",
+          "name": "大铃功起"
+        }
+      ]
+    },
+    {
       "id": "37923549",
       "type": "douban",
       "tmdbId": 311842,
-      "rank": 9,
+      "rank": 10,
       "title": "FX战士久留美",
       "originalTitle": "FX戦士くるみちゃん",
       "description": "“这个是，一名美少女开始接触FX的故事……”大学生福贺久留美终于迎来了梦寐以求的FX（外汇保证金交易）出道，她的目标是夺回过世母亲因为FX赔掉的2000万日圆。“区区2000万，看我轻松把它赚回来！”发下豪语的她，一头栽进了这个随时从天堂跌入地狱的世界。未实现亏损、强制平仓、不能平复的心情……即便如此，她还是想要买进、想要卖出、想要赚钱！萌智子、芽吹、安子——加上这群性格超独特的FX战士们，市场行情变得愈发白热化！ 随着图表起伏一喜一忧、可爱又有点危险（！？）的金钱游戏就此踏入，无法回头！久留美等人究竟能不能在这疯狂的世界中存活下来呢！？",
@@ -482,7 +525,7 @@
       "backdropPath": "/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
       "rating": 7.8,
-      "voteCount": 3388,
+      "voteCount": 3423,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -503,7 +546,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 7.337,
+      "popularity": 6.7214,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -529,49 +572,6 @@
       ]
     },
     {
-      "id": "38594602",
-      "type": "douban",
-      "tmdbId": 346619,
-      "rank": 10,
-      "title": "三体短篇集：平行之境",
-      "originalTitle": "三体短篇集：平行之境",
-      "description": "《三体短篇集：平行之境》基于刘慈欣原著宏阔的科幻世界观，以六个独立成章、风格各异的动画短片，从原著的哲理寓言、历史缝隙与未来推演中延展全新叙事，共同聚焦极端环境下人性的抉择，开拓中式科幻的多元视觉表达。故事或叩问科学信仰重建之勇，或以大时代中普通人的视角探求文明前路，进一步拓展国创科幻的内容边界。",
-      "releaseDate": "2026",
-      "logoPath": "/ylNQxgy0CKfqliVhH4hKEkgiIG6.png",
-      "backdropPath": "/7rkB5byA59JRj5PZukIonWYZ0ZX.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 9.2125,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "3157718",
-          "name": "王裕仁"
-        }
-      ],
-      "actors": []
-    },
-    {
       "id": "37352866",
       "type": "douban",
       "tmdbId": 73223,
@@ -584,7 +584,7 @@
       "backdropPath": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
       "rating": 9.1,
-      "voteCount": 1582,
+      "voteCount": 1614,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -605,7 +605,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 58.8709,
+      "popularity": 45.6922,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -629,10 +629,137 @@
       ]
     },
     {
+      "id": "37421775",
+      "type": "douban",
+      "tmdbId": 105248,
+      "rank": 12,
+      "title": "赛博朋克：边缘行者 第二季",
+      "originalTitle": "Cyberpunk: Edgerunners",
+      "description": "《赛博朋克：边缘行者》是以游戏《赛博朋克2077》世界观为背景的独立动画，每一季聚焦夜之城中不同人物的故事。第一季讲述街头少年大卫在失去母亲后成为雇佣兵“边缘行者”，与露西等伙伴在义体改造和残酷的企业斗争中燃烧生命的传奇。第二季围绕落魄的前传奇微克·金斯利与被复仇驱使的流浪者D展开，两人的道路与足以撼动企业秘密的阴谋相互交错。",
+      "releaseDate": "2026",
+      "logoPath": "/svlEGMDy2whymKjA4wcJvQTc4qI.png",
+      "backdropPath": "/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/kL0jycZo9QAIhempGbsb88uw1E1.jpg",
+      "rating": 5.6,
+      "voteCount": 18641,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "Japan",
+        "Poland",
+        "United States"
+      ],
+      "popularity": 55.3884,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "3581622",
+          "name": "拉法乌·亚基"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1254052",
+          "name": "内山昂辉"
+        },
+        {
+          "id": "4206137",
+          "name": "寺泽百花"
+        },
+        {
+          "id": "1563442",
+          "name": "鬼头明里"
+        },
+        {
+          "id": "1845268",
+          "name": "利根健太朗"
+        }
+      ]
+    },
+    {
+      "id": "37937084",
+      "type": "douban",
+      "tmdbId": 313068,
+      "rank": 13,
+      "title": "你好、我是受心上人所托来做恋爱药的魔女。",
+      "originalTitle": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+      "description": "“希望你能帮我制作迷情药”隐居在湖畔的魔女萝赛，从她暗恋的骑士哈利玖口中听到了这句话。他心里挂念着别人，而非自己——面对这一现实，萝赛失恋了。即便如此，她依然无法拒绝他的委托。心想哪怕只在迷情药完成前的这段时间里能和他待在一起也好，萝赛将这份苦涩的爱恋深藏心底，度过着每一天。哪怕明知这是一场无望的单恋，这份心意也无法抹去。这是一位笨拙的家里蹲魔女×一位爱照顾人又一本正经的骑士。以迷情药为契机交织而成的，令人揪心的恋爱物语。",
+      "releaseDate": "2026",
+      "logoPath": "/ckcFq5UgtDK7xOpTyiXEe4UtNi1.png",
+      "backdropPath": "/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg",
+      "rating": 7.6,
+      "voteCount": 1121,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 12.3975,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1281498",
+          "name": "小松未可子"
+        },
+        {
+          "id": "2220797",
+          "name": "阿座上洋平"
+        },
+        {
+          "id": "119145",
+          "name": "下野纮"
+        },
+        {
+          "id": "1888529",
+          "name": "关根明良"
+        }
+      ]
+    },
+    {
       "id": "36912925",
       "type": "douban",
       "tmdbId": 261305,
-      "rank": 12,
+      "rank": 14,
       "title": "火旺",
       "originalTitle": "火旺",
       "description": "改编自另类修仙小说《道诡异仙》。诡异的天道，异常的仙佛，是真？是假？ 陷入迷惘的李火旺无法分辨。",
@@ -666,7 +793,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 10.8633,
+      "popularity": 11.4525,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -685,137 +812,10 @@
       ]
     },
     {
-      "id": "37937084",
-      "type": "douban",
-      "tmdbId": 313068,
-      "rank": 13,
-      "title": "你好、我是受心上人所托来做恋爱药的魔女。",
-      "originalTitle": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-      "description": "“希望你能帮我制作迷情药”隐居在湖畔的魔女萝赛，从她暗恋的骑士哈利玖口中听到了这句话。他心里挂念着别人，而非自己——面对这一现实，萝赛失恋了。即便如此，她依然无法拒绝他的委托。心想哪怕只在迷情药完成前的这段时间里能和他待在一起也好，萝赛将这份苦涩的爱恋深藏心底，度过着每一天。哪怕明知这是一场无望的单恋，这份心意也无法抹去。这是一位笨拙的家里蹲魔女×一位爱照顾人又一本正经的骑士。以迷情药为契机交织而成的，令人揪心的恋爱物语。",
-      "releaseDate": "2026",
-      "logoPath": "/ckcFq5UgtDK7xOpTyiXEe4UtNi1.png",
-      "backdropPath": "/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg",
-      "rating": 7.6,
-      "voteCount": 1106,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 11.5477,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1281498",
-          "name": "小松未可子"
-        },
-        {
-          "id": "2220797",
-          "name": "阿座上洋平"
-        },
-        {
-          "id": "119145",
-          "name": "下野纮"
-        },
-        {
-          "id": "1888529",
-          "name": "关根明良"
-        }
-      ]
-    },
-    {
-      "id": "37421775",
-      "type": "douban",
-      "tmdbId": 105248,
-      "rank": 14,
-      "title": "赛博朋克：边缘行者 第二季",
-      "originalTitle": "Cyberpunk: Edgerunners",
-      "description": "《赛博朋克：边缘行者》是以游戏《赛博朋克2077》世界观为背景的独立动画，每一季聚焦夜之城中不同人物的故事。第一季讲述街头少年大卫在失去母亲后成为雇佣兵“边缘行者”，与露西等伙伴在义体改造和残酷的企业斗争中燃烧生命的传奇。第二季围绕落魄的前传奇微克·金斯利与被复仇驱使的流浪者D展开，两人的道路与足以撼动企业秘密的阴谋相互交错。",
-      "releaseDate": "2026",
-      "logoPath": "/svlEGMDy2whymKjA4wcJvQTc4qI.png",
-      "backdropPath": "/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/kL0jycZo9QAIhempGbsb88uw1E1.jpg",
-      "rating": 5.6,
-      "voteCount": 18615,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "Japan",
-        "Poland",
-        "United States"
-      ],
-      "popularity": 52.8317,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "3581622",
-          "name": "拉法乌·亚基"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1254052",
-          "name": "内山昂辉"
-        },
-        {
-          "id": "4206137",
-          "name": "寺泽百花"
-        },
-        {
-          "id": "1563442",
-          "name": "鬼头明里"
-        },
-        {
-          "id": "1845268",
-          "name": "利根健太朗"
-        }
-      ]
-    },
-    {
       "id": "37291787",
       "type": "douban",
       "tmdbId": 207347,
-      "rank": 15,
+      "rank": 16,
       "title": "青之箱 第二季",
       "originalTitle": "アオのハコ",
       "description": "进入中高一贯制体育强校──荣明高校男子羽毛球部的一年级生猪股大喜，每天早晨在晨练时都会遇到比他大一岁的的鹿野千夏学姐，并对她产生了爱慕之情。千夏是女子篮球队的王牌，无论在校内还是校外都是备受瞩目的高岭之花。就这样，忙于社团活动、恋爱和学习的高中生活就这样开始了，而在某一天……",
@@ -824,7 +824,7 @@
       "backdropPath": "/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fTt9CEgDgxP8tNiQisNBTnRRpEk.jpg",
       "rating": 7.8,
-      "voteCount": 482,
+      "voteCount": 506,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -841,7 +841,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 53.4686,
+      "popularity": 47.7779,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -861,10 +861,71 @@
       ]
     },
     {
+      "id": "38239691",
+      "type": "douban",
+      "tmdbId": 313346,
+      "rank": 17,
+      "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
+      "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+      "description": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、被作为杀人机器培养长大的暗杀者——全都是些背负着无法轻易抹去创伤的人。即便如此，雷恩也毫不否定她们的过去和伤痛，坦率而开朗地接纳了她们。故事的舞台，是一个连乌兹冲锋枪、弹珠机甚至黑道都存在的另类奇幻世界。然而在这个世界里，越是依赖便利的科学技术，魔力就会越低，冒险者也会变得越弱。拥有智慧的凶恶怪物横行霸道，在地下社会，法外狂徒们赤裸裸地展现出欲望与野心，各种阴谋与策略交织。在这个理想与正义被轻易践踏的世界中，冒险者们仅以自己的魔力和信念为武器奋战到底。这是一个失去归宿的人们，自己去抓住生存方式的故事。雷恩和同伴们破天荒且随心所欲的第二人生，现在开始了！！",
+      "releaseDate": "2026",
+      "logoPath": "/nLVLRxMkqi7M2cUc9zcGbTLEuiw.png",
+      "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
+      "rating": 7.1,
+      "voteCount": 893,
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "genreItems": [
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "35",
+          "title": "喜剧"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 19.1544,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1325962",
+          "name": "山下大辉"
+        },
+        {
+          "id": "1691384",
+          "name": "琳恩"
+        },
+        {
+          "id": "1643476",
+          "name": "青山吉能"
+        },
+        {
+          "id": "1647636",
+          "name": "富田美忧"
+        }
+      ]
+    },
+    {
       "id": "37247391",
       "type": "douban",
       "tmdbId": 284580,
-      "rank": 16,
+      "rank": 18,
       "title": "某暗部的少女共栖",
       "originalTitle": "とある暗部の少女共棲",
       "description": "位于东京西部的巨大的“学园都市”，这座总人口达230万的城市中，学生比例约占八成。为了开发学生的超能力，这里实施着特殊的课程体系能力，从“无能力(Level0)”到“超能力(Level5)”，共分为六个等级进行评定。这是一所拥有远超世间常识的科学技术，让每个人都能获得科学能力、安全生活的梦幻般教育机构——在这份和平的表象之下，存在着名为“暗部”的组织，他们专门接手那些永远无法见光的“脏活”。“道具(Item)”是由四名少女组成的精锐部队：能够自由操控氮气，构筑铁壁防御的绢旗最爱；善用爆炸物与陷阱，将战场玩弄于股掌之间的芙兰达·塞维伦；能够读取并追踪能力者所释放的微弱力量的泷壶理后；在学园都市中仅有的七位“超能力者(Level5)”之一的麦野沉利。出现在她们面前的第五位少女，这份相遇将“道具”引向了新的黑暗深渊……这是一个描绘暴力、不义与背德交织，一群相当特立独行的超能力少女们的日常、羁绊，以及那深邃无边的“黑暗”的故事。",
@@ -873,7 +934,7 @@
       "backdropPath": "/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
       "rating": 7.4,
-      "voteCount": 738,
+      "voteCount": 752,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -898,7 +959,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 8.4681,
+      "popularity": 7.8174,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -924,67 +985,6 @@
       ]
     },
     {
-      "id": "38239691",
-      "type": "douban",
-      "tmdbId": 313346,
-      "rank": 18,
-      "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
-      "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
-      "description": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、被作为杀人机器培养长大的暗杀者——全都是些背负着无法轻易抹去创伤的人。即便如此，雷恩也毫不否定她们的过去和伤痛，坦率而开朗地接纳了她们。故事的舞台，是一个连乌兹冲锋枪、弹珠机甚至黑道都存在的另类奇幻世界。然而在这个世界里，越是依赖便利的科学技术，魔力就会越低，冒险者也会变得越弱。拥有智慧的凶恶怪物横行霸道，在地下社会，法外狂徒们赤裸裸地展现出欲望与野心，各种阴谋与策略交织。在这个理想与正义被轻易践踏的世界中，冒险者们仅以自己的魔力和信念为武器奋战到底。这是一个失去归宿的人们，自己去抓住生存方式的故事。雷恩和同伴们破天荒且随心所欲的第二人生，现在开始了！！",
-      "releaseDate": "2026",
-      "logoPath": "/nLVLRxMkqi7M2cUc9zcGbTLEuiw.png",
-      "backdropPath": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
-      "rating": 7.1,
-      "voteCount": 882,
-      "mediaType": "tv",
-      "genreTitle": "动画",
-      "genreItems": [
-        {
-          "id": "16",
-          "title": "动画"
-        },
-        {
-          "id": "35",
-          "title": "喜剧"
-        },
-        {
-          "id": "10759",
-          "title": "动作冒险"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "ja",
-      "originCountries": [
-        "Japan"
-      ],
-      "popularity": 17.8876,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1325962",
-          "name": "山下大辉"
-        },
-        {
-          "id": "1691384",
-          "name": "琳恩"
-        },
-        {
-          "id": "1643476",
-          "name": "青山吉能"
-        },
-        {
-          "id": "1647636",
-          "name": "富田美忧"
-        }
-      ]
-    },
-    {
       "id": "36942777",
       "type": "douban",
       "tmdbId": 105009,
@@ -997,7 +997,7 @@
       "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/nXsAZCWvsuN2GoGKE2GM625nKx.jpg",
       "rating": 7.8,
-      "voteCount": 459,
+      "voteCount": 466,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -1022,7 +1022,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 68.3706,
+      "popularity": 61.5186,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1060,7 +1060,7 @@
       "backdropPath": "/qWQVi9ScSAlU14ktjULqzFxSZPP.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/hOmadnDmq8aNdygqsxFkEVclxgF.jpg",
       "rating": 8.7,
-      "voteCount": 817,
+      "voteCount": 828,
       "mediaType": "tv",
       "genreTitle": "动画",
       "genreItems": [
@@ -1085,7 +1085,7 @@
       "originCountries": [
         "Japan"
       ],
-      "popularity": 38.3621,
+      "popularity": 36.171,
       "searchable": false,
       "searchSites": [],
       "directors": [],

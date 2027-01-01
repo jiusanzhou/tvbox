@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:43:43.160Z",
+  "generatedAt": "2027-01-01T07:53:48.513Z",
   "window": {
-    "start": "2026-12-31",
-    "end": "2026-12-31"
+    "start": "2027-01-01",
+    "end": "2027-01-01"
   },
   "region": {
     "id": "chinese",
@@ -26,11 +26,11 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2026-12-31T07:43:43.160Z",
+    "sourceUpdatedAt": "2027-01-01T07:53:48.513Z",
     "requested": 40,
     "matched": 38,
     "unmatched": 2,
-    "fallbackQueries": 4,
+    "fallbackQueries": 5,
     "sourcesFailed": []
   },
   "items": [
@@ -64,7 +64,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 52.8484,
+      "popularity": 164.8533,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -87,10 +87,66 @@
       ]
     },
     {
+      "id": "36403370",
+      "type": "douban",
+      "tmdbId": 290897,
+      "rank": 2,
+      "title": "我们生活在南京",
+      "originalTitle": "我们生活在南京",
+      "description": "2045年，南京沦为被荒野吞噬的末日孤城，少女半夏靠一台725短波电台向世界呼叫，寻找其他幸存者。2024年，高中生白杨意外接收到她的信号，并逐渐证实她真的来自未来。于是，二人开始了跨时空对话，上演了一场末日求生大考验，他们也逐渐建立起信任和友谊，在相互救赎中共同面对末日天灾。",
+      "releaseDate": "2026",
+      "logoPath": "/aVV2KN7zzcvmU87WLa0a7fy64WJ.png",
+      "backdropPath": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/bw4n4eRzlDUzsfI6EeViuhZNPcb.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "Sci-Fi & Fantasy",
+      "genreItems": [
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 6.0789,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "237193",
+          "name": "李蔚然"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1173805",
+          "name": "张子枫"
+        },
+        {
+          "id": "3278566",
+          "name": "马嘉祺"
+        },
+        {
+          "id": "936431",
+          "name": "冯绍峰"
+        },
+        {
+          "id": "1280710",
+          "name": "曹炳琨"
+        }
+      ]
+    },
+    {
       "id": "36449422",
       "type": "douban",
       "tmdbId": 294484,
-      "rank": 2,
+      "rank": 3,
       "title": "明日乐园",
       "originalTitle": "明日乐园",
       "description": "在过分炎热的糟糕夏天，挑战人类生存极限的极端高温在全球范围爆发。林三酒（钟楚曦 饰）在挣扎求生中得知，高温带来基因突变，人类分化成普通人、能够适应高温的进化者和靠攫取高温进化能力而活的异化者。林三酒在险境中觉醒进化能力，与同行的卢泽（敖子逸 饰）、马瑟（张雅钦 饰）成为好友，三人结伴前往绿洲救助站，却在副本中得罪了强大进化者人偶师（尹昉 饰）。人偶师追杀林三酒，意外发现复仇目标潜藏绿洲，林三酒与同伴也因异化者阴谋陷入重重危机。",
@@ -112,7 +168,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 70.2538,
+      "popularity": 74.3193,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -143,229 +199,10 @@
       ]
     },
     {
-      "id": "36883926",
-      "type": "douban",
-      "tmdbId": 279405,
-      "rank": 3,
-      "title": "心诉",
-      "originalTitle": "心诉",
-      "description": "冷静理智的检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，已经身为律师的罗迅与师父针锋相对，成了一对知己知彼的敌手。三年前因一桩旧案，罗迅离开检察院。她再次归来带着一个清晰的目标：打败徐如林。而徐如林坦然接招，二人屡屡交手。随着再遇与对垒，罗迅逐渐意识到徐如林的良苦用心，二人对峙的尖刺被软化，误会逐渐消融。徐如林看到了罗迅的成长，也被她的光芒温暖，二人互相治愈，彼此改变，在不同的阵营里，共同守护了内心的正义。",
-      "releaseDate": "2026",
-      "logoPath": "/x3au8Rx42tbGKX2PwWqyHzmYrRO.png",
-      "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6wb8lo1pa8PZKHl9wI7SaLTQZ2T.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 26.7183,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "3241861",
-          "name": "王之"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2083564",
-          "name": "王阳"
-        },
-        {
-          "id": "2084573",
-          "name": "孙千"
-        },
-        {
-          "id": "4693342",
-          "name": "谢可寅"
-        },
-        {
-          "id": "2276453",
-          "name": "涂松岩"
-        }
-      ]
-    },
-    {
-      "id": "36678425",
-      "type": "douban",
-      "tmdbId": 284200,
-      "rank": 4,
-      "title": "新聊斋",
-      "originalTitle": "新聊斋",
-      "description": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。",
-      "releaseDate": "2026",
-      "logoPath": "/ifE7owFGJ89YJbvp4yV60ze1hq5.png",
-      "backdropPath": "/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "10765",
-          "title": "Sci-Fi & Fantasy"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 54.1335,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "3154699",
-          "name": "沙维琪"
-        }
-      ],
-      "actors": [
-        {
-          "id": "3372607",
-          "name": "张淼怡"
-        },
-        {
-          "id": "2683711",
-          "name": "常华森"
-        }
-      ]
-    },
-    {
-      "id": "37347613",
-      "type": "douban",
-      "tmdbId": 297430,
-      "rank": 5,
-      "title": "紫色大丽花",
-      "originalTitle": "紫色大丽花",
-      "description": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
-      "releaseDate": "2026",
-      "logoPath": "/5XeLQiS9CVZKtgCPXU0hpbRizjx.png",
-      "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 36.9898,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "1251592",
-          "name": "贾静雯"
-        },
-        {
-          "id": "2682101",
-          "name": "陈靖可"
-        },
-        {
-          "id": "2300678",
-          "name": "赵志伟"
-        },
-        {
-          "id": "1338177",
-          "name": "刘家祎"
-        }
-      ]
-    },
-    {
-      "id": "37069655",
-      "type": "douban",
-      "tmdbId": 310818,
-      "rank": 6,
-      "title": "云初令",
-      "originalTitle": "云初令",
-      "description": "前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。她拼尽全力挣脱无限命运循环，重生归来，以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。",
-      "releaseDate": "2026",
-      "logoPath": "/xYi1wf3g425W0pXED4oWjtFe402.png",
-      "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
-      "rating": 6.3,
-      "voteCount": 90268,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 72.6476,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2089200",
-          "name": "朱锐斌"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2140103",
-          "name": "虞书欣"
-        },
-        {
-          "id": "1785826",
-          "name": "张云龙"
-        },
-        {
-          "id": "1613349",
-          "name": "张天阳"
-        },
-        {
-          "id": "6714957",
-          "name": "Li Kang"
-        }
-      ]
-    },
-    {
       "id": "36844962",
       "type": "douban",
       "tmdbId": 282894,
-      "rank": 7,
+      "rank": 4,
       "title": "士兵荣耀",
       "originalTitle": "士兵荣耀",
       "description": "本剧讲述了在陆军军事改革后，坦克兵韩甲亮和陆航飞行员陆一航，带领合成战斗群，浴火奋战，砥砺前行，成就新质战斗力的故事。",
@@ -387,7 +224,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 11.4626,
+      "popularity": 12.5268,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -418,19 +255,19 @@
       ]
     },
     {
-      "id": "35235320",
+      "id": "36883926",
       "type": "douban",
-      "tmdbId": 203483,
-      "rank": 8,
-      "title": "两京十五日",
-      "originalTitle": "两京十五日",
-      "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
+      "tmdbId": 279405,
+      "rank": 5,
+      "title": "心诉",
+      "originalTitle": "心诉",
+      "description": "冷静理智的检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，已经身为律师的罗迅与师父针锋相对，成了一对知己知彼的敌手。三年前因一桩旧案，罗迅离开检察院。她再次归来带着一个清晰的目标：打败徐如林。而徐如林坦然接招，二人屡屡交手。随着再遇与对垒，罗迅逐渐意识到徐如林的良苦用心，二人对峙的尖刺被软化，误会逐渐消融。徐如林看到了罗迅的成长，也被她的光芒温暖，二人互相治愈，彼此改变，在不同的阵营里，共同守护了内心的正义。",
       "releaseDate": "2026",
-      "logoPath": "/elOj2BOTuvm8GJxaLEFNSJETM1E.png",
-      "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
-      "rating": 6.5,
-      "voteCount": 293979,
+      "logoPath": "/x3au8Rx42tbGKX2PwWqyHzmYrRO.png",
+      "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/6wb8lo1pa8PZKHl9wI7SaLTQZ2T.jpg",
+      "rating": 0,
+      "voteCount": 0,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -439,41 +276,200 @@
           "title": "剧情"
         },
         {
-          "id": "10759",
-          "title": "动作冒险"
+          "id": "9648",
+          "title": "悬疑"
         }
       ],
       "language": "zh",
       "originCountries": [
         "China"
       ],
-      "popularity": 15.5767,
+      "popularity": 25.2955,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "2087969",
-          "name": "张黎"
+          "id": "3241861",
+          "name": "王之"
         }
       ],
       "actors": [
         {
-          "id": "1501341",
-          "name": "成毅"
+          "id": "2083564",
+          "name": "王阳"
         },
         {
-          "id": "1254211",
-          "name": "林更新"
+          "id": "2084573",
+          "name": "孙千"
         },
         {
-          "id": "1897341",
-          "name": "姜珮瑶"
+          "id": "4693342",
+          "name": "谢可寅"
         },
         {
-          "id": "2407930",
-          "name": "吴幸键"
+          "id": "2276453",
+          "name": "涂松岩"
+        }
+      ]
+    },
+    {
+      "id": "37347613",
+      "type": "douban",
+      "tmdbId": 297430,
+      "rank": 6,
+      "title": "紫色大丽花",
+      "originalTitle": "紫色大丽花",
+      "description": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
+      "releaseDate": "2026",
+      "logoPath": "/5XeLQiS9CVZKtgCPXU0hpbRizjx.png",
+      "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 37.7938,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "1251592",
+          "name": "贾静雯"
+        },
+        {
+          "id": "2682101",
+          "name": "陈靖可"
+        },
+        {
+          "id": "2300678",
+          "name": "赵志伟"
+        },
+        {
+          "id": "1338177",
+          "name": "刘家祎"
+        }
+      ]
+    },
+    {
+      "id": "36678425",
+      "type": "douban",
+      "tmdbId": 284200,
+      "rank": 7,
+      "title": "新聊斋",
+      "originalTitle": "新聊斋",
+      "description": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。",
+      "releaseDate": "2026",
+      "logoPath": "/ifE7owFGJ89YJbvp4yV60ze1hq5.png",
+      "backdropPath": "/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "10765",
+          "title": "Sci-Fi & Fantasy"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 52.3534,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3154699",
+          "name": "沙维琪"
+        }
+      ],
+      "actors": [
+        {
+          "id": "3372607",
+          "name": "张淼怡"
+        },
+        {
+          "id": "2683711",
+          "name": "常华森"
+        }
+      ]
+    },
+    {
+      "id": "37069655",
+      "type": "douban",
+      "tmdbId": 310818,
+      "rank": 8,
+      "title": "云初令",
+      "originalTitle": "云初令",
+      "description": "前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。她拼尽全力挣脱无限命运循环，重生归来，以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。",
+      "releaseDate": "2026",
+      "logoPath": "/xYi1wf3g425W0pXED4oWjtFe402.png",
+      "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
+      "rating": 6.3,
+      "voteCount": 90631,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 61.0285,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2089200",
+          "name": "朱锐斌"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2140103",
+          "name": "虞书欣"
+        },
+        {
+          "id": "1785826",
+          "name": "张云龙"
+        },
+        {
+          "id": "1613349",
+          "name": "张天阳"
+        },
+        {
+          "id": "6714957",
+          "name": "Li Kang"
         }
       ]
     },
@@ -490,7 +486,7 @@
       "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fONYOXlKcphO290BSGxSCjnMPZg.jpg",
       "rating": 8.1,
-      "voteCount": 343895,
+      "voteCount": 344188,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -503,7 +499,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 7.1251,
+      "popularity": 6.4523,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -534,62 +530,62 @@
       ]
     },
     {
-      "id": "37463990",
+      "id": "35235320",
       "type": "douban",
-      "tmdbId": 300451,
+      "tmdbId": 203483,
       "rank": 10,
-      "title": "疾风劲草",
-      "originalTitle": "疾风劲草",
-      "description": "该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合侦破“青芜计划”，守护国家机密、重归安稳生活的故事。",
+      "title": "两京十五日",
+      "originalTitle": "两京十五日",
+      "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
       "releaseDate": "2026",
-      "logoPath": "/pMNf4x0YgkwykCVJBAdwneSQV92.png",
-      "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/dci4QWWraGDgVFIHzQBa2wx8JaA.jpg",
-      "rating": 6.6,
-      "voteCount": 26939,
+      "logoPath": "/elOj2BOTuvm8GJxaLEFNSJETM1E.png",
+      "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
+      "rating": 6.5,
+      "voteCount": 294191,
       "mediaType": "tv",
-      "genreTitle": "悬疑",
+      "genreTitle": "剧情",
       "genreItems": [
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
         {
           "id": "18",
           "title": "剧情"
+        },
+        {
+          "id": "10759",
+          "title": "动作冒险"
         }
       ],
       "language": "zh",
       "originCountries": [
         "China"
       ],
-      "popularity": 7.5342,
+      "popularity": 14.0458,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1399721",
-          "name": "郑晓龙"
+          "id": "2087969",
+          "name": "张黎"
         }
       ],
       "actors": [
         {
-          "id": "1353688",
-          "name": "郭京飞"
+          "id": "1501341",
+          "name": "成毅"
         },
         {
-          "id": "1255268",
-          "name": "宋茜"
+          "id": "1254211",
+          "name": "林更新"
         },
         {
-          "id": "1731802",
-          "name": "曹骏"
+          "id": "1897341",
+          "name": "姜珮瑶"
         },
         {
-          "id": "106581",
-          "name": "黄觉"
+          "id": "2407930",
+          "name": "吴幸键"
         }
       ]
     },
@@ -606,7 +602,7 @@
       "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/jzGDCMFErqM8Ceus8BNbyK8bzic.jpg",
       "rating": 7.9,
-      "voteCount": 66626,
+      "voteCount": 66894,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -646,10 +642,70 @@
       ]
     },
     {
+      "id": "37463990",
+      "type": "douban",
+      "tmdbId": 300451,
+      "rank": 12,
+      "title": "疾风劲草",
+      "originalTitle": "疾风劲草",
+      "description": "该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合侦破“青芜计划”，守护国家机密、重归安稳生活的故事。",
+      "releaseDate": "2026",
+      "logoPath": "/pMNf4x0YgkwykCVJBAdwneSQV92.png",
+      "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/dci4QWWraGDgVFIHzQBa2wx8JaA.jpg",
+      "rating": 6.6,
+      "voteCount": 27121,
+      "mediaType": "tv",
+      "genreTitle": "悬疑",
+      "genreItems": [
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 6.5551,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1399721",
+          "name": "郑晓龙"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1353688",
+          "name": "郭京飞"
+        },
+        {
+          "id": "1255268",
+          "name": "宋茜"
+        },
+        {
+          "id": "1731802",
+          "name": "曹骏"
+        },
+        {
+          "id": "106581",
+          "name": "黄觉"
+        }
+      ]
+    },
+    {
       "id": "36689621",
       "type": "douban",
       "tmdbId": 307853,
-      "rank": 12,
+      "rank": 13,
       "title": "今天是太阳雨",
       "originalTitle": "今天是太阳雨",
       "description": "倔强少女郑雨与孤独少年陈砚周的故事。郑雨因家庭贫困被迫扛起重担，陈砚周因兄长离世陷入自我封闭，两人从校园竞争对手逐渐成为彼此生命中的光，共同面对人生暴雨。",
@@ -658,7 +714,7 @@
       "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
       "rating": 7.9,
-      "voteCount": 132162,
+      "voteCount": 132352,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -671,7 +727,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 25.9924,
+      "popularity": 27.0267,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -692,7 +748,7 @@
       "id": "36449466",
       "type": "douban",
       "tmdbId": 304083,
-      "rank": 13,
+      "rank": 14,
       "title": "此刻的生活",
       "originalTitle": "此刻的生活",
       "description": "北京中产夫妻陈岩与宋河为提升家庭生活品质，决定贷款购买别墅。精于投资的陈岩借此进入上流社交圈，却逐渐发现光鲜生活背后的种种隐情。",
@@ -701,7 +757,7 @@
       "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
       "rating": 5.9,
-      "voteCount": 60728,
+      "voteCount": 60863,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -714,7 +770,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 11.1417,
+      "popularity": 11.7062,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -745,54 +801,6 @@
       ]
     },
     {
-      "id": "37191789",
-      "type": "douban",
-      "tmdbId": 300146,
-      "rank": 14,
-      "title": "嫁金钗",
-      "originalTitle": "嫁金钗",
-      "description": "阿丑原是街上倒夜香的低贱少女，人人皆可践踏欺凌，只因一张酷似侯府千金魏娆的面容，意外成为国公府世子陆濯的冲喜新娘。阿丑野心勃勃，一心借机上位，然而濒死的新婚丈夫忽然苏醒，鸠占鹊巢引来连绵灾祸。魏娆（君黛）恨她鸠占鹊巢，急欲除之后快；陆濯以她为蛇蝎妇人，百般提防谋算。国公府明面一团和气，实则陷阱重重、步步杀机。阿丑稳扎稳打精心谋划，手段百出获得丈夫痴爱，更查出了自己身世的秘密，与至亲最终团圆，从底层夜香妇一路逆袭上位，过出光芒万丈的锦绣人生。\n\n本片改编自笑佳人的同名小说。",
-      "releaseDate": "2026",
-      "logoPath": "/lFeYWJSvGub5aYB9S8IW7vK6pDL.png",
-      "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/nKhiK99WZohc3fJsTXJLf4SrSEY.jpg",
-      "rating": 6.7,
-      "voteCount": 142734,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 22.0477,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "2192226",
-          "name": "杨龙"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2430198",
-          "name": "田曦薇"
-        },
-        {
-          "id": "2040132",
-          "name": "闫桉"
-        }
-      ]
-    },
-    {
       "id": "36155236",
       "type": "douban",
       "tmdbId": 297253,
@@ -805,7 +813,7 @@
       "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
       "rating": 8.8,
-      "voteCount": 38378,
+      "voteCount": 38544,
       "mediaType": "tv",
       "genreTitle": "War & Politics",
       "genreItems": [
@@ -818,7 +826,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 4.606,
+      "popularity": 4.6299,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -878,7 +886,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 12.8584,
+      "popularity": 13.8839,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -901,10 +909,58 @@
       ]
     },
     {
+      "id": "37191789",
+      "type": "douban",
+      "tmdbId": 300146,
+      "rank": 17,
+      "title": "嫁金钗",
+      "originalTitle": "嫁金钗",
+      "description": "阿丑原是街上倒夜香的低贱少女，人人皆可践踏欺凌，只因一张酷似侯府千金魏娆的面容，意外成为国公府世子陆濯的冲喜新娘。阿丑野心勃勃，一心借机上位，然而濒死的新婚丈夫忽然苏醒，鸠占鹊巢引来连绵灾祸。魏娆（君黛）恨她鸠占鹊巢，急欲除之后快；陆濯以她为蛇蝎妇人，百般提防谋算。国公府明面一团和气，实则陷阱重重、步步杀机。阿丑稳扎稳打精心谋划，手段百出获得丈夫痴爱，更查出了自己身世的秘密，与至亲最终团圆，从底层夜香妇一路逆袭上位，过出光芒万丈的锦绣人生。\n\n本片改编自笑佳人的同名小说。",
+      "releaseDate": "2026",
+      "logoPath": "/lFeYWJSvGub5aYB9S8IW7vK6pDL.png",
+      "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nKhiK99WZohc3fJsTXJLf4SrSEY.jpg",
+      "rating": 6.7,
+      "voteCount": 142876,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 22.5651,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "2192226",
+          "name": "杨龙"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2430198",
+          "name": "田曦薇"
+        },
+        {
+          "id": "2040132",
+          "name": "闫桉"
+        }
+      ]
+    },
+    {
       "id": "37560173",
       "type": "douban",
       "tmdbId": 301494,
-      "rank": 17,
+      "rank": 18,
       "title": "余红旧事",
       "originalTitle": "余红旧事",
       "description": "一片广场上发生一连串荒诞命案——冻成冰雕的酒鬼，惨被断肢的壮汉，人间蒸发的地头蛇……看似毫无关联，实则命运环环相扣，情感彼此纠葛。",
@@ -913,7 +969,7 @@
       "backdropPath": "/6RKO6EX15uF0locEPHzvm4Za43n.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gQuFRZI5AhEpyuX93SvfY5sgGfP.jpg",
       "rating": 7.8,
-      "voteCount": 82133,
+      "voteCount": 82275,
       "mediaType": "tv",
       "genreTitle": "犯罪",
       "genreItems": [
@@ -926,7 +982,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 2.7258,
+      "popularity": 2.641,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -960,7 +1016,7 @@
       "id": "35391076",
       "type": "douban",
       "tmdbId": 233970,
-      "rank": 18,
+      "rank": 19,
       "title": "广州风云",
       "originalTitle": "广州风云",
       "description": "讲述了晚清时期一众粤商，在风云变幻的历史浪潮中的种种经历。意图在中西方文化的碰撞里，呈现民族精神的形与魂，在当下“文化出海”的浪潮中，弘扬我国的文化自信。",
@@ -982,7 +1038,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 17.8546,
+      "popularity": 16.3002,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1009,70 +1065,6 @@
         {
           "id": "1387956",
           "name": "余皑磊"
-        }
-      ]
-    },
-    {
-      "id": "37109676",
-      "type": "douban",
-      "tmdbId": 279155,
-      "rank": 19,
-      "title": "谷雨",
-      "originalTitle": "谷雨",
-      "description": "1994年，春江市税务稽查欧阳煦、刑警严平安与寻妻的周海洋，因一桩假发票案相识。时代浪潮之下，三人境遇迴异，命运逐渐分化。多年后，谷雨行动让他们再度相逢，昔日兄弟已然站在对立面。欧阳煦直面以周海洋为首骗税团伙及其背后保护伞，在情与法理之间艰难抉择。从一张发票入手，撕开贪欲面纱，最终清除罪恶，守护正义。",
-      "releaseDate": "2026",
-      "logoPath": "/4UmtnoHQRDUf0iqxU4J7H6XC2tg.png",
-      "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tIPP497RKNKxbBATEziGHjciS35.jpg",
-      "rating": 6.3,
-      "voteCount": 38098,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        },
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "80",
-          "title": "犯罪"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 6.9908,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1983460",
-          "name": "李路"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1094210",
-          "name": "井柏然"
-        },
-        {
-          "id": "1086250",
-          "name": "张颂文"
-        },
-        {
-          "id": "1258617",
-          "name": "孙艺洲"
-        },
-        {
-          "id": "1310154",
-          "name": "隋俊波"
         }
       ]
     },
@@ -1104,7 +1096,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 10.5366,
+      "popularity": 11.897,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1130,10 +1122,194 @@
       ]
     },
     {
+      "id": "37109676",
+      "type": "douban",
+      "tmdbId": 279155,
+      "rank": 22,
+      "title": "谷雨",
+      "originalTitle": "谷雨",
+      "description": "1994年，春江市税务稽查欧阳煦、刑警严平安与寻妻的周海洋，因一桩假发票案相识。时代浪潮之下，三人境遇迴异，命运逐渐分化。多年后，谷雨行动让他们再度相逢，昔日兄弟已然站在对立面。欧阳煦直面以周海洋为首骗税团伙及其背后保护伞，在情与法理之间艰难抉择。从一张发票入手，撕开贪欲面纱，最终清除罪恶，守护正义。",
+      "releaseDate": "2026",
+      "logoPath": "/4UmtnoHQRDUf0iqxU4J7H6XC2tg.png",
+      "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tIPP497RKNKxbBATEziGHjciS35.jpg",
+      "rating": 6.3,
+      "voteCount": 38165,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 6.5606,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1983460",
+          "name": "李路"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1094210",
+          "name": "井柏然"
+        },
+        {
+          "id": "1086250",
+          "name": "张颂文"
+        },
+        {
+          "id": "1258617",
+          "name": "孙艺洲"
+        },
+        {
+          "id": "1310154",
+          "name": "隋俊波"
+        }
+      ]
+    },
+    {
+      "id": "38529526",
+      "type": "douban",
+      "tmdbId": 83054,
+      "rank": 23,
+      "title": "傀戏",
+      "originalTitle": "からくりサーカス",
+      "description": "一位名为才贺胜的小学5年级学生，在父亲因事故去世后继承了庞大的遗产，生命也因此受到了威胁。就在此时，一位名为加藤鸣海的青年偶然与胜相遇，并决定向他伸出援手。\n\n然而，追杀胜的并非人类，而是具备高超战斗能力的傀儡使们。就在两人陷入绝境的时候，一位操纵着悬丝傀儡的银发少女·白银突然出现，拯救了他们。\n\n就这样，在日本相识的这三人开始被卷入多舛的命运齿轮当中——",
+      "releaseDate": "2026",
+      "logoPath": "/nP1Qd96Mqt4idj6DTGl6InAhQ7M.png",
+      "backdropPath": "/hhlcTHAaRdwCcr9UbGt1c7airxU.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/pUhEiAZXI6OqlUnIbUjlANzY8V9.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "动作冒险",
+      "genreItems": [
+        {
+          "id": "10759",
+          "title": "动作冒险"
+        },
+        {
+          "id": "9648",
+          "title": "悬疑"
+        },
+        {
+          "id": "80",
+          "title": "犯罪"
+        },
+        {
+          "id": "16",
+          "title": "动画"
+        },
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "ja",
+      "originCountries": [
+        "Japan"
+      ],
+      "popularity": 27.5171,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1483476",
+          "name": "藤田和日郎"
+        }
+      ],
+      "actors": [
+        {
+          "id": "2166435",
+          "name": "植田千寻"
+        },
+        {
+          "id": "237076",
+          "name": "小山力也"
+        },
+        {
+          "id": "40325",
+          "name": "林原惠美"
+        },
+        {
+          "id": "81243",
+          "name": "朴璐美"
+        }
+      ]
+    },
+    {
+      "id": "37070518",
+      "type": "douban",
+      "tmdbId": 304452,
+      "rank": 25,
+      "title": "玉簟秋",
+      "originalTitle": "玉簟秋",
+      "description": "20世纪20年代的乱世中，少帅虞昶轩与女学生叶平君因一场邂逅深陷爱恨漩涡，彻底改写二人的人生轨迹。纵然身份悬殊、前路艰险，二人仍毅然冲破一切阻隔，在战火与命运的洪流中坚定携手，沙场硝烟与儿女情长交织，将热血、信仰与挚爱，共同谱写成一段荡气回肠的传奇。",
+      "releaseDate": "2026",
+      "logoPath": "/v6YpKj6Ln74bbexPEE2ZKjtYqM.png",
+      "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/r5N8g3WEes9x1z76Sil614Do9Bv.jpg",
+      "rating": 6.5,
+      "voteCount": 33046,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 14.647,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1268616",
+          "name": "鞠觉亮"
+        }
+      ],
+      "actors": [
+        {
+          "id": "3093089",
+          "name": "丞磊"
+        },
+        {
+          "id": "2914051",
+          "name": "徐若晗"
+        }
+      ]
+    },
+    {
       "id": "37042229",
       "type": "douban",
       "tmdbId": 279923,
-      "rank": 21,
+      "rank": 26,
       "title": "醉梦",
       "originalTitle": "醉梦",
       "description": "以千禧年企业改革为背景，记者沈乐水重返拉城，通过镜头串联起啤酒厂十余年的兴衰变迁，揭开女工刘雪梅等一系列死亡事件背后交织的权欲阴谋。",
@@ -1142,7 +1318,7 @@
       "backdropPath": "/sQi1ZDSvFEslAEKn5QHfx5zKbIt.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/3GNpPFZM6cuLMJCpuOFY0sgxHwf.jpg",
       "rating": 7.4,
-      "voteCount": 114872,
+      "voteCount": 114919,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -1190,19 +1366,19 @@
       ]
     },
     {
-      "id": "37070518",
+      "id": "38356260",
       "type": "douban",
-      "tmdbId": 304452,
-      "rank": 24,
-      "title": "玉簟秋",
-      "originalTitle": "玉簟秋",
-      "description": "20世纪20年代的乱世中，少帅虞昶轩与女学生叶平君因一场邂逅深陷爱恨漩涡，彻底改写二人的人生轨迹。纵然身份悬殊、前路艰险，二人仍毅然冲破一切阻隔，在战火与命运的洪流中坚定携手，沙场硝烟与儿女情长交织，将热血、信仰与挚爱，共同谱写成一段荡气回肠的传奇。",
+      "tmdbId": 318349,
+      "rank": 27,
+      "title": "宝珠",
+      "originalTitle": "宝珠",
+      "description": "漕运朝堂风云迭起，屠户女金宝珠嫁蒙冤致残的漕运嫡子谢砚。二人先对立后携手，历经风波彼此救赎，揭开党争阴谋，终相守圆满。",
       "releaseDate": "2026",
-      "logoPath": "/v6YpKj6Ln74bbexPEE2ZKjtYqM.png",
-      "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/r5N8g3WEes9x1z76Sil614Do9Bv.jpg",
-      "rating": 6.5,
-      "voteCount": 32980,
+      "logoPath": "/fwQPgn3RmJZSNseiOxyYmocd2tk.png",
+      "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/p1MA5VQyjZhWmelyRC75RuRu1CG.jpg",
+      "rating": 6.7,
+      "voteCount": 12268,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1215,25 +1391,80 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 13.821,
+      "popularity": 6.7712,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [],
+      "actors": [
+        {
+          "id": "2190499",
+          "name": "代露娃"
+        },
+        {
+          "id": "2749152",
+          "name": "赖伟明"
+        },
+        {
+          "id": "3091885",
+          "name": "何洛洛"
+        }
+      ]
+    },
+    {
+      "id": "36977822",
+      "type": "douban",
+      "tmdbId": 261315,
+      "rank": 28,
+      "title": "十万狂花入梦来",
+      "originalTitle": "十万狂花入梦来",
+      "description": "“万恶之源”的魔头岐凤殷邂逅“唐僧肉”体质的少女鸭毛，被迫绑定的二人相互厌弃又相互救赎，历经长发枯骨、昼人夜妖、化蛟为龙、血池还魂、红妆剜心、金鱼花火六件诡案，破解幕后阴谋，终洗清彼此污名，还此间世界自由，令有情人得以相守。",
+      "releaseDate": "2026",
+      "logoPath": "/4t7TTS20ZZpXDdoMvvoUdSklpLF.png",
+      "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/A5LbZohCVL7O4x5H6Q2Xbw4w3mv.jpg",
+      "rating": 6.5,
+      "voteCount": 14936,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 15.3514,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
       "directors": [
         {
-          "id": "1268616",
-          "name": "鞠觉亮"
+          "id": "2914232",
+          "name": "钟青"
         }
       ],
       "actors": [
         {
-          "id": "3093089",
-          "name": "丞磊"
+          "id": "1672871",
+          "name": "李宏毅"
         },
         {
-          "id": "2914051",
-          "name": "徐若晗"
+          "id": "3287640",
+          "name": "孙珍妮"
+        },
+        {
+          "id": "3503858",
+          "name": "张康乐"
+        },
+        {
+          "id": "2364797",
+          "name": "赵昭仪"
         }
       ]
     },
@@ -1241,7 +1472,7 @@
       "id": "27296651",
       "type": "douban",
       "tmdbId": 292044,
-      "rank": 25,
+      "rank": 29,
       "title": "不为人知的故事",
       "originalTitle": "不为人知的故事",
       "description": "文物修复师杨昭因自小的经历内心留下创伤，她本以为这样的创伤终其一生都无法修复，直到遇到了一名卧底于白吉贩毒集团的缉毒警陈铭生。两人的相遇在彼此内心都掀起了波澜，但因任务折戟，陈铭生不得不从杨昭生活中消失，这段戛然而止的情感在杨昭心里留下难以磨灭的印记。一年后，另一个城市中，杨昭偶然重逢了陈铭生，他失去了一条腿，成为一名不起眼的出租车司机。杨昭再也没有放开陈铭生，在他面前打开了真正的自己，让陈铭生走进了她的世界。然而一次旅行，陈铭生暴露了自己的身份，他重返缉毒前线，并约定完成任务后两人再也不会分开。然而，当杨昭再次得到陈铭生的消息，她赶到医院，亲眼看着挣扎在生死线上的陈铭生，不知等待他们的到底是怎样的结局……",
@@ -1250,7 +1481,7 @@
       "backdropPath": "/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/1oKugvOeI1T4qtAFs737n7n5uRj.jpg",
       "rating": 6.7,
-      "voteCount": 13806,
+      "voteCount": 13833,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1263,7 +1494,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 10.8052,
+      "popularity": 11.3622,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1297,7 +1528,7 @@
       "id": "36618936",
       "type": "douban",
       "tmdbId": 270429,
-      "rank": 26,
+      "rank": 30,
       "title": "无声的回响",
       "originalTitle": "无声的回响",
       "description": "2011年，西平市九菇湖发生一起命案。刑警马雪松与新人女警孟雯展开调查，发现案件与骆雪失踪案存在关联，并牵涉德利集团等多方人员。随着多起命案浮出水面，一个涉及毒品、洗钱及虐待的犯罪网络逐渐显现。两人在侦查过程中不断接近真相，也各自经历成长与考验。",
@@ -1306,7 +1537,7 @@
       "backdropPath": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/wgm7LIcS7BpYj0zk0TWhsKnH5sw.jpg",
       "rating": 7,
-      "voteCount": 8297,
+      "voteCount": 8341,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1327,7 +1558,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 3.1745,
+      "popularity": 2.8881,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1354,19 +1585,19 @@
       ]
     },
     {
-      "id": "36977822",
+      "id": "35861007",
       "type": "douban",
-      "tmdbId": 261315,
-      "rank": 27,
-      "title": "十万狂花入梦来",
-      "originalTitle": "十万狂花入梦来",
-      "description": "“万恶之源”的魔头岐凤殷邂逅“唐僧肉”体质的少女鸭毛，被迫绑定的二人相互厌弃又相互救赎，历经长发枯骨、昼人夜妖、化蛟为龙、血池还魂、红妆剜心、金鱼花火六件诡案，破解幕后阴谋，终洗清彼此污名，还此间世界自由，令有情人得以相守。",
+      "tmdbId": 286171,
+      "rank": 31,
+      "title": "尚公主",
+      "originalTitle": "尚公主",
+      "description": "剧集讲述了不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚携手共筑清平天下的故事，在层层爽点中打造极致人设，看乱世惊涛中少年人们搅动风云，奔赴理想。",
       "releaseDate": "2026",
-      "logoPath": "/4t7TTS20ZZpXDdoMvvoUdSklpLF.png",
-      "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/A5LbZohCVL7O4x5H6Q2Xbw4w3mv.jpg",
+      "logoPath": "/qEvNA8KeAPxt1R0PviRmqPKBZe2.png",
+      "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
       "rating": 6.5,
-      "voteCount": 14897,
+      "voteCount": 44137,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1379,80 +1610,31 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 16.4125,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
+      "popularity": 8.1864,
+      "searchable": false,
+      "searchSites": [],
       "directors": [
         {
-          "id": "2914232",
-          "name": "钟青"
+          "id": "2106858",
+          "name": "秦榛"
         }
       ],
       "actors": [
         {
-          "id": "1672871",
-          "name": "李宏毅"
+          "id": "2128468",
+          "name": "孟子义"
         },
         {
-          "id": "3287640",
-          "name": "孙珍妮"
+          "id": "2306608",
+          "name": "李昀锐"
         },
         {
-          "id": "3503858",
-          "name": "张康乐"
+          "id": "2981775",
+          "name": "吴汉坤"
         },
         {
-          "id": "2364797",
-          "name": "赵昭仪"
-        }
-      ]
-    },
-    {
-      "id": "38356260",
-      "type": "douban",
-      "tmdbId": 318349,
-      "rank": 28,
-      "title": "宝珠",
-      "originalTitle": "宝珠",
-      "description": "漕运朝堂风云迭起，屠户女金宝珠嫁蒙冤致残的漕运嫡子谢砚。二人先对立后携手，历经风波彼此救赎，揭开党争阴谋，终相守圆满。",
-      "releaseDate": "2026",
-      "logoPath": "/fwQPgn3RmJZSNseiOxyYmocd2tk.png",
-      "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/p1MA5VQyjZhWmelyRC75RuRu1CG.jpg",
-      "rating": 6.7,
-      "voteCount": 12199,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 6.9389,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "2190499",
-          "name": "代露娃"
-        },
-        {
-          "id": "2749152",
-          "name": "赖伟明"
-        },
-        {
-          "id": "3091885",
-          "name": "何洛洛"
+          "id": "3190362",
+          "name": "李孝谦"
         }
       ]
     },
@@ -1460,7 +1642,7 @@
       "id": "37297001",
       "type": "douban",
       "tmdbId": 289078,
-      "rank": 29,
+      "rank": 32,
       "title": "我不是大师",
       "originalTitle": "我不是大师",
       "description": "上官诚明全家惨遭天相派设局灭门，他化名潜伏，以牙还牙，以眼还眼，联手身陷泥淖却势要逆天改命的江飞燕，用连环骗局反噬仇敌，一路揭露骗术黑幕，最终瓦解天相派，解救受控者，惩恶扬善终彰善念。\n\n改编自易之小说《我是个算命先生》。",
@@ -1469,7 +1651,7 @@
       "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/eZmV0ziikof0upIm8s6Vz2pC9pp.jpg",
       "rating": 7.3,
-      "voteCount": 63878,
+      "voteCount": 63933,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1486,7 +1668,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 10.2094,
+      "popularity": 10.7009,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1517,64 +1699,10 @@
       ]
     },
     {
-      "id": "35861007",
-      "type": "douban",
-      "tmdbId": 286171,
-      "rank": 30,
-      "title": "尚公主",
-      "originalTitle": "尚公主",
-      "description": "剧集讲述了不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚携手共筑清平天下的故事，在层层爽点中打造极致人设，看乱世惊涛中少年人们搅动风云，奔赴理想。",
-      "releaseDate": "2026",
-      "logoPath": "/qEvNA8KeAPxt1R0PviRmqPKBZe2.png",
-      "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
-      "rating": 6.5,
-      "voteCount": 44095,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 10.2785,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "2106858",
-          "name": "秦榛"
-        }
-      ],
-      "actors": [
-        {
-          "id": "2128468",
-          "name": "孟子义"
-        },
-        {
-          "id": "2306608",
-          "name": "李昀锐"
-        },
-        {
-          "id": "2981775",
-          "name": "吴汉坤"
-        },
-        {
-          "id": "3190362",
-          "name": "李孝谦"
-        }
-      ]
-    },
-    {
       "id": "38394537",
       "type": "douban",
       "tmdbId": 341265,
-      "rank": 31,
+      "rank": 33,
       "title": "警是个大佬",
       "originalTitle": "警是個大佬",
       "description": "黑帮龙头高天遭遇伏击，在生死逃亡中与执勤交警许家佑发生剧烈碰撞。高天的灵魂意外脱离肉体，进入了许家佑的躯壳之内。高天想查明真相，但家佑无权无势寸步难行，于是秘密联系反黑组黄Sir，以“自导自演”的受贿丑闻为代价，换取家佑的卧底资格。家佑成功潜入高天曾经掌控的黑帮，开启了双重身份的潜伏生涯。在黑白两道的夹缝中，他们如何面对亲情、友情与道义的终极考验？揭破一宗惊心动魄的诡秘奇案…….",
@@ -1582,8 +1710,8 @@
       "logoPath": "/j6Vi6jpQai1rJuKlAwK8DfxfT9E.png",
       "backdropPath": "/hOPpy9nT6civPqq2wLvaLyVaHrE.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/e86mfRew8DoKjbXgZswNQivm4BH.jpg",
-      "rating": 8,
-      "voteCount": 537,
+      "rating": 7.9,
+      "voteCount": 584,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1596,7 +1724,7 @@
       "originCountries": [
         "Hong Kong SAR China"
       ],
-      "popularity": 9.7772,
+      "popularity": 8.9269,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -1623,7 +1751,7 @@
       "id": "36155994",
       "type": "douban",
       "tmdbId": 294498,
-      "rank": 32,
+      "rank": 34,
       "title": "多喜一家人",
       "originalTitle": "多喜一家人",
       "description": "2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“一家之主”的统治地位被动摇，同时五对子女也开始审视赛家的代际关系，各自直面自己的人生困境。最终，赛家人逐渐懂得，有平等尊严的地方才是家，家人之间的相聚团圆才叫爱。",
@@ -1632,7 +1760,7 @@
       "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/oEHYm8uzdqbfD5aIe1YBJLq2ko3.jpg",
       "rating": 5.5,
-      "voteCount": 12319,
+      "voteCount": 12355,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1649,7 +1777,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 5.3672,
+      "popularity": 4.7119,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1680,66 +1808,10 @@
       ]
     },
     {
-      "id": "37286769",
-      "type": "douban",
-      "tmdbId": 293142,
-      "rank": 33,
-      "title": "有爱我们床上谈",
-      "originalTitle": "有愛我們床上談",
-      "description": "制作人林心如与导演许富翔再度携手，深入探讨时下都市男女的亲密关系。本剧集结程予希、李程彬、张轩睿、莫允雯等实力派演员，共同演绎一场关于爱与欲、束缚与自由的都会纵情剧，透过四位男女主角错综复杂的人际关系，勾勒出当代爱情的多样面貌。",
-      "releaseDate": "2026",
-      "logoPath": "/nfb1j6qH8BZykgLi9HPwt7PLwnD.png",
-      "backdropPath": "/lyOb93E69Bmy75qfTa3wUjzJFoT.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1rsGxyd8bIHzNkMnYSbc2dNRozP.jpg",
-      "rating": 6,
-      "voteCount": 809,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "Taiwan"
-      ],
-      "popularity": 7.2069,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "3126581",
-          "name": "许富翔"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1671345",
-          "name": "张轩睿"
-        },
-        {
-          "id": "1697975",
-          "name": "莫允雯"
-        },
-        {
-          "id": "1629313",
-          "name": "程予希"
-        },
-        {
-          "id": "1739005",
-          "name": "李程彬"
-        }
-      ]
-    },
-    {
       "id": "36962068",
       "type": "douban",
       "tmdbId": 294446,
-      "rank": 34,
+      "rank": 35,
       "title": "美人余",
       "originalTitle": "美人余",
       "description": "江浙沪独生女、互联网博主余梦是万众称羡的“好命女人”。结婚五周年之际，她幸福完美的生活泡沫却被一举击破，不仅和“模范赘婿”美满的婚姻出现裂痕，还面临被吸血“吃绝户”的重重危机。在朋友们的帮助下，余梦重新审视自己的人生，夺回主动权。",
@@ -1748,7 +1820,7 @@
       "backdropPath": "/hU6M4Ao9bEqwSz3qyMu9qgLHm3v.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gw7w4ssut616YOIRRMdy0d7JfkL.jpg",
       "rating": 6.4,
-      "voteCount": 27976,
+      "voteCount": 28016,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1761,7 +1833,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 8.1574,
+      "popularity": 7.9982,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1792,62 +1864,6 @@
       ]
     },
     {
-      "id": "36217872",
-      "type": "douban",
-      "tmdbId": 335339,
-      "rank": 35,
-      "title": "我们的蓝调时光",
-      "originalTitle": "我們的藍調時光",
-      "description": "改编自2022年同名韩剧，故事舞台从济州岛搬到澎湖。一群阔别25年的高中同学在岛上重逢，各自带着岁月留下的伤痕——返乡面对人生困境的落魄男子、经营海产店的老板娘、走不出过往创伤的杂货郎……在澎湖的海风与浪潮中，他们重新面对爱情、亲情、友情与难以放下的遗憾，在跌宕的人生浪潮里重新找到前行的力量。",
-      "releaseDate": "2026",
-      "logoPath": "/s5AN77OhiYhg0KQQFj3YwfeiEVQ.png",
-      "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-      "rating": 7.5,
-      "voteCount": 2543,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "Taiwan"
-      ],
-      "popularity": 4.2521,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1908342",
-          "name": "林子平"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1018385",
-          "name": "周渝民"
-        },
-        {
-          "id": "564891",
-          "name": "张钧甯"
-        },
-        {
-          "id": "2238411",
-          "name": "钟欣凌"
-        },
-        {
-          "id": "966327",
-          "name": "王柏杰"
-        }
-      ]
-    },
-    {
       "id": "36942992",
       "type": "douban",
       "tmdbId": 275297,
@@ -1860,7 +1876,7 @@
       "backdropPath": "/rnv1xmBVexTmObJXWb0NuVsg4y9.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/6CT609w00EyrcUSZ4XFNfZJx19K.jpg",
       "rating": 6.7,
-      "voteCount": 11585,
+      "voteCount": 11627,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1877,7 +1893,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 7.882,
+      "popularity": 8.418,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1908,10 +1924,122 @@
       ]
     },
     {
+      "id": "37286769",
+      "type": "douban",
+      "tmdbId": 293142,
+      "rank": 37,
+      "title": "有爱我们床上谈",
+      "originalTitle": "有愛我們床上談",
+      "description": "制作人林心如与导演许富翔再度携手，深入探讨时下都市男女的亲密关系。本剧集结程予希、李程彬、张轩睿、莫允雯等实力派演员，共同演绎一场关于爱与欲、束缚与自由的都会纵情剧，透过四位男女主角错综复杂的人际关系，勾勒出当代爱情的多样面貌。",
+      "releaseDate": "2026",
+      "logoPath": "/nfb1j6qH8BZykgLi9HPwt7PLwnD.png",
+      "backdropPath": "/lyOb93E69Bmy75qfTa3wUjzJFoT.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1rsGxyd8bIHzNkMnYSbc2dNRozP.jpg",
+      "rating": 5.9,
+      "voteCount": 834,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "Taiwan"
+      ],
+      "popularity": 8.2545,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "3126581",
+          "name": "许富翔"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1671345",
+          "name": "张轩睿"
+        },
+        {
+          "id": "1697975",
+          "name": "莫允雯"
+        },
+        {
+          "id": "1629313",
+          "name": "程予希"
+        },
+        {
+          "id": "1739005",
+          "name": "李程彬"
+        }
+      ]
+    },
+    {
+      "id": "36217872",
+      "type": "douban",
+      "tmdbId": 335339,
+      "rank": 38,
+      "title": "我们的蓝调时光",
+      "originalTitle": "我們的藍調時光",
+      "description": "改编自2022年同名韩剧，故事舞台从济州岛搬到澎湖。一群阔别25年的高中同学在岛上重逢，各自带着岁月留下的伤痕——返乡面对人生困境的落魄男子、经营海产店的老板娘、走不出过往创伤的杂货郎……在澎湖的海风与浪潮中，他们重新面对爱情、亲情、友情与难以放下的遗憾，在跌宕的人生浪潮里重新找到前行的力量。",
+      "releaseDate": "2026",
+      "logoPath": "/s5AN77OhiYhg0KQQFj3YwfeiEVQ.png",
+      "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
+      "rating": 7.5,
+      "voteCount": 2572,
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "genreItems": [
+        {
+          "id": "18",
+          "title": "剧情"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [
+        "Taiwan"
+      ],
+      "popularity": 3.8777,
+      "searchable": true,
+      "searchSites": [
+        "guangsu"
+      ],
+      "directors": [
+        {
+          "id": "1908342",
+          "name": "林子平"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1018385",
+          "name": "周渝民"
+        },
+        {
+          "id": "564891",
+          "name": "张钧甯"
+        },
+        {
+          "id": "2238411",
+          "name": "钟欣凌"
+        },
+        {
+          "id": "966327",
+          "name": "王柏杰"
+        }
+      ]
+    },
+    {
       "id": "37210479",
       "type": "douban",
       "tmdbId": 332911,
-      "rank": 37,
+      "rank": 39,
       "title": "消失的裂痕",
       "originalTitle": "消失的裂痕",
       "description": "李芸穿过镜子进入平行世界，发现一个与失踪儿子一模一样的男孩。两个家庭随之围绕欲望、欺骗与身份认同展开激烈冲突。",
@@ -1920,7 +2048,7 @@
       "backdropPath": "/ndewFqwioUF7o9iKoxtUm67Reum.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/bgKWL3S8AyzUsoEERkOSIz6CRmr.jpg",
       "rating": 7.2,
-      "voteCount": 6767,
+      "voteCount": 6788,
       "mediaType": "tv",
       "genreTitle": "悬疑",
       "genreItems": [
@@ -1933,7 +2061,7 @@
       "originCountries": [
         "Taiwan"
       ],
-      "popularity": 1.747,
+      "popularity": 1.8344,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -1967,7 +2095,7 @@
       "id": "36117379",
       "type": "douban",
       "tmdbId": 297982,
-      "rank": 38,
+      "rank": 40,
       "title": "无可替代",
       "originalTitle": "无可替代",
       "description": "少女徐迟在目睹母亲因离婚而自杀，发誓这一生绝对不要成为被代替的弱者。为此，她以普通院校毕业生的身份，凭借自己超乎常人的拼博与机敏，成为了一名专业出色的咨询顾问。\n\n业界精英合伙人叶信之在职业生涯之初曾被上司陷害，制定复仇计划后，力邀他早早看好的徐迟成为自己的助手，更以良师益友的身份不断指导她，帮她更上层楼。两人经历了暧昧与试探，在完成各自目标后，关系渐渐升温，但此时叶信之突遇事业重大波动，徐迟却面对着直升公司高层的机会……\n\n面对命运新一轮的试探，他们将如何选择各自的未来？",
@@ -1976,7 +2104,7 @@
       "backdropPath": "/o91jmFILQk1UAqPbpEjT3D3OxoO.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/gLbtMLqbN6fgYsTuHFvzJu7Hopi.jpg",
       "rating": 6.1,
-      "voteCount": 22876,
+      "voteCount": 22901,
       "mediaType": "tv",
       "genreTitle": "剧情",
       "genreItems": [
@@ -1989,7 +2117,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 10.1996,
+      "popularity": 8.6471,
       "searchable": true,
       "searchSites": [
         "guangsu"
@@ -2016,110 +2144,6 @@
         {
           "id": "1018707",
           "name": "白冰"
-        }
-      ]
-    },
-    {
-      "id": "37070530",
-      "type": "douban",
-      "tmdbId": 299276,
-      "rank": 39,
-      "title": "玫瑰战争",
-      "originalTitle": "玫瑰戰爭",
-      "description": "影后关子盈（陈自瑶 饰）「自杀」七年后，其挚友夏无双（杨茜尧 饰）意外获得子盈的日记，惊悉她当年疑遭「好姊妹」黎绮云（林夏薇 饰）、蓝凤仪（姚子羚 饰）、梁菲雅（傅嘉莉 饰）、林安安（邝洁楹 饰）背叛与加害。为追查背后真相及复仇，无双以合拍电影《玫瑰》作诱饵，博取娱乐公司老板陈云生（陈豪 饰）的信任，拉拢四女参演。无双连手子盈的秘密情人李德龙（马国明 饰），并藉复制子盈曾遭遇的连串「意外」，挑起四女互撕……随着子盈被资本势力胁迫致死的真相逐渐浮现，众人光鲜亮丽的伪装瞬间粉碎，暴露出最不堪的人性阴暗面。",
-      "releaseDate": "2026",
-      "logoPath": "/eUC9q8wrxRDExieQyKoM8EFh2tg.png",
-      "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/jXn1BymqkQhc4cAQ79diSJmo0KD.jpg",
-      "rating": 7,
-      "voteCount": 8641,
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "genreItems": [
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "cn",
-      "originCountries": [
-        "China",
-        "Hong Kong SAR China"
-      ],
-      "popularity": 8.8205,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [
-        {
-          "id": "1026359",
-          "name": "钟澍佳"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1222259",
-          "name": "杨茜尧"
-        },
-        {
-          "id": "551869",
-          "name": "陈豪"
-        },
-        {
-          "id": "1772636",
-          "name": "林夏薇"
-        },
-        {
-          "id": "1240092",
-          "name": "陈自瑶"
-        }
-      ]
-    },
-    {
-      "id": "38243039",
-      "type": "douban",
-      "tmdbId": 346024,
-      "rank": 40,
-      "title": "她们的罪名",
-      "originalTitle": "她们的罪名",
-      "description": "犯罪心理侧写师李沐玄与刑警白凡联手屡破奇案，办案时李沐玄不断收到神秘信物，逐步找回记忆。保姆陈青萍实为邪教头目，为亡女布局十五年复仇，策划多起命案。最终二人带队捣毁邪教据点，守住法理与人性底线。",
-      "releaseDate": "2026",
-      "logoPath": "/ev94gCvUYdL0JOm7NVGjldwiDXc.png",
-      "backdropPath": "/mKpqVWX9xWv3z1NKbRonNKl7MQU.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/kzB13WFFoqpsiLTkxfNMM6QzxE5.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "悬疑",
-      "genreItems": [
-        {
-          "id": "9648",
-          "title": "悬疑"
-        },
-        {
-          "id": "18",
-          "title": "剧情"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [
-        "China"
-      ],
-      "popularity": 4.2211,
-      "searchable": true,
-      "searchSites": [
-        "guangsu"
-      ],
-      "directors": [],
-      "actors": [
-        {
-          "id": "2459066",
-          "name": "吴佳怡"
-        },
-        {
-          "id": "1501339",
-          "name": "李媛"
         }
       ]
     }
