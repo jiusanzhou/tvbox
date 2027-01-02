@@ -9,12 +9,13 @@ import { Rank } from './views/Rank.jsx';
 import { Sources } from './views/Sources.jsx';
 import { Live } from './views/Live.jsx';
 import { Library } from './views/Library.jsx';
+import { Devices } from './views/Devices.jsx';
 
 const DEFAULT_URL = 'https://zoe.im/tvbox/tvbox.json';
 const configMeta = String(import.meta.env.VITE_BUILD_TAG || '').slice(0, 7) || '';
 const LIBRARY_KEY = 'tvbox.library.v1';
 const BASE_URL = import.meta.env.BASE_URL;
-const viewTitles = { rank: '热榜', sources: '站源状态', live: '直播', library: '我的订阅' };
+const viewTitles = { rank: '热榜', sources: '站源状态', live: '直播', library: '我的订阅', devices: '电视设备' };
 
 function readLibrary() {
   try { return normaliseLibrary(JSON.parse(localStorage.getItem(LIBRARY_KEY) || '[]')); } catch { return []; }
@@ -22,7 +23,7 @@ function readLibrary() {
 
 function routeFromHash() {
   const [rawView, category] = location.hash.replace(/^#/, '').split('/');
-  const view = ['home', 'rank', 'sources', 'live', 'library'].includes(rawView) ? rawView : 'home';
+  const view = ['home', 'rank', 'sources', 'live', 'library', 'devices'].includes(rawView) ? rawView : 'home';
   return { view, category: view === 'rank' && category ? decodeURIComponent(category) : 'series' };
 }
 
@@ -262,6 +263,7 @@ export default function App() {
     if (route.view === 'rank') return <Rank rank={data.rank} category={route.category} query={rankQuery} availableOnly={availableOnly} onCategory={category => navigate(`#rank/${encodeURIComponent(category)}`)} onQuery={setRankQuery} onAvailableOnly={setAvailableOnly} onReload={() => loadData(true)} onDetail={openDetail} />;
     if (route.view === 'sources') return <Sources sites={sites} smoke={data.smoke} filter={sourceFilter} query={sourceQuery} onFilter={setSourceFilter} onQuery={setSourceQuery} />;
     if (route.view === 'live') return <Live config={data.config} library={library} liveChecks={liveChecks} pendingChecks={pendingChecks} onOpenAdd={kind => setDialog({ type: 'add', kind })} onCheck={checkLive} onCopy={copyText} onQR={url => setDialog({ type: 'qr', url })} onRemove={removeSource} />;
+    if (route.view === 'devices') return <Devices />;
     if (route.view === 'library') return <Library config={data.config} library={library} defaultUrl={DEFAULT_URL} onOpenAdd={kind => setDialog({ type: 'add', kind })} onCopy={copyText} onQR={url => setDialog({ type: 'qr', url })} onCheck={checkLibrary} onRemove={removeSource} onExport={exportLibrary} onImport={() => importInput.current?.click()} />;
     return <Home rank={data.rank} config={data.config} sites={sites} onDetail={openDetail} onCopyDefault={() => copyText(DEFAULT_URL)} />;
   }
@@ -280,6 +282,7 @@ export default function App() {
         <a href="#rank" data-nav="rank" className={route.view === 'rank' ? 'is-active' : ''} aria-current={route.view === 'rank' ? 'page' : undefined}><Icon name="flame" /><span>热榜</span></a>
         <a href="#sources" data-nav="sources" className={route.view === 'sources' ? 'is-active' : ''} aria-current={route.view === 'sources' ? 'page' : undefined}><Icon name="server" /><span>站源</span></a>
         <a href="#live" data-nav="live" className={route.view === 'live' ? 'is-active' : ''} aria-current={route.view === 'live' ? 'page' : undefined}><Icon name="radio" /><span>直播</span></a>
+        <a href="#devices" data-nav="devices" className={route.view === 'devices' ? 'is-active' : ''} aria-current={route.view === 'devices' ? 'page' : undefined}><Icon name="tv" /><span>电视</span></a>
         <a href="#library" data-nav="library" className={route.view === 'library' ? 'is-active' : ''} aria-current={route.view === 'library' ? 'page' : undefined}><Icon name="library" /><span>我的订阅</span><span className="nav-count" id="library-count" hidden={!library.length}>{library.length}</span></a>
       </nav>
       <div className="top-actions">

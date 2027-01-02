@@ -475,3 +475,12 @@ svg.is-fav, .channel-fav:hover svg { fill: var(--amber); stroke: var(--amber); }
 @media (max-width: 760px) {
   *, *::before, *::after { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
 }
+.devices-view { max-width: 1400px; }
+.device-toolbar { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 12px; }
+.device-toolbar input { min-height:46px; width:min(280px,100%); padding:10px 15px; border:1px solid var(--ring); border-radius:999px; background:var(--surface); color:var(--text); outline:none; }
+.device-status { color:var(--muted); font-size:13px; margin:0 0 28px; }
+.device-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px; }
+.device-card { display:flex; align-items:center; gap:15px; padding:20px; border:1px solid var(--ring); border-radius:16px; background:var(--surface); }
+.device-card h2 { margin:0 0 3px; font-size:17px; }.device-card p { margin:0 0 9px; color:var(--muted); font-size:13px; }.device-card .button { margin-left:auto; }
+.device-icon { display:grid; place-items:center; flex:0 0 45px; height:45px; border-radius:12px; background:rgba(101,214,158,.12); color:var(--green); }.device-icon svg { width:23px; height:23px; }
+.device-actions { margin-left:auto; display:flex; gap:6px; align-items:center; }.remote-pad { grid-column:1/-1; padding-top:14px; border-top:1px solid var(--ring); display:grid; gap:10px; }.device-card:has(.remote-pad) { flex-wrap:wrap; }.remote-row { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }.remote-pad button { min-width:70px; min-height:38px; padding:8px 12px; border-radius:10px; background:var(--surface-raised); color:var(--text); }.remote-pad button:hover { background:var(--surface-hover); }.remote-dpad { display:grid; grid-template-columns:repeat(3, 52px); justify-content:center; gap:6px; }.remote-dpad button:first-child { grid-column:2; }.remote-dpad button:nth-child(2) { grid-column:1; grid-row:2; }.remote-dpad .remote-ok { grid-column:2; grid-row:2; }.remote-dpad button:nth-child(4) { grid-column:3; grid-row:2; }.remote-dpad button:nth-child(5) { grid-column:2; grid-row:3; }
