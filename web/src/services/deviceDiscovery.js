@@ -14,12 +14,19 @@ async function probe(url) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 900);
   try {
-    const response = await fetch(url, { signal: controller.signal, mode: 'cors', cache: 'no-store' });
-    const text = (await response.text()).slice(0, 16000);
-    const lower = text.toLowerCase();
-    const hit = /tvbox|fongmi|影视仓|catvod|tv box/.test(lower);
-    return { ok: true, hit, status: response.status, title: (text.match(/<title[^>]*>([^<]+)/i)?.[1] || '').trim() };
-  } catch { return { ok: false, hit: false }; } finally { clearTimeout(timer); }
+    const checks = [`${url}/device`, `${url}/remote/info`];
+    for (const endpoint of checks) {
+      try {
+        const response = await fetch(endpoint, { signal: controller.signal, mode: 'cors', cache: 'no-store' });
+        if (!response.ok) continue;
+        const text = (await response.text()).slice(0, 16000);
+        const lower = text.toLowerCase();
+        const hit = /tvbox|fongmi|影视仓|catvod|device|playback|android/.test(lower);
+        if (hit) return { ok: true, hit: true, status: response.status, title: 'FongMi / TVBox', endpoint };
+      } catch { /* try the next signature endpoint */ }
+    }
+    return { ok: false, hit: false };
+  } finally { clearTimeout(timer); }
 }
 
 export async function scanDevices(subnet, ports = DEFAULT_PORTS, onProgress) {
