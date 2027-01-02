@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:54:09.197Z",
+  "generatedAt": "2027-01-02T07:33:20.132Z",
   "window": {
-    "start": "2027-01-01",
-    "end": "2027-01-01"
+    "start": "2027-01-02",
+    "end": "2027-01-02"
   },
   "region": {
     "id": "chinese",
@@ -26,19 +26,58 @@
     }
   ],
   "stats": {
-    "sourceUpdatedAt": "2027-01-01T07:54:09.197Z",
+    "sourceUpdatedAt": "2027-01-02T07:33:20.132Z",
     "requested": 20,
     "matched": 13,
     "unmatched": 7,
-    "fallbackQueries": 25,
+    "fallbackQueries": 28,
     "sourcesFailed": []
   },
   "items": [
     {
+      "id": "36283032",
+      "type": "douban",
+      "tmdbId": 208929,
+      "rank": 3,
+      "title": "蓝色星球 第三季",
+      "originalTitle": "Blue Planet III",
+      "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
+      "releaseDate": "2026",
+      "logoPath": "/fSbIr0GOzs5dCJPOSm22z0fDq1E.png",
+      "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
+      "rating": 9.5,
+      "voteCount": 2828,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "en",
+      "originCountries": [
+        "United Kingdom",
+        "Germany",
+        "France"
+      ],
+      "popularity": 4.5934,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": [
+        {
+          "id": "86543",
+          "name": "大卫·爱登堡"
+        }
+      ]
+    },
+    {
       "id": "36559386",
       "type": "douban",
       "tmdbId": 81139,
-      "rank": 3,
+      "rank": 4,
       "title": "人生一串 第四季",
       "originalTitle": "人生一串",
       "description": "展现全国各地独具特色的烧烤文化为主题，涉及近30个城市的500多家传奇烧烤摊。与以往的烧烤节目不同，《人生一串》极具市井气息，把镜头从庙堂拉至寻常摊铺，真实地去展现烧烤的乐天内涵与江湖风味。",
@@ -60,7 +99,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 5.1441,
+      "popularity": 5.7247,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -77,45 +116,6 @@
       ]
     },
     {
-      "id": "36283032",
-      "type": "douban",
-      "tmdbId": 208929,
-      "rank": 4,
-      "title": "蓝色星球 第三季",
-      "originalTitle": "Blue Planet III",
-      "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
-      "releaseDate": "2026",
-      "logoPath": "/fSbIr0GOzs5dCJPOSm22z0fDq1E.png",
-      "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
-      "rating": 9.5,
-      "voteCount": 2796,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "en",
-      "originCountries": [
-        "United Kingdom",
-        "Germany",
-        "France"
-      ],
-      "popularity": 4.4722,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": [
-        {
-          "id": "86543",
-          "name": "大卫·爱登堡"
-        }
-      ]
-    },
-    {
       "id": "38456015",
       "type": "douban",
       "tmdbId": 335326,
@@ -128,13 +128,13 @@
       "backdropPath": "/se2W0UpEsTTkQuAqz7zI5eIB5ri.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/pIVJLlgGDel3UsBa5igXDuDbCdf.jpg",
       "rating": 9.5,
-      "voteCount": 4793,
+      "voteCount": 4827,
       "mediaType": "tv",
       "genreTitle": "",
       "genreItems": [],
       "language": "en",
       "originCountries": [],
-      "popularity": 0.5878,
+      "popularity": 0.4573,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -144,7 +144,7 @@
       "id": "39166353",
       "type": "douban",
       "tmdbId": 346678,
-      "rank": 8,
+      "rank": 7,
       "title": "守护大三巴",
       "originalTitle": "守护大三巴",
       "description": "在澳门回归祖国27周年之际，由哔哩哔哩和中广天择出品，中共长沙市委宣传部和长沙广播电视台（集团）联合出品，澳门特别行政区保安司司长办公室、澳门特别行政区海关、澳门特别行政区治安警察局、澳门特别行政区司法警察局、澳门特别行政区消防局全程指导的首档中国澳门全景式警务纪实节目《守护大三巴》，以多维角度，多线故事展现守护新故事。  节目将深入各大守护场景，驻守大三巴、金光大道等地标场地，用守护者的视角讲述澳门特色风情，大都市的文化碰撞，回归二十七载的时代变迁，记录真实而生动的守护日常，呈现多元化的澳门故事。节目延续IP纪实底色和鲜活表达，沉浸式跟警拍摄，第一视角展现不同职务、不同年龄、不同经历的澳门警察、关员、消防员，为守护繁荣和平安奔赴向前！",
@@ -166,37 +166,7 @@
       "originCountries": [
         "China"
       ],
-      "popularity": 1.1945,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": []
-    },
-    {
-      "id": "38992310",
-      "type": "douban",
-      "tmdbId": 340215,
-      "rank": 9,
-      "title": "广济沧海",
-      "originalTitle": "广济沧海",
-      "description": "以广东千年外贸史为线索，上溯汉唐，下至当代，立足广东作为海上丝绸之路发源地和千年外贸窗口的独特地位，以“外贸”为切口，讲述中国开放包容、兼济天下的文明特质。开放的价值不仅在于获利，更在于文明自身的丰富与成长。",
-      "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "",
-      "posterPath": "https://image.tmdb.org/t/p/w500/5yyt4j1u2slfviSyIUHn5oY0qAl.jpg",
-      "rating": 0,
-      "voteCount": 0,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 0.3601,
+      "popularity": 0.9224,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -206,7 +176,7 @@
       "id": "39023563",
       "type": "douban",
       "tmdbId": 347371,
-      "rank": 11,
+      "rank": 10,
       "title": "赴昆仑",
       "originalTitle": "赴昆仑",
       "description": "退役中校何苦因为《最后的棒棒》一片成名之后，被“铁粉”以投资记录“德都蒙古”游牧人的名义，诱骗到昆仑山下一个叫诺木洪的地方。在一片戈壁荒原、一座废弃监狱和一个无法开业的酒店之间，颠沛沉浮整整三年，阴差阳错的拍出了《最后的棒棒》姊妹篇——《赴昆仑》。这是一个由导演亲历讲述的十万只羊和十万个人奔赴宿命的故事：戈壁荒原，空旷而绝望。17岁的德都蒙古牧羊少女“玉花”，正在懵懂的憧憬羊圈外面的世界，她的18岁生日还有240天，她梦想着长大成年之后，可以撞破居无定所世代游牧的宿命，头也不回的去城里打工。",
@@ -226,7 +196,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.1427,
+      "popularity": 0.1151,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -241,7 +211,7 @@
       "id": "38508636",
       "type": "douban",
       "tmdbId": 277640,
-      "rank": 12,
+      "rank": 11,
       "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
       "originalTitle": "Pompeii: Out of Time with Tom Hiddleston",
       "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？跟着汤姆·希德勒斯顿重返灾难前的最后一天。结合尖端考古学与历史推演，层层揭开尘封千年的真相。见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
@@ -250,7 +220,7 @@
       "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
       "posterPath": "https://image.tmdb.org/t/p/w500/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
       "rating": 7.5,
-      "voteCount": 643,
+      "voteCount": 646,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -267,7 +237,7 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 3.693,
+      "popularity": 3.737,
       "searchable": false,
       "searchSites": [],
       "directors": [],
@@ -279,10 +249,80 @@
       ]
     },
     {
+      "id": "38992310",
+      "type": "douban",
+      "tmdbId": 340215,
+      "rank": 12,
+      "title": "广济沧海",
+      "originalTitle": "广济沧海",
+      "description": "以广东千年外贸史为线索，上溯汉唐，下至当代，立足广东作为海上丝绸之路发源地和千年外贸窗口的独特地位，以“外贸”为切口，讲述中国开放包容、兼济天下的文明特质。开放的价值不仅在于获利，更在于文明自身的丰富与成长。",
+      "releaseDate": "2026",
+      "logoPath": "",
+      "backdropPath": "",
+      "posterPath": "https://image.tmdb.org/t/p/w500/5yyt4j1u2slfviSyIUHn5oY0qAl.jpg",
+      "rating": 0,
+      "voteCount": 0,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.3111,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": []
+    },
+    {
+      "id": "37090664",
+      "type": "douban",
+      "tmdbId": 242201,
+      "rank": 13,
+      "title": "我的美食向导 第二季",
+      "originalTitle": "我的美食向导",
+      "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
+      "releaseDate": "2026",
+      "logoPath": "/8AMeq1Tbn7pIl0TtPwzvLK3JB6G.png",
+      "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
+      "rating": 7.7,
+      "voteCount": 1668,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 2.0888,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [
+        {
+          "id": "1323172",
+          "name": "陈晓卿"
+        }
+      ],
+      "actors": [
+        {
+          "id": "1323172",
+          "name": "陈晓卿"
+        }
+      ]
+    },
+    {
       "id": "39051892",
       "type": "douban",
       "tmdbId": 342631,
-      "rank": 14,
+      "rank": 15,
       "title": "请记得我",
       "originalTitle": "请记得我",
       "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
@@ -302,7 +342,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.7786,
+      "popularity": 0.5096,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -315,46 +355,6 @@
         {
           "id": "1206673",
           "name": "吴克群"
-        }
-      ]
-    },
-    {
-      "id": "37090664",
-      "type": "douban",
-      "tmdbId": 242201,
-      "rank": 15,
-      "title": "我的美食向导 第二季",
-      "originalTitle": "我的美食向导",
-      "description": "陈晓卿，纪录片导演，从事美食纪录片创作和美食写作多年，寻找新的风味是他的工作。本节目是他第一次全程从摄影机背后走到镜头前，用自己的视角，寻访美食，并探讨食物背后的故事。 节目中，陈晓卿前往中国八个不同的地区，他和不同的向导一起，完成自己的风味探索之旅。向导中，有陈晓卿的老朋友，也有新相识。他们背景身份各异，有哲学家、考古学者、人类学家、音乐人、职业厨师、经济学家、作家等。陈晓卿用食物把更多的人聚集在一起，他认为，“美食不仅是美味，更是一种粘合剂，能让人有更多的理解和沟通”。",
-      "releaseDate": "2026",
-      "logoPath": "/8AMeq1Tbn7pIl0TtPwzvLK3JB6G.png",
-      "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
-      "rating": 7.7,
-      "voteCount": 1661,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 2.3821,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [
-        {
-          "id": "1323172",
-          "name": "陈晓卿"
-        }
-      ],
-      "actors": [
-        {
-          "id": "1323172",
-          "name": "陈晓卿"
         }
       ]
     },
@@ -382,7 +382,7 @@
       ],
       "language": "zh",
       "originCountries": [],
-      "popularity": 0.5065,
+      "popularity": 0.6107,
       "searchable": false,
       "searchSites": [],
       "directors": [
@@ -394,49 +394,19 @@
       "actors": []
     },
     {
-      "id": "37090476",
+      "id": "38639602",
       "type": "douban",
-      "tmdbId": 257765,
+      "tmdbId": 333533,
       "rank": 18,
-      "title": "前浪 第二季",
-      "originalTitle": "前浪",
-      "description": "1963年出生的第一代婴儿潮群体陆续步入晚年，纪录片通过长期跟踪拍摄近二十位老年人的生活，记录他们在情感、家庭、健康与社会关系中面临的困境与追求，呈现当代中国老年人的真实生活状态。",
+      "title": "马修·派瑞：老友最后的传记",
+      "originalTitle": "The One About Matthew Perry",
+      "description": "这部纪录片剧集通过圈内亲友的讲述，记录了这位备受喜爱的《老友记》演员在好莱坞取得的成功、其直言不讳的倡议，以及令人痛心的离世。",
       "releaseDate": "2026",
-      "logoPath": "",
-      "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/nSf6I9ujzh1LvdelCGpxkPg6f0I.jpg",
-      "rating": 8.6,
-      "voteCount": 1650,
-      "mediaType": "tv",
-      "genreTitle": "纪录",
-      "genreItems": [
-        {
-          "id": "99",
-          "title": "纪录"
-        }
-      ],
-      "language": "zh",
-      "originCountries": [],
-      "popularity": 0.2651,
-      "searchable": false,
-      "searchSites": [],
-      "directors": [],
-      "actors": []
-    },
-    {
-      "id": "37163614",
-      "type": "douban",
-      "tmdbId": 335536,
-      "rank": 19,
-      "title": "泰森",
-      "originalTitle": "TYSON",
-      "description": "这部扣人心弦的四集纪录片剧集聚焦迈克·泰森这位体育史上最令人敬畏和迷人的人物之一，探寻了他的劲爆人生。",
-      "releaseDate": "2026",
-      "logoPath": "/j89YHfel2suyjYhCpymVWFoBPWC.png",
-      "backdropPath": "/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/bHyUKbN8My4burTpJkls5IPNKYK.jpg",
-      "rating": 8.5,
-      "voteCount": 310,
+      "logoPath": "/wNjfHLNJH9BS8mQeboxKCHIg3Wk.png",
+      "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
+      "rating": 7.7,
+      "voteCount": 602,
       "mediaType": "tv",
       "genreTitle": "纪录",
       "genreItems": [
@@ -449,43 +419,66 @@
       "originCountries": [
         "United States"
       ],
-      "popularity": 6.4861,
+      "popularity": 4.4875,
       "searchable": true,
       "searchSites": [
         "guangsu"
       ],
-      "directors": [],
+      "directors": [
+        {
+          "id": "14408",
+          "name": "马修·派瑞"
+        }
+      ],
       "actors": [
         {
-          "id": "80757",
-          "name": "迈克·泰森"
-        },
-        {
-          "id": "153842",
-          "name": "Bobby Stewart"
-        },
-        {
-          "id": "6597061",
-          "name": "Tom Patti"
-        },
-        {
-          "id": "2563713",
-          "name": "Cus D'Amato"
+          "id": "14408",
+          "name": "马修·派瑞"
         }
       ]
     },
     {
-      "id": "39123403",
+      "id": "37090476",
       "type": "douban",
-      "tmdbId": 346286,
-      "rank": 20,
-      "title": "风起今朝",
-      "originalTitle": "风起今朝",
-      "description": "2026全球总决赛LPL纪录片",
+      "tmdbId": 257765,
+      "rank": 19,
+      "title": "前浪 第二季",
+      "originalTitle": "前浪",
+      "description": "1963年出生的第一代婴儿潮群体陆续步入晚年，纪录片通过长期跟踪拍摄近二十位老年人的生活，记录他们在情感、家庭、健康与社会关系中面临的困境与追求，呈现当代中国老年人的真实生活状态。",
       "releaseDate": "2026",
       "logoPath": "",
-      "backdropPath": "/4TjlxU85YaEQusoU20yOOt7PTsV.jpg",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wtvbQi4eqeVTxvQBPfLuL4bwZUh.jpg",
+      "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nSf6I9ujzh1LvdelCGpxkPg6f0I.jpg",
+      "rating": 8.6,
+      "voteCount": 1652,
+      "mediaType": "tv",
+      "genreTitle": "纪录",
+      "genreItems": [
+        {
+          "id": "99",
+          "title": "纪录"
+        }
+      ],
+      "language": "zh",
+      "originCountries": [],
+      "popularity": 0.3392,
+      "searchable": false,
+      "searchSites": [],
+      "directors": [],
+      "actors": []
+    },
+    {
+      "id": "37459364",
+      "type": "douban",
+      "tmdbId": 239261,
+      "rank": 20,
+      "title": "一路前行 第三季",
+      "originalTitle": "一路前行",
+      "description": "《一路前行》是上海广播电视台联合哔哩哔哩出品的大型公益环保纪实节目。胡歌、刘涛、陈龙三位著名演员作为项目发起人，实地参与到了诸多公益环保的实践中，完成了一次绿色低碳的全媒体行动。该节目以沉浸观察记录的形式，聚焦环境保护工作和低碳生活方式，展现了一系列推动绿色发展、共同建设美丽中国的故事，是一次重审人与自然关系的问心之旅。",
+      "releaseDate": "2026",
+      "logoPath": "/xHIj96jMHO3BfuGpZW8cZplAsI2.png",
+      "backdropPath": "/3DTrOikdNfE283qktn3ngyUnwHi.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/pQ8vfGwO8an8Adgg84oMrWMcEau.jpg",
       "rating": 0,
       "voteCount": 0,
       "mediaType": "tv",
@@ -497,12 +490,23 @@
         }
       ],
       "language": "zh",
-      "originCountries": [],
-      "popularity": 0.21,
+      "originCountries": [
+        "China"
+      ],
+      "popularity": 9.0267,
       "searchable": false,
       "searchSites": [],
       "directors": [],
-      "actors": []
+      "actors": [
+        {
+          "id": "1106514",
+          "name": "胡歌"
+        },
+        {
+          "id": "2311832",
+          "name": "陈龙"
+        }
+      ]
     }
   ]
 }
